@@ -1503,14 +1503,14 @@ const {parts,...rest}=track;return {...rest,data:new Blob(parts)};
 // their initial delay at zero, and the delay varies across platforms.
 async function measurePriming(track,buffer,fallback,signal){
 if(!window.AudioDecoder||!window.EncodedAudioChunk)return fallback;
-const input=buffer.getChannelData(0),rate=track.scale,window=3072,maxDelay=4096;
-let anchor=0;const ceiling=Math.min(input.length-window-maxDelay,rate*45);
+const input=buffer.getChannelData(0),rate=track.scale,span=3072,maxDelay=4096;
+let anchor=0;const ceiling=Math.min(input.length-span-maxDelay,rate*45);
 for(;anchor<ceiling;anchor+=512){
 let power=0;for(let j=0;j<512;j+=8)power+=input[anchor+j]**2;
 if(power/64>.00012)break;
 }
 if(anchor>=ceiling)return fallback;
-const prefix=Math.max(0,anchor-6*1024),end=anchor+window+maxDelay;
+const prefix=Math.max(0,anchor-6*1024),end=anchor+span+maxDelay;
 const decoded=[];let problem;
 const decoder=new AudioDecoder({error:e=>{problem=e;},output:data=>{
 try{const out=new Float32Array(data.numberOfFrames);data.copyTo(out,{planeIndex:0,format:'f32-planar'});decoded.push(out);}finally{data.close();}
@@ -1530,8 +1530,8 @@ if(problem||base===undefined)return fallback;
 const sound=new Float32Array(decoded.reduce((n,b)=>n+b.length,0));let index=0;for(const b of decoded){sound.set(b,index);index+=b.length;}
 const start=anchor-base;let best=-1,lag=fallback;
 function score(d){
-if(start+d<0||start+d+window>sound.length)return -1;
-let xy=0,xx=0,yy=0;for(let j=0;j<window;j+=6){const x=input[anchor+j],y=sound[start+d+j];xy+=x*y;xx+=x*x;yy+=y*y;}
+if(start+d<0||start+d+span>sound.length)return -1;
+let xy=0,xx=0,yy=0;for(let j=0;j<span;j+=6){const x=input[anchor+j],y=sound[start+d+j];xy+=x*y;xx+=x*x;yy+=y*y;}
 return xy/Math.sqrt(xx*yy||1);
 }
 for(let d=0;d<=maxDelay;d+=4){const s=score(d);if(s>best){best=s;lag=d;}}
@@ -1559,7 +1559,8 @@ if(encoder.encodeQueueSize>16)await nextTask();
 await encoder.flush();if(problem)throw problem;
 if((format==='mp4'&&!track.config)||!track.sizes.length)throw Error('Audio encoder returned no playable stream.');
 const rawDelay=Math.max(0,Math.round(-firstTime*rate/1e6));
-const priming=format==='mp4'?await measurePriming(track,buffer,rawDelay,signal):rawDelay;
+let priming=rawDelay;
+if(format==='mp4'){try{priming=await measurePriming(track,buffer,rawDelay,signal);}catch{signal.throwIfAborted();}}
 const {parts,...other}=track;return {...other,priming,data:new Blob(parts)};
 }finally{if(encoder.state!=='closed')encoder.close();}
 }
