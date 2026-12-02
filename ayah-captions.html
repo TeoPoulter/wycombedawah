@@ -1,64 +1,54 @@
 <!doctype html>
 <html lang="en-GB">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080909"><meta name="description" content="Identify your Qur’an recording and turn it into a video with synchronised Arabic and English captions.">
-<title>Āyah Captions</title>
-<style>:root{color-scheme:dark;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#080909;color:#f4f3ed;--muted:#a9aaa5;--line:#303330;--lime:#d8e6bf}*{box-sizing:border-box}body{margin:0;min-height:100svh;display:flex;flex-direction:column}header,footer{margin:0 max(6vw,22px);display:flex;align-items:center;justify-content:space-between}header{min-height:74px;border-bottom:1px solid var(--line)}.brand{font-size:18px;font-weight:650;letter-spacing:-.7px;display:flex;align-items:center;gap:12px}.bars{height:25px;display:inline-flex;align-items:center;gap:3px}.bars b{width:3px;height:9px;background:var(--lime);border-radius:2px}.bars b:nth-child(2){height:18px}.bars b:nth-child(3){height:25px}.bars b:nth-child(4){height:14px}.arabic-brand{font-family:Georgia,serif;font-size:30px;color:var(--lime)}main{width:min(830px,100%);margin:auto;flex:1;padding:clamp(38px,7vw,86px) max(20px,4vw) 46px;display:grid;align-content:center}#home{max-width:620px;width:100%;margin:auto}h1,h2,p{margin:0}h1{font-size:clamp(3.2rem,7.3vw,5.6rem);font-weight:530;line-height:.96;letter-spacing:-.073em}h1 em{font-family:"Baskerville","Times New Roman",serif;font-weight:400;color:var(--lime);letter-spacing:-.06em}.intro{font-size:clamp(1rem,2vw,1.19rem);line-height:1.55;max-width:500px;color:#c3c6bd;margin:22px 0 28px}#drop{background:#101210;border:1px dashed #52594f;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:27px 15px 25px;transition:background .15s}#drop.over{background:#232b20;border-color:var(--lime)}.upload-mark{border:1px solid #485144;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--lime);font-size:24px;margin-bottom:3px}.hint,.fine,.privacy,#jobDetail,#quality{color:var(--muted);line-height:1.5}.hint,.fine,.privacy{font-size:.875rem}.fine,.privacy{margin-top:11px}.privacy{margin-top:4px}button,a{font:inherit}button{cursor:pointer;line-height:1.25;border-radius:7px;min-height:44px;padding:10px 19px;font-weight:600;transition:background .14s}button:disabled{opacity:.55;cursor:default}.primary{background:var(--lime);border:1px solid var(--lime);color:#15200f}.primary:hover{background:#e5efce}.secondary{background:transparent;border:1px solid #494d47;color:#dfdfd8}.secondary:hover{background:#1b1e19}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #e6fac7;outline-offset:4px}a{color:var(--lime)}footer{padding:20px 0;border-top:1px solid var(--line);font-size:.82rem;color:#aaa;align-items:baseline;gap:10px}footer details{max-width:440px;text-align:right}details p{line-height:1.6;margin:8px 0}summary{cursor:pointer}.eyebrow{font-size:.82rem;color:var(--muted);margin:0 0 10px;overflow-wrap:anywhere}h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:550;letter-spacing:-.045em}.result-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 18px}.stage{background:#000;border:1px solid #282b27;border-radius:9px;min-height:235px;aspect-ratio:16/9;display:grid;place-items:center;text-align:center;padding:clamp(16px,3vw,32px)}#caption{width:100%;overflow-wrap:anywhere}#ref{color:#b9bcb7;letter-spacing:.03em;font-size:.81rem}#arabic{font-family:"Geeza Pro","Traditional Arabic","Noto Naskh Arabic",serif;font-size:clamp(1.75rem,4.4vw,3rem);line-height:1.8;color:white;margin:.25em 0;white-space:normal}#english{font-family:Georgia,serif;color:#e3e3df;line-height:1.45;font-size:clamp(1.04rem,2.4vw,1.45rem)}.stage.long #arabic{font-size:1.45rem}.stage.long #english{font-size:1.04rem}audio{width:100%;margin-top:13px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}#videoStatus,#errorText,#jobDetail{line-height:1.5;margin:12px 0;color:#cbcdc5}#verseDetails{border-top:1px solid var(--line);margin-top:23px;padding:15px 0}#verses{display:grid;gap:6px;margin-top:12px}.cue-link{margin:0;background:#131512;color:#e1e3dc;border:0;text-align:left;font-size:.92rem;font-weight:500;display:flex;justify-content:space-between;align-items:center}.cue-link small{color:#b2b5ae;font:inherit}progress{width:100%;margin-top:22px;height:8px;accent-color:var(--lime)}[hidden]{display:none!important}@media(max-width:520px){header{min-height:61px}main{padding-top:38px}.result-head{flex-wrap:wrap}.stage{aspect-ratio:auto;min-height:240px}footer{align-items:flex-start}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.studio{display:flex;justify-content:center;align-items:center;background:#101210;border:1px solid var(--line);border-radius:10px;overflow:hidden}#preview{display:block;width:100%;height:auto;max-height:62svh;object-fit:contain}#editor{margin:18px 0 0;padding:0;border:0;min-width:0}.settings{border-top:1px solid var(--line);padding:16px 0}.settings summary{font-weight:550}.settings-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:15px;margin-top:18px}.settings-grid label{display:flex;flex-direction:column;gap:6px;color:#cdd0c7;font-size:.9rem}.settings select,.settings input[type=number],.settings input[type=color]{background:#141713;border:1px solid #474d43;border-radius:6px;color:#f4f3ed;min-height:42px;width:100%;padding:7px;font:inherit}.settings input[type=color]{padding:4px}.settings-grid .toggles{display:grid;gap:4px}.toggles label{flex-direction:row;align-items:center;gap:8px}.toggles input{accent-color:var(--lime)}.cue-select{display:flex;gap:8px;margin-top:12px}.cue-select select{flex:1;min-width:0}.settings button{font-size:.875rem}.settings .actions{margin-top:12px}#verseDetails{margin:0}.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}button:disabled,fieldset:disabled{opacity:.6}
-</style>
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102523"><meta name="description" content="Turn a Qur’an recitation into a captioned video. Edit the Arabic, English, design and timing in your browser."><title>Āyah Captions · Wycombe Dawah</title><style>:root{color-scheme:dark;--page:#0d1819;--panel:#152426;--inset:#0e1c1d;--line:#354748;--ink:#f3f4ec;--muted:#b1c0bc;--mint:#a5e8d0;--gold:#e4c88a;--focus:#ffdf9c;font:16px/1.5 "Inter","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--page)}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 11% 16%,#15313080,transparent 48%),var(--page)}button,input{font:inherit;color:inherit}button,summary{cursor:pointer}button{appearance:none;border:0;background:none}button:disabled,input:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}a{color:var(--mint)}p,h1,h2,h3,h4,figure{margin:0}h1,h2,h3,h4{line-height:1.1}.wrap{width:min(calc(100% - 64px),1256px);margin-inline:auto}header{border-bottom:1px solid #293a3b}.bar,.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.bar{height:78px}.brand{display:flex;align-items:center;gap:12px;font-size:1.3rem;font-weight:650;letter-spacing:-.055em}.mark{display:flex;align-items:center;justify-content:center;gap:3px;width:36px;height:36px;border-radius:11px;background:var(--mint);color:#0a3029}.mark i{width:2px;height:9px;border-radius:9px;background:currentColor}.mark i:nth-child(2),.mark i:nth-child(4){height:16px}.mark i:nth-child(3){height:23px}.by{color:var(--muted);font-size:.88rem;text-decoration:none}.by:hover{text-decoration:underline}
+main{flex:1;display:grid;align-content:center;padding-block:clamp(35px,6vw,88px)}.home{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(34px,6vw,90px)}h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(3.5rem,6vw,6.5rem);letter-spacing:-.062em;line-height:.98}h1 em{color:var(--mint);font-weight:400}.intro>p:not(.small){max-width:440px;color:#ccdad5;font-size:1.12rem;margin:22px 0 26px}#drop{display:flex;align-items:center;gap:15px;flex-wrap:wrap;width:max-content;max-width:100%;border-radius:12px}#drop.over{outline:2px dashed var(--mint);outline-offset:8px}.primary,.secondary{padding:.67rem 1rem;border-radius:9px;min-height:44px;font-weight:650}.primary{color:#103b30;background:var(--mint)}.primary:hover{background:#c2f4e0}.primary span{margin-right:7px;font-size:1.15em}.secondary,.pick{border:1px solid var(--line);background:#1b2d2e}.secondary:hover,.pick:hover{background:#294041}.small,.muted,.filename,.source-note{color:var(--muted)}.small,.source-note{font-size:.875rem;line-height:1.55}.intro .small{max-width:425px;margin-top:18px}.example,.monitor,#editor{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}.example{box-shadow:0 20px 65px #0003;transform:rotate(-1.2deg)}.sample{aspect-ratio:16/9;background:#000;display:flex;justify-content:center;align-items:center;flex-direction:column;text-align:center;gap:7px;padding:5%}.sample-ref{font-size:.75rem;color:#c7c7c2}.sample-ar{font:clamp(1.55rem,3vw,3.3rem)/1.8 "Geeza Pro","Traditional Arabic",serif}.sample-en{font:clamp(.95rem,1.4vw,1.32rem)/1.4 Georgia,serif;color:#eee}.example figcaption,.transport{display:flex;align-items:center;gap:14px;padding:12px 18px}.example figcaption{font-size:.8rem;color:var(--muted)}.wave{height:21px;flex:1;background:repeating-linear-gradient(90deg,var(--mint) 0 2px,transparent 2px 5px);clip-path:polygon(0 48%,6% 40%,10% 25%,17% 41%,24% 2%,32% 35%,37% 15%,45% 40%,54% 3%,61% 34%,67% 20%,74% 38%,80% 13%,90% 40%,100% 48%,100% 53%,90% 60%,80% 87%,74% 62%,67% 80%,61% 67%,54% 97%,45% 60%,37% 85%,32% 65%,24% 98%,17% 59%,10% 75%,6% 60%,0 52%);opacity:.68}
+.notice{width:min(570px,100%);margin:auto}.notice p{margin:14px 0}.notice progress{appearance:none;display:block;width:100%;height:6px;border:0;border-radius:8px;overflow:hidden;margin-top:24px;background:var(--line);accent-color:var(--mint)}progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--mint)}progress::-moz-progress-bar{background:var(--mint)}progress:indeterminate{background:linear-gradient(90deg,var(--line),var(--mint),var(--line)) 0/200% 100%;animation:load 1.5s infinite alternate}@keyframes load{to{background-position:100%}}.filename{font-size:.84rem;overflow-wrap:anywhere;margin-bottom:7px}.result-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}h2{font-family:Georgia,serif;font-size:clamp(1.7rem,3.2vw,3.1rem);font-weight:400;letter-spacing:-.045em;overflow-wrap:anywhere}.workspace{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:clamp(15px,2vw,32px);align-items:start}.work-left{min-width:0;position:sticky;top:18px}.stage{height:clamp(245px,49vh,580px);background:repeating-conic-gradient(#172122 0% 25%,#1a2525 0% 50%) 50%/20px 20px;display:grid;place-items:center;padding:14px}.stage canvas{display:block;width:100%;height:100%;max-width:100%;max-height:100%;min-height:0;min-width:0;object-fit:contain}.transport{border-top:1px solid var(--line);gap:11px}.play{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:50%;background:var(--mint);color:#103b30}.play-icon{width:0;height:0;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}.play[data-playing=true] .play-icon{width:12px;height:13px;border:0;border-left:4px solid;border-right:4px solid;margin-left:0}.time,output{font-variant-numeric:tabular-nums}.time{font-size:.8rem;color:var(--muted)}.rail{width:100%;min-width:0;appearance:none;height:30px;cursor:pointer;background:transparent;--fill:0%}.rail::-webkit-slider-runnable-track{height:4px;background:linear-gradient(to right,var(--mint) var(--fill),#425352 var(--fill));border-radius:5px}.rail::-moz-range-track{background:#425352;height:4px}.rail::-moz-range-progress{background:var(--mint);height:4px}.rail::-webkit-slider-thumb{appearance:none;width:15px;height:15px;margin-top:-5.5px;border-radius:50%;background:var(--mint);border:2px solid #102c25}.rail::-moz-range-thumb{width:13px;height:13px;border:2px solid #102c25;background:var(--mint);border-radius:50%}.export-row,.small-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.export-row{margin:15px 0 8px}
+#editor{margin:0;padding:0;min-width:0}.tabs{display:flex;gap:4px;padding:7px;border-bottom:1px solid var(--line);background:var(--inset)}.tabs button,.segments button{border-radius:7px;padding:7px 9px;min-height:40px;flex:1;color:var(--muted);line-height:1.22}.tabs button[aria-selected=true]{color:var(--ink);background:#2b403e;font-weight:650}.sheet{padding:22px}.sheet h3,.pick-card h3{font-weight:580;letter-spacing:-.035em;font-size:1.4rem}h4{font-size:1rem}.field{margin-top:20px}.label,.two label,.hexlabel,.sliderhead{display:block;font-size:.9rem;font-weight:550;color:#d5e1d9}.label{margin-bottom:8px}.segments{display:flex;align-items:stretch;gap:3px;padding:3px;background:var(--inset);border:1px solid var(--line);border-radius:9px}.segments button{font-size:.86rem;min-width:0}.segments button[aria-pressed=true]{color:#c8f5e6;background:#294b41;box-shadow:inset 0 0 0 1px #548475}.segments button:hover,.tabs button:hover{color:white}.ratios{flex-wrap:wrap}.ratios button{flex:1 0 16%;font-variant-numeric:tabular-nums}.switchrow,.sliderhead,.hexlabel,.pick-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.switchrow{font-size:.94rem;border-bottom:1px solid #2f4140;padding:9px 0}.switch{width:45px;height:28px;border-radius:20px;background:#536160;display:flex;align-items:center;padding:4px}.switch:after{content:"";height:20px;width:20px;border-radius:50%;background:#e5ece7;transition:transform .16s}.switch[aria-checked=true]{background:#86d2b4}.switch[aria-checked=true]:after{background:#123f32;transform:translateX(17px)}.source-note,.sheet>.small{margin-top:15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.two>*{min-width:0}input[type=number],input[type=text],input[type=search],.pick{display:block;appearance:none;background:var(--inset);border:1px solid var(--line);border-radius:8px;padding:9px 11px;min-height:42px;width:100%;font-weight:400}input[type=number]{appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button,input::-webkit-search-cancel-button{-webkit-appearance:none}.two input{margin-top:5px}.pick{color:var(--ink);text-align:left;padding-right:24px;position:relative;overflow-wrap:anywhere}.pick:after{content:"";width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);position:absolute;right:11px;top:43%}.linkbtn{color:var(--mint);padding:6px 0;text-align:left;font-size:.875rem;min-height:36px}.linkbtn:hover{text-decoration:underline}.small-actions{justify-content:flex-start;gap:20px}.divider{height:1px;background:var(--line);margin:22px 0}.sliderhead output{color:var(--gold);font-size:.85rem}.sheet .rail{margin:0}.colour-targets,.swatches{display:flex;gap:7px;flex-wrap:wrap}.colour-targets button{background:var(--inset);padding:7px 9px;border:1px solid var(--line);border-radius:7px;font-size:.83rem}.colour-targets button[aria-pressed=true]{border-color:var(--mint)}.colour-targets i{display:inline-block;width:12px;height:12px;background:var(--swatch);border:1px solid #81938d;border-radius:50%;vertical-align:-1px;margin-right:5px}.swatches{padding:12px 0}.swatches button{width:29px;height:29px;background:var(--swatch);border:1px solid #778580;border-radius:50%}.swatches button[aria-pressed=true]{outline:2px solid var(--mint);outline-offset:2px}.hexlabel input{max-width:110px;font: .86rem ui-monospace,monospace}.sheet>.linkbtn{margin-top:8px}
+#picker{position:fixed;inset:0;display:grid;place-items:center;padding:16px;z-index:5;background:#020a0bd9}.pick-card{width:min(430px,100%);max-height:78svh;overflow:hidden;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;gap:12px;box-shadow:0 12px 60px #0006}.pick-list{overflow-y:auto;display:grid;gap:4px}.pick-list button{font-size:.95rem;text-align:left;min-height:42px;padding:8px;border-radius:7px}.pick-list button:hover,.pick-list button[aria-pressed=true]{background:#294b41}.foot{padding:18px 0;align-items:baseline;color:var(--muted);font-size:.83rem}.foot details{max-width:510px;text-align:right}.foot details p{margin-top:9px}footer{border-top:1px solid #293a3b}summary{list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:" +";color:var(--mint)}details[open] summary:after{content:" −"}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:850px){.wrap{width:calc(100% - 36px)}.workspace{grid-template-columns:minmax(0,1.2fr) minmax(300px,1fr)}.home{gap:28px}.sheet{padding:16px}}
+@media(max-width:710px){.workspace,.home{grid-template-columns:1fr}.home{max-width:530px;margin:auto}.example{transform:none}.bar{height:61px}.brand{font-size:1.12rem}.mark{height:31px;width:31px}.work-left{position:static}.stage{height:clamp(200px,36svh,360px)}main{padding-block:30px}.result-head{align-items:flex-end}.result-head .secondary{font-size:.83rem;flex:none}.tabs{position:relative}.sheet{padding:18px}.example{margin-top:5px}.foot{align-items:flex-start}.time{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){*,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style></head>
 <body>
-<header><div class="brand"><i class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i> Āyah Captions</div><span class="arabic-brand" lang="ar">آية</span></header>
-<main>
-<section id="home">
-<h1>Caption your<br><em>recitation.</em></h1>
-<p class="intro">Choose a recording. Get the sūrah, the Arabic āyāt and their English translation, timed to the reciter.</p>
-<div id="drop">
-<div class="upload-mark" aria-hidden="true">↑</div>
-<button class="primary" id="choose">Choose a recording</button>
-<span class="hint">or drop an audio file here</span>
-</div>
-<p class="fine">MP3, M4A, WAV and other formats your browser can play.</p>
-<p class="privacy">Audio stays on your device. The first upload downloads the recognition model.</p>
+<header><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Āyah Captions</div><a class="by" href="https://wycombedawah.com/">Wycombe Dawah</a></div></header>
+<main class="wrap">
+<section id="home" class="home">
+<div class="intro"><h1>Your recitation,<br><em>captioned.</em></h1><p>Turn your recording into a video with Arabic and English captions that follow each āyah.</p>
+<div id="drop"><button class="primary" id="choose"><span aria-hidden="true">↑</span> Choose a recording</button><span class="muted">or drop it here</span></div>
+<p class="small">MP3, M4A, WAV and other supported audio or video files. Your recording stays on this device. The recogniser downloads on first use.</p></div>
+<figure class="example"><div class="sample"><span class="sample-ref">Al-Fātiḥah · 1:2</span><span class="sample-ar" lang="ar" dir="rtl" id="exampleAr"></span><span class="sample-en" id="exampleEn"></span></div><figcaption><span>Caption preview</span><span class="wave" aria-hidden="true"></span><span>16:9</span></figcaption></figure>
 </section>
-<section id="busy" hidden aria-labelledby="jobTitle"><p class="eyebrow" id="jobFile"></p><h2 id="jobTitle">Opening recording</h2><progress id="progress" max="1"></progress><p id="jobDetail" role="status" aria-live="polite"></p><button class="secondary" id="cancel">Cancel</button></section>
-<section id="result" hidden aria-labelledby="passage">
-<div class="result-head"><div><p class="eyebrow" id="sourceFile"></p><h2 id="passage"></h2></div><button class="secondary" id="another">New recording</button></div>
-<div class="studio"><canvas id="preview" width="1280" height="720" aria-label="Caption preview"></canvas></div>
-<p id="accessibleCaption" class="sr"></p>
-<audio id="audio" controls preload="metadata"></audio>
-<p id="quality" class="fine"></p>
-<div class="actions"><button id="export" class="primary">Download video</button><button id="subs" class="secondary">Download subtitles</button></div>
-<p id="videoStatus" role="status"></p><a id="saveAgain" hidden>Save video file</a>
-<fieldset id="editor"><legend class="sr">Caption editor</legend>
-<details class="settings"><summary>Appearance</summary><div class="settings-grid">
-<label>Video shape<select id="shape"><option value="landscape">Landscape · 16:9</option><option value="portrait">Portrait · 9:16</option><option value="square">Square · 1:1</option></select></label>
-<label>Caption size<select id="size"><option value="0.8">Small</option><option value="1" selected>Medium</option><option value="1.25">Large</option></select></label>
-<label>Position<select id="position"><option value="middle">Centre</option><option value="top">Upper third</option><option value="bottom">Lower third</option></select></label>
-<label>English typeface<select id="font"><option value="Georgia, serif">Serif</option><option value="Arial, sans-serif">Sans serif</option></select></label>
-<label>Arabic colour<input id="arabicColour" type="color" value="#ffffff"></label>
-<label>English colour<input id="englishColour" type="color" value="#e3e3df"></label>
-<label>Background<input id="background" type="color" value="#000000"></label>
-<div class="toggles"><label><input id="translation" type="checkbox" checked> English translation</label><label><input id="reference" type="checkbox" checked> Sūrah and āyah number</label></div>
-</div></details>
-<details id="verseDetails" class="settings"><summary>Āyāt and timing</summary><p class="fine">Choose a caption to check its reference or change when it appears.</p>
-<div class="cue-select"><select id="cueSelect" aria-label="Caption"></select><button class="secondary" id="listenCue">Play from here</button></div>
-<div class="settings-grid">
-<label>Sūrah<select id="cueSurah"></select></label>
-<label>Āyah<input type="number" id="cueAyah" min="1" step="1"></label>
-<label>Start (seconds)<input type="number" id="cueStart" min="0" step="0.001"></label>
-<label>End (seconds)<input type="number" id="cueEnd" min="0" step="0.001"></label>
-</div>
-<div class="actions"><button class="secondary" id="useStart">Start at playhead</button><button class="secondary" id="useEnd">End at playhead</button><button class="primary" id="applyCue">Apply edit</button></div>
-<div class="actions"><button class="secondary" id="addCue">Add at playhead</button><button class="secondary" id="removeCue">Remove caption</button><button class="secondary" id="restore">Restore automatic timings</button></div>
-<p class="fine" id="editStatus" role="status"></p></details></fieldset>
-</section>
-<section id="failure" hidden role="alert"><h2 id="failureTitle">Couldn’t caption this recording</h2><p id="errorText"></p><div class="actions"><button class="primary" id="retry">Try again</button><button class="secondary" id="reset">Choose another file</button></div></section>
-<input id="file" type="file" accept="audio/*,video/*,.mp3,.wav,.m4a,.mp4,.ogg,.opus,.aac,.flac,.webm,.mov,.aiff" hidden>
-</main>
-<footer><span>Āyah Captions</span><details><summary>Text &amp; recognition</summary><p>Arabic from the <a href="https://github.com/quran/quran-ios">Quran for iOS</a> Uthmani text. English by <a href="https://tanzil.net/trans/en.pickthall">M. M. Pickthall</a>. Recognition by <a href="https://tilawa.dev/">Tilawa</a>. This edition follows Ḥafṣ. Captions display the full āyah and its translation, including for excerpts.</p></details></footer>
-<script type="application/octet-stream" id="verse-data">
+<section id="busy" class="notice" hidden><p class="filename" id="jobFile"></p><h2 id="jobTitle">Opening recording</h2><progress id="progress" max="1"></progress><p id="jobDetail" role="status"></p><button class="secondary" id="cancel">Cancel</button></section>
+<section id="result" hidden>
+<div class="result-head"><div><p class="filename" id="sourceFile"></p><h2 id="passage"></h2></div><button class="secondary" id="another">New recording</button></div>
+<div class="workspace"><div class="work-left">
+<div class="monitor"><div class="stage"><canvas id="preview" width="1280" height="720" aria-label="Caption preview"></canvas></div><div class="transport" id="player"><button class="play" id="play" aria-label="Play recording"><span aria-hidden="true" class="play-icon"></span></button><span class="time" id="elapsed">0:00</span><input id="seek" class="rail" type="range" min="0" max="1" step=".01" value="0" aria-label="Recording position"><span class="time" id="total">0:00</span></div></div>
+<p id="accessibleCaption" class="sr"></p><audio id="audio" preload="metadata" playsinline hidden></audio>
+<div class="export-row"><button id="export" class="primary">Download video</button><button id="subs" class="secondary">Download subtitles</button></div><p class="small" id="videoStatus" role="status"></p><a id="saveAgain" hidden>Save video file</a>
+</div><fieldset id="editor"><legend class="sr">Caption editor</legend>
+<div class="tabs" role="tablist" aria-label="Editor sections"><button type="button" role="tab" id="tab-text" aria-controls="panel-text" aria-selected="true">Text</button><button type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false">Design</button><button type="button" role="tab" id="tab-timing" aria-controls="panel-timing" aria-selected="false">Timing</button></div>
+<div class="sheet" role="tabpanel" aria-labelledby="tab-text" id="panel-text"><h3>Caption text</h3><div class="field"><span class="label">Language</span><div class="segments" data-setting="language" aria-label="Caption language"></div></div>
+<div class="field"><span class="label">Verse heading</span><div class="switchrow"><span id="label-name">Sūrah name</span><button id="showName" class="switch" role="switch" aria-labelledby="label-name"></button></div><div class="switchrow"><span id="label-number">Āyah number</span><button id="showNumber" class="switch" role="switch" aria-labelledby="label-number"></button></div></div>
+<p class="source-note" id="translationNote">English translation by M. M. Pickthall.</p></div>
+<div class="sheet" role="tabpanel" aria-labelledby="tab-design" id="panel-design" hidden><h3>Video design</h3>
+<div class="field"><span class="label">Aspect ratio</span><div class="segments ratios" data-setting="shape" aria-label="Aspect ratio"></div><div class="two" id="customRatio" hidden><label>Ratio width<input type="number" id="ratioW" min="1" max="100" step="1"></label><label>Ratio height<input type="number" id="ratioH" min="1" max="100" step="1"></label></div><p class="small" id="ratioHint" role="status"></p></div>
+<div class="field"><span class="label">Caption size</span><div class="segments" data-setting="size" aria-label="Caption size"></div></div>
+<div class="field"><span class="label">Position</span><div class="segments" data-setting="position" aria-label="Caption position"></div></div>
+<div class="field" id="fontField"><span class="label">English typeface</span><div class="segments" data-setting="font" aria-label="English typeface"></div></div>
+<div class="field"><span class="label">Colours</span><div id="colourTargets" class="colour-targets" aria-label="Colour to edit"></div><div id="swatches" class="swatches" aria-label="Colour swatches"></div><label class="hexlabel">Custom hex<input id="hex" type="text" maxlength="7" autocomplete="off" spellcheck="false" autocapitalize="characters" aria-label="Custom hex colour"></label><p id="hexHelp" class="small" role="status"></p></div>
+<button id="resetStyle" class="linkbtn">Restore standard design</button></div>
+<div class="sheet" role="tabpanel" aria-labelledby="tab-timing" id="panel-timing" hidden><h3>Caption timing</h3><div class="field"><label class="sliderhead" for="fadeIn">Fade in <output id="inRead" for="fadeIn"></output></label><input id="fadeIn" class="rail" type="range" min="0" max="1.2" step=".05"></div>
+<div class="field"><label class="sliderhead" for="fadeOut">Fade out <output id="outRead" for="fadeOut"></output></label><input id="fadeOut" class="rail" type="range" min="0" max="1.2" step=".05"></div><p class="small">Automatic captions hold through the reciter’s ending. Fade-out uses the pause that follows. SRT files contain text and timing only.</p>
+<div class="divider"></div><h4>Adjust an āyah</h4><div class="field"><label class="label" for="cuePick">Caption</label><button class="pick" id="cuePick" aria-haspopup="dialog"></button><button class="linkbtn" id="listenCue">Play from here</button></div>
+<div class="two"><div><label class="label" for="surahPick">Sūrah</label><button id="surahPick" class="pick" aria-haspopup="dialog"></button></div><label>Āyah<input type="number" id="cueAyah" min="1" step="1"></label></div>
+<div class="two"><label>Start (seconds)<input type="number" id="cueStart" min="0" step="0.001"></label><label>End (seconds)<input type="number" id="cueEnd" min="0" step="0.001"></label></div><div class="small-actions"><button class="linkbtn" id="useStart">Start at playhead</button><button class="linkbtn" id="useEnd">End at playhead</button></div>
+<button class="secondary" id="applyCue">Apply edit</button><div class="small-actions"><button class="linkbtn" id="addCue">Add caption</button><button class="linkbtn" id="removeCue">Remove caption</button></div><button class="linkbtn" id="restore">Restore automatic timings</button><p class="small" id="editStatus" role="status"></p></div></fieldset></div></section>
+<section id="failure" hidden class="notice" role="alert"><h2>Couldn’t caption this recording</h2><p id="errorText"></p><div class="export-row"><button class="primary" id="retry">Try again</button><button class="secondary" id="reset">Choose another file</button></div></section>
+<input id="file" type="file" accept="audio/*,video/*,.mp3,.wav,.m4a,.mp4,.ogg,.opus,.aac,.flac,.webm,.mov,.aiff" hidden></main>
+<div id="picker" hidden><div class="pick-card" role="dialog" aria-modal="true" aria-labelledby="pickTitle"><div class="pick-head"><h3 id="pickTitle"></h3><button class="secondary" id="closePick">Close</button></div><input id="pickSearch" type="search" aria-label="Filter choices" placeholder="Search"><div id="pickList" class="pick-list"></div></div></div>
+<footer><div class="wrap foot"><span>Āyah Captions</span><details><summary>Text &amp; recognition</summary><p>Arabic from <a href="https://github.com/quran/quran-ios">Quran for iOS</a>. English by <a href="https://tanzil.net/trans/en.pickthall">M. M. Pickthall</a>. Recognition by <a href="https://tilawa.dev/">Tilawa</a>. Captions use the Ḥafṣ reading and display the whole āyah, including for excerpts.</p></details></div></footer>
+<script id="verse-data" type="application/octet-stream">
 H4sIAAAAAAAC/+y9a28c15ku+ldK/hISoPQDrA+GncSxZqLYJ85sYTDZH4rd1ewKu6t6qrrF9N44wFC8iGYcsjXZkDbmAAI8GscKLVmiJV/oXyJBf+as97retaqqSfkyew5wPsQRu6urq9flXe/leZ/nn/7nG0U6zt548423R5ffTdNpPkzfWHsjrdL1vPcbeufFs5fHLw9e/uuL05dHL/728jh58dnL3Zf/+nLb/fnZi5OX
 ixeP8Y2F++DNrKqz+o03/+mf3njx0L3z7NUnL/deLpKXp+4juy/vvDx6eZv/dLdzf754jFccvXz6cj964+Xi5SF82N32WpFMh1kCj5qUg+Tt0SgdruFL72RFNsh7WTGlv69nVS8fzEZX3vjva//0Btzu1SfwfC/33P8/cQ/vnmJhngR/1EP3J323u+gMH2YXPoJPsP/yyD3BB1Wa11myniXTUr7/12XVh8eB771RVqN+vabf
 +jq/7nfn/449fqjFyx24z6H788AMrftld/hh4YbX03qaVfJov0jn8M+/m/U3xnB/vOOLT/F6eJTP3D2PEvidL87c73/48pgG6sC90HqVm1Q37e5q/spj+g1ZspKOyiJbTbayZKus6mE+uZrEb6T1ZjIoq2SYjSY6SbdxchZ498/oF30Fvwhm5+XTF9/AN+PsuF98LN//8haPIczPh8NyK5nV+IPrqZusjeE0maTTIf/crxo3
@@ -3495,18 +3485,17 @@ GJeWl837d5puQYiNZwaf0ogehJ2YBIXRig1YBlMMySHDdcF3exqLJMtFbVxm/JJqJi74Bp77NtxDriQY
 8J4+gshA40HcZVDPdlF0Vl0GN8q00Kou8wRaUcv6V3T4B5QZOQF4ZlDKAw+EcQ3xN91HzdP2FhjSJ312phwm/cFqN9uIdS9ubPX6SVIu2sH4yS281wToJhZr0+FvYxmLRQ69WvC0p3XEBUI0/s3VK6pmDs0JM9XRDsQDmv4udc+bu9Nv2vosLcnajKQiDM9QMSq7pCGmTkEaU5PAGvwbTRn2DOKMAxTewHXW/bRwP83Dc7RC
 LgttZPBnZFKvtSF6FdQlvib8PXgdqE3odvwhfJY+ZyTr2SDmB7243oXKmOw0fjk62DEP/0XkO3Q/Njw/cxn8ijdos4QMYVNA2KYyAJbSU0AYbck2ggm/YCU9gynUzvgCEnP8tncIaGcCinVVp7lia+WV65I+Iwr37EBb0CgkPfCOL/GhgJU42sKN36gKQqElL9OVcwa11mnMFXhhtWRMuwAVsgMLrG71Rly2lW3mgNRwMX27
 1x4l3fF5oxMKASt/R+Ej47+cBrZY3dhjp/mdDMxmWToB/xOlamuR1KJbh49LPn7iVS5y8bTjEMXLP3LZI3o5OBW/5EJC8Icql/GLNj4if7pZRIeMTAwOrE41wDoNEY3htaPTsszdQoJ7dSsBxLYb+na8nclYc8Jv8ZHz1qICY0+FdQS+PtUYTTsl/qgWZuBtAX3gWxnhJj3NN1lOAoz+ojjV/uv/AdjhUaqQtCEA
-</script><script></script><script>
-(async function(){
-  const b64=document.getElementById('verse-data').textContent.replace(/\s/g,'');
-  const bytes=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
-  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-  globalThis.QURAN=await new Response(stream).json();
-  const WORKER_SOURCE = "/* Match short, overlapping stretches of timed phonemes against the complete \u1e24af\u1e63 reference. */\nfunction makeIndex(verses) {\n  const keys = [], ends = [], parts = [], grams = new Map();\n  let end = 0;\n  for (const verse of verses) {\n    const phones = verse.p.replaceAll('|', '');\n    keys.push([verse.s, verse.a]);\n    parts.push(phones);\n    end += phones.length;\n    ends.push(end);\n  }\n  const text = parts.join('');\n  for (let i = 0; i + 5 <= text.length; i++) {\n    const gram = text.slice(i, i + 5);\n    const positions = grams.get(gram);\n    if (positions) positions.push(i); else grams.set(gram, [i]);\n  }\n  return {text, grams, keys, ends};\n}\n\nfunction verseAt(index, position) {\n  let lo = 0, hi = index.ends.length;\n  while (lo < hi) {\n    const mid = (lo + hi) >>> 1;\n    if (position < index.ends[mid]) hi = mid; else lo = mid + 1;\n  }\n  return lo;\n}\n\n// Smith\u2013Waterman with free endpoints accommodates excerpt cuts, breaths and restarts.\nfunction fitWindow(query, ref, offset) {\n  const width = ref.length + 1, trace = new Uint8Array((query.length + 1) * width);\n  let prev = new Int16Array(width), next = new Int16Array(width), best = 0, row = 0, col = 0;\n  for (let i = 1; i <= query.length; i++) {\n    for (let j = 1; j < width; j++) {\n      const diag = prev[j - 1] + (query[i - 1] === ref[j - 1] ? 3 : -2);\n      const up = prev[j] - 3, left = next[j - 1] - 3;\n      const score = Math.max(0, diag, up, left);\n      next[j] = score;\n      trace[i * width + j] = score === 0 ? 0 : score === diag ? 1 : score === up ? 2 : 3;\n      if (score > best) { best = score; row = i; col = j; }\n    }\n    [prev,next] = [next,prev];\n  }\n  const hits = [];\n  let i = row, j = col;\n  while (i && j) {\n    const step = trace[i * width + j];\n    if (!step) break;\n    if (step === 1) {\n      if (query[i-1] === ref[j-1]) hits.push([i-1,offset+j-1]);\n      i--; j--;\n    } else if (step === 2) i--; else j--;\n  }\n  hits.reverse();\n  return {score:best, hits};\n}\n\nfunction findWindow(index, phones) {\n  const votes = new Map(), query = phones.map(t => t.p).join('');\n  for (let i = 0; i + 5 <= query.length; i += 2) {\n    const places = index.grams.get(query.slice(i,i+5));\n    if (!places || places.length > 420) continue;\n    for (const p of places) {\n      const bin = Math.floor((p-i)/12);\n      votes.set(bin, (votes.get(bin)||0) + 1/Math.sqrt(places.length));\n    }\n  }\n  const peaks = [...votes].sort((a,b) => b[1]-a[1]);\n  const sites = [], fits = [];\n  for (const [bin] of peaks) {\n    if (sites.some(p => Math.abs(bin-p) <= 2)) continue;\n    sites.push(bin);\n    const start = Math.max(0,bin*12-23), stop = Math.min(index.text.length,bin*12+query.length+38);\n    const fit = fitWindow(query,index.text.slice(start,stop),start);\n    if (fit.hits.length) fits.push(fit);\n    if (sites.length === 9) break;\n  }\n  fits.sort((a,b) => b.score-a.score);\n  const win = fits[0];\n  if (!win || win.hits.length < Math.max(8,query.length*.43) || win.score < query.length*1.03) return null;\n  const anchor = win.hits[Math.floor(win.hits.length/2)];\n  const other = fits.find(f => {\n    const near = f.hits.reduce((a,b) => Math.abs(b[0]-anchor[0]) < Math.abs(a[0]-anchor[0]) ? b : a);\n    return Math.abs((near[1]-near[0])-(anchor[1]-anchor[0])) > 18;\n  });\n  if (other && win.score - other.score < Math.max(5,win.score*.075)) return null;\n  return win;\n}\n\nfunction recognisePhones(index, tokens, duration) {\n  const heard = tokens.filter(t => t.p !== '|' && t.p !== '~' && t.conf >= .18);\n  if (heard.length < 8) return [];\n  const votes = heard.map(() => new Map());\n  // Wide windows resolve shared refrains. The shorter pass covers changes of passage.\n  for (const [size, stride] of [[76,30],[36,16]]) {\n    let last = -1;\n    for (let raw = 0; raw < heard.length; raw += stride) {\n      const start = Math.max(0,Math.min(raw, heard.length-size));\n      if (start === last) break;\n      last = start;\n      const part = heard.slice(start,start+size), win = findWindow(index,part);\n      if (!win) continue;\n      const weight = win.score / part.length * Math.sqrt(win.hits.length);\n      for (const [q,r] of win.hits) {\n        const label = verseAt(index,r), tally = votes[start+q];\n        tally.set(label, (tally.get(label)||0) + weight);\n      }\n    }\n    if (heard.length <= 36) break;\n  }\n  const runs = [];\n  for (let i = 0; i < heard.length; i++) {\n    const tally = [...votes[i]].sort((a,b)=>b[1]-a[1]);\n    if (!tally.length || (tally[1] && tally[1][1] > .8*tally[0][1])) continue;\n    const label = tally[0][0], {start,end} = heard[i], prev = runs.at(-1);\n    if (prev && prev.label === label && start-prev.end < 2.8) {\n      prev.end = end; prev.count++;\n    } else runs.push({label,start,end,count:1});\n  }\n  const kept = runs.filter(r=>r.count>=3);\n  const cues = [];\n  for (let i = 0; i < kept.length; i++) {\n    const run = kept[i], prev = cues.at(-1), [s,a] = index.keys[run.label];\n    const start = Math.max(0,run.start-.12);\n    if (prev && start-prev.end < .55) prev.end = Math.max(prev.start+.001,start);\n    const end = Math.min(duration,run.end+.16);\n    if (end > start) cues.push({s,a,start,end});\n  }\n  return cues;\n}\n\nconst ORT = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.30.0/dist/';\nconst SDK = 'https://cdn.jsdelivr.net/npm/@tilawa/core@2.0.1/dist/runtime/';\nconst ASSETS = 'https://tilawa.dev/v2/';\nconst notify = (title, detail, value) => postMessage({type:'progress',title,detail,value});\nasync function checkedAsset(path, sha, progress) {\n  const url = ASSETS + path;\n  let cache;\n  try { cache = await caches.open('ayah-captions-assets-v1'); } catch {}\n  const old = await cache?.match(url);\n  if (old) return old.arrayBuffer();\n  const response = await fetch(url);\n  if (!response.ok) throw new Error('Recognition files could not be downloaded ('+response.status+').');\n  let bytes;\n  if (progress && response.body) {\n    const reader = response.body.getReader(), chunks=[];\n    const total = Number(response.headers.get('content-length')) || 0;\n    let size = 0;\n    for (;;) {\n      const {value,done} = await reader.read();\n      if (done) break;\n      chunks.push(value); size += value.byteLength; progress(size,total);\n    }\n    bytes = await new Blob(chunks).arrayBuffer();\n  } else bytes = await response.arrayBuffer();\n  const digest = await crypto.subtle.digest('SHA-256',bytes);\n  const hex = [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');\n  if (hex !== sha) throw new Error('A recognition file was incomplete. Please retry.');\n  try { await cache?.put(url,new Response(bytes)); } catch {}\n  return bytes;\n}\nlet engine;\nasync function prepare(full) {\n  if (engine) return engine;\n  const tier = full ? 'full' : 'lite';\n  const base = 'models/tilawa-v2-'+tier+'-c16-l128-int8/1/';\n  const hash = full ? '755f72bd74d7a1867823ad1a5849c04439454a0fbf571713a49168a01c157f8a' : '46a9eb19dd20174dd7236364202f98d6f35027c6aba9e1c550d4ad69f34557af';\n  const manifestHash = full ? '098d745951c1d4e472e577d9020711c7c992fa9be6ea19975957d03a43184b2c' : '59d3cf7b005014bdac542a1400dff68a2130b8722b3c6ab2c1fe2f569d220046';\n  notify('Loading the recogniser','The model downloads on first use.');\n  const [ort,{createListener},{ortBackend},manifestBytes,refBytes,model] = await Promise.all([\n    import(ORT+'ort.wasm.min.mjs'),import(SDK+'listener.js'),import(SDK+'ort.js'),\n    checkedAsset(base+'manifest.json',manifestHash),\n    checkedAsset('reference/ref-v3.json','e99a307aec4fd5d5d5bf8f3ad0d9dcb7f6f92c92f3e98c56a0ece874482d1c37'),\n    checkedAsset(base+'model.onnx',hash,(n,t)=>notify('Downloading the recogniser',Math.ceil(n/1048576)+' MB downloaded',n/(t||(full?67805289:24684101))))\n  ]);\n  ort.env.wasm.numThreads = 1;\n  ort.env.wasm.wasmPaths = ORT;\n  notify('Preparing the recogniser','Opening the Qur\u2019an reference and audio model.');\n  const manifest = JSON.parse(new TextDecoder().decode(manifestBytes));\n  const index = makeIndex(JSON.parse(new TextDecoder().decode(refBytes)).ayahs);\n  const backend = await ortBackend(ort,new Uint8Array(model),'wasm',{executionProviders:['wasm']});\n  engine = {createListener,model:{manifest,backend},index};\n  return engine;\n}\nonmessage = async ({data}) => {\n  try {\n    const {samples,full} = data;\n    const {model,createListener,index} = await prepare(full);\n    const listener = createListener(model,{posteriors:false,heads:false}), tokens=[];\n    const collect = (e) => {\n      if (!e) return;\n      for (const t of e.phonemes) tokens.push({p:t.p,conf:t.conf,start:t.start*e.frameMs/1000,end:(t.end+1)*e.frameMs/1000});\n    };\n    notify('Listening to the recitation','Finding the s\u016brah and verse timings.',0);\n    for (let i=0;i<samples.length;i+=32000) {\n      collect(await listener.push(samples.subarray(i,i+32000),16000));\n      notify('Listening to the recitation','Finding the s\u016brah and verse timings.',Math.min(1,(i+32000)/samples.length));\n    }\n    collect(await listener.end());\n    notify('Matching the \u0101y\u0101t','Checking the recognised sounds against the Qur\u2019an.');\n    postMessage({type:'done',cues:recognisePhones(index,tokens,samples.length/16000)});\n  } catch (e) {\n    postMessage({type:'error',message:e.message||String(e)});\n  }\n};\n";
+</script>
+<script>(async()=>{
+const packed=Uint8Array.from(atob(document.getElementById('verse-data').textContent),x=>x.charCodeAt(0));
+const QURAN=JSON.parse(await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+const WORKER_SOURCE = "/* Match short, overlapping stretches of timed phonemes against the complete \u1e24af\u1e63 reference. */\nfunction makeIndex(verses) {\n  const keys = [], ends = [], parts = [], grams = new Map();\n  let end = 0;\n  for (const verse of verses) {\n    const phones = verse.p.replaceAll('|', '');\n    keys.push([verse.s, verse.a]);\n    parts.push(phones);\n    end += phones.length;\n    ends.push(end);\n  }\n  const text = parts.join('');\n  for (let i = 0; i + 5 <= text.length; i++) {\n    const gram = text.slice(i, i + 5);\n    const positions = grams.get(gram);\n    if (positions) positions.push(i); else grams.set(gram, [i]);\n  }\n  return {text, grams, keys, ends};\n}\n\nfunction verseAt(index, position) {\n  let lo = 0, hi = index.ends.length;\n  while (lo < hi) {\n    const mid = (lo + hi) >>> 1;\n    if (position < index.ends[mid]) hi = mid; else lo = mid + 1;\n  }\n  return lo;\n}\n\n// Smith\u2013Waterman with free endpoints accommodates excerpt cuts, breaths and restarts.\nfunction fitWindow(query, ref, offset) {\n  const width = ref.length + 1, trace = new Uint8Array((query.length + 1) * width);\n  let prev = new Int16Array(width), next = new Int16Array(width), best = 0, row = 0, col = 0;\n  for (let i = 1; i <= query.length; i++) {\n    for (let j = 1; j < width; j++) {\n      const diag = prev[j - 1] + (query[i - 1] === ref[j - 1] ? 3 : -2);\n      const up = prev[j] - 3, left = next[j - 1] - 3;\n      const score = Math.max(0, diag, up, left);\n      next[j] = score;\n      trace[i * width + j] = score === 0 ? 0 : score === diag ? 1 : score === up ? 2 : 3;\n      if (score > best) { best = score; row = i; col = j; }\n    }\n    [prev,next] = [next,prev];\n  }\n  const hits = [];\n  let i = row, j = col;\n  while (i && j) {\n    const step = trace[i * width + j];\n    if (!step) break;\n    if (step === 1) {\n      if (query[i-1] === ref[j-1]) hits.push([i-1,offset+j-1]);\n      i--; j--;\n    } else if (step === 2) i--; else j--;\n  }\n  hits.reverse();\n  return {score:best, hits};\n}\n\nfunction findWindow(index, phones) {\n  const votes = new Map(), query = phones.map(t => t.p).join('');\n  for (let i = 0; i + 5 <= query.length; i += 2) {\n    const places = index.grams.get(query.slice(i,i+5));\n    if (!places || places.length > 420) continue;\n    for (const p of places) {\n      const bin = Math.floor((p-i)/12);\n      votes.set(bin, (votes.get(bin)||0) + 1/Math.sqrt(places.length));\n    }\n  }\n  const peaks = [...votes].sort((a,b) => b[1]-a[1]);\n  const sites = [], fits = [];\n  for (const [bin] of peaks) {\n    if (sites.some(p => Math.abs(bin-p) <= 2)) continue;\n    sites.push(bin);\n    const start = Math.max(0,bin*12-23), stop = Math.min(index.text.length,bin*12+query.length+38);\n    const fit = fitWindow(query,index.text.slice(start,stop),start);\n    if (fit.hits.length) fits.push(fit);\n    if (sites.length === 9) break;\n  }\n  fits.sort((a,b) => b.score-a.score);\n  const win = fits[0];\n  if (!win || win.hits.length < Math.max(8,query.length*.43) || win.score < query.length*1.03) return null;\n  const anchor = win.hits[Math.floor(win.hits.length/2)];\n  const other = fits.find(f => {\n    const near = f.hits.reduce((a,b) => Math.abs(b[0]-anchor[0]) < Math.abs(a[0]-anchor[0]) ? b : a);\n    return Math.abs((near[1]-near[0])-(anchor[1]-anchor[0])) > 18;\n  });\n  if (other && win.score - other.score < Math.max(5,win.score*.075)) return null;\n  return win;\n}\n\nfunction recognisePhones(index, tokens, duration) {\n  const heard = tokens.filter(t => t.p !== '|' && t.p !== '~' && t.conf >= .18);\n  if (heard.length < 8) return [];\n  const votes = heard.map(() => new Map());\n  // Wide windows resolve shared refrains. The shorter pass covers changes of passage.\n  for (const [size, stride] of [[76,30],[36,16]]) {\n    let last = -1;\n    for (let raw = 0; raw < heard.length; raw += stride) {\n      const start = Math.max(0,Math.min(raw, heard.length-size));\n      if (start === last) break;\n      last = start;\n      const part = heard.slice(start,start+size), win = findWindow(index,part);\n      if (!win) continue;\n      const weight = win.score / part.length * Math.sqrt(win.hits.length);\n      for (const [q,r] of win.hits) {\n        const label = verseAt(index,r), tally = votes[start+q];\n        tally.set(label, (tally.get(label)||0) + weight);\n      }\n    }\n    if (heard.length <= 36) break;\n  }\n  const runs = [];\n  for (let i = 0; i < heard.length; i++) {\n    const tally = [...votes[i]].sort((a,b)=>b[1]-a[1]);\n    if (!tally.length || (tally[1] && tally[1][1] > .8*tally[0][1])) continue;\n    const label = tally[0][0], {start,end} = heard[i], prev = runs.at(-1);\n    if (prev && prev.label === label && start-prev.end < 2.8) {\n      prev.end = end; prev.count++;\n    } else runs.push({label,start,end,count:1});\n  }\n  const kept = runs.filter(r=>r.count>=3);\n  const cues = [];\n  for (let i = 0; i < kept.length; i++) {\n    const run = kept[i], prev = cues.at(-1), [s,a] = index.keys[run.label];\n    const start = Math.max(0,run.start-.12);\n    if (prev && start-prev.end < .55) prev.end = Math.max(prev.start+.001,start);\n    const end = Math.min(duration,run.end+.16);\n    if (end > start) cues.push({s,a,start,end});\n  }\n  return cues;\n}\n\n// A sustained vowel can produce a single CTC token followed by seconds of sound.\n// Use the recording itself to locate its release and keep the reference through it.\nfunction followRecitation(cues, samples, sampleRate) {\n  if (!cues.length) return [];\n  const block = Math.round(sampleRate * .02);\n  const step = block / sampleRate, duration = samples.length / sampleRate;\n  const levels = new Float32Array(Math.ceil(samples.length / block));\n  const histogram = new Uint32Array(101);\n  for (let i=0; i<levels.length; i++) {\n    let power=0;\n    const stop=Math.min(samples.length,(i+1)*block);\n    for (let j=i*block;j<stop;j++) power+=samples[j]*samples[j];\n    levels[i]=10*Math.log10(power/(stop-i*block)+1e-12);\n    histogram[Math.max(0,Math.min(100,Math.round(levels[i])+100))]++;\n  }\n  function percentileHistogram(frac) {\n    let sum=0;\n    for (let bin=0;bin<101;bin++) { sum+=histogram[bin]; if(sum>=levels.length*frac)return bin-100; }\n    return 0;\n  }\n  const quiet=percentileHistogram(.1), loud=percentileHistogram(.9);\n  function threshold(t) {\n    const index=Math.floor(t/step);\n    const local=levels.slice(Math.max(0,index-40),Math.min(levels.length,index+8)).sort();\n    const peak=local[Math.floor(local.length*.8)]??loud;\n    return Math.min(peak-8, Math.max(-72,Math.min(quiet+5,loud-12),peak-17));\n  }\n  const output=[];\n  const located=cues.map(c=>({...c}));\n  for(let i=0;i<located.length;i++){\n    const c=located[i], gate=threshold(c.start);\n    const first=Math.floor(c.start/step);\n    const limit=Math.min(levels.length-2,Math.floor(Math.min(c.end,c.start+1.55)/step));\n    let k=first;\n    while(k<limit && levels[k]>gate)k++;\n    if(k-first>10)continue;\n    let resume=k;\n    while(resume<limit && !(levels[resume]>gate && levels[resume+1]>gate && levels[resume+2]>gate))resume++;\n    if(resume-k>=(k-first>5?22:12) && resume<limit) c.start=Math.max(c.start,resume*step-.045);\n  }\n  for(let i=0;i<located.length;i++){\n    const c=located[i], boundary=located[i+1]?.start??duration;\n    const gate=threshold(c.end), gapFrames=13;\n    let lastSound=Math.min(boundary,c.end), quietFrames=0;\n    const first=Math.max(0,Math.floor((c.end-.14)/step));\n    for(let k=first;k<levels.length && k*step<boundary;k++){\n      if(levels[k]>=gate) {lastSound=Math.max(lastSound,Math.min(boundary,(k+1)*step));quietFrames=0;}\n      else if(++quietFrames>=gapFrames)break;\n    }\n    const voiceEnd=Math.min(boundary,lastSound+.045);\n    const previous=output.at(-1);\n    // CTC can split a single elongated vowel into two matches for the same \u0101yah.\n    // A real pause remains a separate cue so a repeated verse can enter again.\n    if(previous && previous.s===c.s && previous.a===c.a && c.start-previous.voiceEnd<.035){\n      previous.voiceEnd=voiceEnd;previous.end=voiceEnd;\n    }else if(voiceEnd>c.start)output.push({...c,end:voiceEnd,voiceEnd});\n  }\n  return output;\n}\n\nconst ORT = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.30.0/dist/';\nconst SDK = 'https://cdn.jsdelivr.net/npm/@tilawa/core@2.0.1/dist/runtime/';\nconst ASSETS = 'https://tilawa.dev/v2/';\nconst notify = (title, detail, value) => postMessage({type:'progress',title,detail,value});\nasync function checkedAsset(path, sha, progress) {\n  const url = ASSETS + path;\n  let cache;\n  try { cache = await caches.open('ayah-captions-assets-v1'); } catch {}\n  const old = await cache?.match(url);\n  if (old) return old.arrayBuffer();\n  const response = await fetch(url);\n  if (!response.ok) throw new Error('Recognition files could not be downloaded ('+response.status+').');\n  let bytes;\n  if (progress && response.body) {\n    const reader = response.body.getReader(), chunks=[];\n    const total = Number(response.headers.get('content-length')) || 0;\n    let size = 0;\n    for (;;) {\n      const {value,done} = await reader.read();\n      if (done) break;\n      chunks.push(value); size += value.byteLength; progress(size,total);\n    }\n    bytes = await new Blob(chunks).arrayBuffer();\n  } else bytes = await response.arrayBuffer();\n  const digest = await crypto.subtle.digest('SHA-256',bytes);\n  const hex = [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');\n  if (hex !== sha) throw new Error('A recognition file was incomplete. Please retry.');\n  try { await cache?.put(url,new Response(bytes)); } catch {}\n  return bytes;\n}\nlet engine;\nasync function prepare(full) {\n  if (engine) return engine;\n  const tier = full ? 'full' : 'lite';\n  const base = 'models/tilawa-v2-'+tier+'-c16-l128-int8/1/';\n  const hash = full ? '755f72bd74d7a1867823ad1a5849c04439454a0fbf571713a49168a01c157f8a' : '46a9eb19dd20174dd7236364202f98d6f35027c6aba9e1c550d4ad69f34557af';\n  const manifestHash = full ? '098d745951c1d4e472e577d9020711c7c992fa9be6ea19975957d03a43184b2c' : '59d3cf7b005014bdac542a1400dff68a2130b8722b3c6ab2c1fe2f569d220046';\n  notify('Loading the recogniser','The model downloads on first use.');\n  const [ort,{createListener},{ortBackend},manifestBytes,refBytes,model] = await Promise.all([\n    import(ORT+'ort.wasm.min.mjs'),import(SDK+'listener.js'),import(SDK+'ort.js'),\n    checkedAsset(base+'manifest.json',manifestHash),\n    checkedAsset('reference/ref-v3.json','e99a307aec4fd5d5d5bf8f3ad0d9dcb7f6f92c92f3e98c56a0ece874482d1c37'),\n    checkedAsset(base+'model.onnx',hash,(n,t)=>notify('Downloading the recogniser',Math.ceil(n/1048576)+' MB downloaded',n/(t||(full?67805289:24684101))))\n  ]);\n  ort.env.wasm.numThreads = 1;\n  ort.env.wasm.wasmPaths = ORT;\n  notify('Preparing the recogniser','Opening the Qur\u2019an reference and audio model.');\n  const manifest = JSON.parse(new TextDecoder().decode(manifestBytes));\n  const index = makeIndex(JSON.parse(new TextDecoder().decode(refBytes)).ayahs);\n  const backend = await ortBackend(ort,new Uint8Array(model),'wasm',{executionProviders:['wasm']});\n  engine = {createListener,model:{manifest,backend},index};\n  return engine;\n}\nonmessage = async ({data}) => {\n  try {\n    const {samples,full} = data;\n    const {model,createListener,index} = await prepare(full);\n    const listener = createListener(model,{posteriors:false,heads:false}), tokens=[];\n    const collect = (e) => {\n      if (!e) return;\n      for (const t of e.phonemes) tokens.push({p:t.p,conf:t.conf,start:t.start*e.frameMs/1000,end:(t.end+1)*e.frameMs/1000});\n    };\n    notify('Listening to the recitation','Finding the s\u016brah and verse timings.',0);\n    for (let i=0;i<samples.length;i+=32000) {\n      collect(await listener.push(samples.subarray(i,i+32000),16000));\n      notify('Listening to the recitation','Finding the s\u016brah and verse timings.',Math.min(1,(i+32000)/samples.length));\n    }\n    collect(await listener.end());\n    notify('Matching the \u0101y\u0101t','Checking the recognised sounds against the Qur\u2019an.');\n    const cues=recognisePhones(index,tokens,samples.length/16000);\n    postMessage({type:'done',cues:followRecitation(cues,samples,16000)});\n  } catch (e) {\n    postMessage({type:'error',message:e.message||String(e)});\n  }\n};\n";
 'use strict';
 const $ = id => document.getElementById(id);
 const audio = $('audio');
 let currentFile, currentURL, lastDownload, worker, generation = 0, cues = [], exportAbort;
-let lastCue, frame, exporting = false;
+let lastCue, lastOpacity=-1, frame, exporting = false;
+const SURA_NAMES={1:'Al-Fātiḥah'};
 function show(id) {
   for (const name of ['home','busy','result','failure']) $(name).hidden = name !== id;
 }
@@ -3519,7 +3508,7 @@ function reset() {
   if (lastDownload) URL.revokeObjectURL(lastDownload);
   currentURL=null; lastDownload=null; currentFile=null; cues=[]; lastCue=undefined;
   $('file').value=''; $('saveAgain').hidden=true; $('videoStatus').textContent='';
-  $('verseDetails').open=false;
+  durationSeconds=0;useTab('text');
   show('home');
 }
 function progress(title,detail,value) {
@@ -3529,19 +3518,34 @@ function progress(title,detail,value) {
 }
 function fail(message) { $('errorText').textContent=message; show('failure'); }
 const clock = seconds => Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0');
-function cueAt(seconds) {
-  let lo=0, hi=cues.length;
-  while (lo<hi) {let mid=(lo+hi)>>>1; if(cues[mid].start<=seconds) lo=mid+1; else hi=mid;}
-  const c=cues[lo-1]; return c && seconds<c.end ? c : null;
+function captionAt(t,config){
+  let lo=0,hi=cues.length;
+  while(lo<hi){const mid=(lo+hi)>>>1;if(cues[mid].start<=t)lo=mid+1;else hi=mid;}
+  const idx=lo-1,c=cues[idx];if(!c)return {cue:null,alpha:0};
+  const next=cues[lo]?.start??durationSeconds;
+  // Automatic fades occupy the pause after the audible release. A manual end is exact.
+  const auto=Number.isFinite(c.voiceEnd);
+  const end=auto?Math.min(durationSeconds,next,c.end+config.fadeOut):c.end;
+  if(t>=end)return {cue:null,alpha:0};
+  const entry=Math.min(config.fadeIn,(c.end-c.start)*.4);
+  const exit=auto?end-c.end:Math.min(config.fadeOut,(c.end-c.start)*.4);
+  const smooth=v=>{v=Math.min(1,Math.max(0,v));return v*v*(3-2*v);};
+  const incoming=entry?smooth((t-c.start)/entry):1;
+  const outgoing=exit?smooth((end-t)/exit):1;
+  return {cue:c,alpha:Math.min(incoming,outgoing)};
 }
-function info(c) { const chapter=QURAN[c.s-1]; const [ar,en]=chapter.verses[c.a-1]; return {ar,en,ref:chapter.name+' · '+c.s+':'+c.a}; }
-function paint() {
-  const c=cueAt(audio.currentTime);
-  if (c===lastCue) return;
-  lastCue=c;
+function info(c){const chapter=QURAN[c.s-1],name=SURA_NAMES[c.s]||chapter.name,[ar,en]=chapter.verses[c.a-1];return {ar,en,name,number:c.s+':'+c.a,ref:name+' · '+c.s+':'+c.a};}
+function heading(v,config){return [config.showName?v.name:'',config.showNumber?v.number:''].filter(Boolean).join(' · ');}
+function parts(c,config){const v=info(c);return [heading(v,config),config.language!=='english'?v.ar:'',config.language!=='arabic'?v.en:''].filter(Boolean);}
+function paint(){
+  if(!durationSeconds)return;
   const config=settings();
-  draw(preview.getContext('2d',{alpha:false}),c,config);
-  $('accessibleCaption').textContent=c?[config.reference?info(c).ref:'',info(c).ar,config.translation?info(c).en:''].filter(Boolean).join(' · '):'';
+  let {cue,alpha}=captionAt(audio.currentTime,config);
+  // Before playback, let the first āyah act as a full-brightness styling preview.
+  if(audio.paused&&audio.currentTime===0&&!audio.ended&&cues.length){cue=cues[0];alpha=1;}
+  alpha=Math.round(alpha*255)/255;if(lastCue===cue&&lastOpacity===alpha)return;
+  if(lastCue!==cue)$('accessibleCaption').textContent=cue?parts(cue,config).join(' · '):'';
+  lastCue=cue;lastOpacity=alpha;draw(preview.getContext('2d',{alpha:false}),cue,config,alpha);
 }
 function tick() { paint(); if (!audio.paused && !audio.ended) frame=requestAnimationFrame(tick); }
 audio.addEventListener('play',()=>{cancelAnimationFrame(frame);tick();});
@@ -3553,7 +3557,7 @@ function passageName() {
     if(g && c.s===g.s && (c.a===g.end||c.a===g.end+1)) g.end=c.a;
     else groups.push({s:c.s,from:c.a,end:c.a});
   }
-  return groups.map(g=>QURAN[g.s-1].name+' '+g.s+':'+g.from+(g.from!==g.end?'–'+g.end:'')).join(' · ');
+  return groups.map(g=>(SURA_NAMES[g.s]||QURAN[g.s-1].name)+' '+g.s+':'+g.from+(g.from!==g.end?'–'+g.end:'')).join(' · ');
 }
 function ready(rows,duration) {
   cues=rows.filter(c => QURAN[c.s-1]?.verses[c.a-1] && c.end>c.start);
@@ -3562,7 +3566,6 @@ function ready(rows,duration) {
   $('sourceFile').textContent=currentFile.name;
   $('editStatus').textContent='';$('editor').disabled=false;
   refreshEditor();
-  $('quality').textContent='Listen through before sharing. You can adjust individual āyāt and timings below.';
   const format=supportedVideo();
   $('export').disabled=!format; $('export').textContent=format?'Download '+(format.includes('mp4')?'MP4':'WebM'):'Video export unavailable';
   if(!format) $('videoStatus').textContent='Use a browser with video recording support, or download the subtitles.';
@@ -3616,7 +3619,7 @@ function stamp(sec) {
 function basename(){return currentFile.name.replace(/\.[^.]+$/,'')+'-captioned';}
 function download(url,name){const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();}
 $('subs').onclick=()=>{
-  const text=cues.map((c,i)=>{const v=info(c);return (i+1)+'\r\n'+stamp(c.start)+' --> '+stamp(c.end)+'\r\n'+[...($('reference').checked?[v.ref]:[]),v.ar,...($('translation').checked?[v.en]:[])].join('\r\n')+'\r\n';}).join('\r\n');
+  const text=cues.map((c,i)=>{return (i+1)+'\r\n'+stamp(c.start)+' --> '+stamp(c.end)+'\r\n'+parts(c,settings()).join('\r\n')+'\r\n';}).join('\r\n');
   const url=URL.createObjectURL(new Blob(['\uFEFF',text],{type:'application/x-subrip;charset=utf-8'}));download(url,basename()+'.srt');setTimeout(()=>URL.revokeObjectURL(url),60000);
 };
 function supportedVideo(){
@@ -3628,31 +3631,40 @@ function lines(ctx,text,width){
   for(const word of text.split(/\s+/)){const next=line?line+' '+word:word;if(line && ctx.measureText(next).width>width){out.push(line);line=word;}else line=next;}
   if(line)out.push(line);return out;
 }
-function draw(ctx,c,config) {
-  const width=ctx.canvas.width,height=ctx.canvas.height;
-  ctx.fillStyle=config.background;ctx.fillRect(0,0,width,height);if(!c)return;
-  const {ref,ar,en}=info(c);
-  const base=Math.min(width,height), refSize=Math.round(base*.031), refH=config.reference?refSize*2:0;
-  let layout;
-  for(let size=Math.round(base*.092*Number(config.size));size>=12;size--){
-    const enSize=Math.round(size*.55);
-    const arFont=size+'px "Geeza Pro", "Traditional Arabic", "Noto Naskh Arabic", serif';
-    const enFont=enSize+'px '+config.font;
-    ctx.font=arFont;ctx.direction='rtl';const a=lines(ctx,ar,width*.87);
-    ctx.font=enFont;ctx.direction='ltr';const e=config.translation?lines(ctx,en,width*.85):[];
-    const total=refH+a.length*size*1.65+(e.length?15:0)+e.length*enSize*1.42;
-    layout={a,e,size,enSize,arFont,enFont,total};if(total<=height*.89)break;
+const layers=new WeakMap();
+function draw(ctx,c,config,alpha=1){
+  const {width,height}=ctx.canvas;
+  ctx.globalAlpha=1;ctx.fillStyle=config.background;ctx.fillRect(0,0,width,height);
+  if(!c||alpha<=0)return;
+  let cached=layers.get(ctx);
+  if(!cached||cached.c!==c||cached.config!==config||cached.layer.width!==width||cached.layer.height!==height){
+    const layer=cached?.layer||document.createElement('canvas');layer.width=width;layer.height=height;
+    renderText(layer.getContext('2d'),c,config);cached={c,config,layer};layers.set(ctx,cached);
   }
-  const {a,e,size,enSize,arFont,enFont,total}=layout;
-  const factor={middle:.5,top:.2,bottom:.8}[config.position];
-  const margin=height*.045;
+  ctx.globalAlpha=alpha;ctx.drawImage(cached.layer,0,0);ctx.globalAlpha=1;
+}
+function renderText(ctx,c,config){
+  const {width,height}=ctx.canvas,v=info(c),ref=heading(v,config),base=Math.min(width,height);
+  const refSize=Math.max(11,Math.round(base*.031)),refH=ref?refSize*2:0;
+  const arVisible=config.language!=='english',enVisible=config.language!=='arabic';
+  let layout;
+  for(let size=Math.round(base*.092*Number(config.size));size>=3;size--){
+    const enSize=Math.max(3,Math.round(size*(arVisible?.55:.72)));
+    const arFont=size+'px "Geeza Pro","Traditional Arabic","Noto Naskh Arabic",serif',enFont=enSize+'px '+config.font;
+    ctx.font=arFont;ctx.direction='rtl';const a=arVisible?lines(ctx,v.ar,width*.87):[];
+    ctx.font=enFont;ctx.direction='ltr';const e=enVisible?lines(ctx,v.en,width*.85):[];
+    const gap=a.length&&e.length?base*.021:0,total=refH+a.length*size*1.65+gap+e.length*enSize*1.42;
+    layout={a,e,size,enSize,arFont,enFont,total,gap};if(total<=height*.89)break;
+  }
+  const {a,e,size,enSize,arFont,enFont,total,gap}=layout;
+  const factor={middle:.5,top:.2,bottom:.8}[config.position],margin=height*.045;
   let y=margin+Math.max(0,height-2*margin-total)*factor;
   ctx.textAlign='center';ctx.textBaseline='middle';ctx.direction='ltr';
-  if(config.reference){ctx.font=refSize+'px sans-serif';ctx.fillStyle=config.englishColour;ctx.fillText(ref,width/2,y+refSize*.6);y+=refH;}
+  if(ref){ctx.font=refSize+'px sans-serif';ctx.fillStyle=enVisible?config.englishColour:config.arabicColour;ctx.fillText(ref,width/2,y+refSize*.6,width*.9);y+=refH;}
   ctx.direction='rtl';ctx.font=arFont;ctx.fillStyle=config.arabicColour;
-  for(const line of a){ctx.fillText(line,width/2,y+size*.81);y+=size*1.65;}
-  y+=15;ctx.direction='ltr';ctx.font=enFont;ctx.fillStyle=config.englishColour;
-  for(const line of e){ctx.fillText(line,width/2,y+enSize*.7);y+=enSize*1.42;}
+  for(const line of a){ctx.fillText(line,width/2,y+size*.81,width*.92);y+=size*1.65;}
+  y+=gap;ctx.direction='ltr';ctx.font=enFont;ctx.fillStyle=config.englishColour;
+  for(const line of e){ctx.fillText(line,width/2,y+enSize*.7,width*.92);y+=enSize*1.42;}
 }
 async function exportVideo(){
   if(exporting){exportAbort?.abort();return;}
@@ -3660,14 +3672,14 @@ async function exportVideo(){
   const job=generation,controller=new AbortController();exportAbort=controller;exporting=true;
   const button=$('export'),label=button.textContent;button.textContent='Cancel export';audio.pause();
   const config=settings();let context,stream,recorder,src,timer,visibility;
-  $('editor').disabled=true;$('another').disabled=true;audio.controls=false;
+  $('editor').disabled=true;$('another').disabled=true;$('play').disabled=true;$('seek').disabled=true;
   $('videoStatus').textContent='Preparing the video…';$('saveAgain').hidden=true;
   try{
     context=new AudioContext();await context.resume();const buffer=await context.decodeAudioData(await currentFile.arrayBuffer());
     if(controller.signal.aborted)return;
-    const canvas=document.createElement('canvas');[canvas.width,canvas.height]=shapes[config.shape];
+    const canvas=document.createElement('canvas');[canvas.width,canvas.height]=dimensions(config);
     const ctx=canvas.getContext('2d',{alpha:false}),dest=context.createMediaStreamDestination();
-    draw(ctx,cueAt(0),config);stream=canvas.captureStream(25);for(const t of dest.stream.getAudioTracks())stream.addTrack(t);
+    draw(ctx,null,config,0);stream=canvas.captureStream(25);for(const t of dest.stream.getAudioTracks())stream.addTrack(t);
     src=context.createBufferSource();src.buffer=buffer;src.connect(dest);
     recorder=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:2400000,audioBitsPerSecond:160000});
     const chunks=[];recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
@@ -3676,13 +3688,13 @@ async function exportVideo(){
     controller.signal.addEventListener('abort',stop,{once:true});
     visibility=()=>{if(document.hidden){controller.abort();if(job===generation)$('videoStatus').textContent='Export paused when this tab was hidden. Start it again with the page visible.';}};
     document.addEventListener('visibilitychange',visibility);
-    let shown,sec=-1,previousFrame=-1;
+    let shown,shownAlpha=-1,sec=-1,previousFrame=-1;
     const start=context.currentTime+.06;
     src.onended=()=>{if(recorder.state!=='inactive')recorder.stop();};
     recorder.start(1000);src.start(start);
     const update=()=>{
-      const t=Math.max(0,context.currentTime-start),c=cueAt(t);
-      if(c!==shown||t-previousFrame>.2){draw(ctx,c,config);shown=c;previousFrame=t;}
+      const t=Math.max(0,context.currentTime-start),{cue:c,alpha}=captionAt(t,config);
+      if(c!==shown||alpha!==shownAlpha||t-previousFrame>.2){draw(ctx,c,config,alpha);shown=c;shownAlpha=alpha;previousFrame=t;}
       if(sec!==Math.floor(t)){sec=Math.floor(t);$('videoStatus').textContent='Exporting '+clock(t)+' / '+clock(buffer.duration)+' · Keep this page visible.';}
     };
     update();timer=setInterval(update,35);await finished;
@@ -3698,89 +3710,147 @@ async function exportVideo(){
     if(recorder && recorder.state!=='inactive')recorder.stop();
     stream?.getTracks().forEach(t=>t.stop());await context?.close().catch(()=>{});
     exporting=false;if(exportAbort===controller)exportAbort=null;
-    if(job===generation){$('editor').disabled=false;$('another').disabled=false;audio.controls=true;button.textContent=label;if(controller.signal.aborted&&!document.hidden)$('videoStatus').textContent='Export cancelled.';}
+    if(job===generation){$('editor').disabled=false;$('another').disabled=false;$('play').disabled=false;$('seek').disabled=false;button.textContent=label;if(controller.signal.aborted&&!document.hidden)$('videoStatus').textContent='Export cancelled.';}
   }
 }
 $('export').onclick=exportVideo;
 
-const shapes={landscape:[1280,720],portrait:[720,1280],square:[1080,1080]};
-const styleIds=['shape','size','position','font','arabicColour','englishColour','background','translation','reference'];
-const {preview,cueSelect}=Object.fromEntries(['preview','cueSelect'].map(id=>[id,$(id)]));
-let originalCues=[], durationSeconds=0, adding=false;
-function settings(){
-  return Object.fromEntries(styleIds.map(id=>[id,$(id).type==='checkbox'?$(id).checked:$(id).value]));
+const preview=$('preview');
+const shapes={landscape:[1280,720],portrait:[720,1280],square:[1080,1080],feed:[864,1080]};
+const choices={
+  language:[['both','Both'],['arabic','Arabic only'],['english','English only']],
+  shape:[['landscape','16:9'],['portrait','9:16'],['square','1:1'],['feed','4:5'],['custom','Custom']],
+  size:[['0.8','Small'],['1','Medium'],['1.25','Large']],
+  position:[['top','Upper'],['middle','Centre'],['bottom','Lower']],
+  font:[['Georgia, serif','Serif'],['Arial, sans-serif','Sans serif']]
+};
+const defaults={language:'both',shape:'landscape',size:'1',position:'middle',font:'Georgia, serif',arabicColour:'#ffffff',englishColour:'#e3e3df',background:'#000000',showName:true,showNumber:true,fadeIn:.25,fadeOut:.25,ratioW:16,ratioH:9};
+const colourLabels={arabicColour:'Arabic',englishColour:'English',background:'Backdrop'};
+const colourSwatches={'White':'#ffffff','Ivory':'#e3e3df','Mint':'#a5e8d0','Gold':'#e4c88a','Rose':'#e8b5bd','Slate':'#324546','Ink':'#0d1819','Black':'#000000'};
+let style={...defaults}, colourTarget='arabicColour', originalCues=[], durationSeconds=0, selected=0, selectedSurah=1, adding=false;
+const settings=()=>style;
+function dimensions(config){
+  if(config.shape!=='custom')return shapes[config.shape];
+  const scale=1280/Math.max(config.ratioW,config.ratioH);
+  return [config.ratioW,config.ratioH].map(n=>Math.max(2,Math.round(n*scale/2)*2));
+}
+function validRatio(w,h){return Number.isInteger(w)&&Number.isInteger(h)&&w>0&&h>0&&w<=100&&h<=100&&w/h>=.4&&w/h<=2.5;}
+function loadStyle(){
+  try{
+    const saved=JSON.parse(localStorage.getItem('ayah-caption-style-v2')||localStorage.getItem('ayah-caption-style-v1')||'{}');
+    for(const [key,opts] of Object.entries(choices))if(opts.some(([v])=>v===saved[key]))style[key]=saved[key];
+    if(!saved.language&&saved.translation===false)style.language='arabic';
+    for(const key of Object.keys(colourLabels))if(/^#[0-9a-f]{6}$/i.test(saved[key]))style[key]=saved[key].toLowerCase();
+    for(const key of ['showName','showNumber'])if(typeof(saved[key]??saved.reference)==='boolean')style[key]=saved[key]??saved.reference;
+    for(const key of ['fadeIn','fadeOut'])if(Number.isFinite(saved[key])&&saved[key]>=0&&saved[key]<=1.2)style[key]=saved[key];
+    if(validRatio(saved.ratioW,saved.ratioH)){style.ratioW=saved.ratioW;style.ratioH=saved.ratioH;}
+  }catch{}
+}
+function invalidateDownload(){ $('saveAgain').hidden=true;$('videoStatus').textContent='';if(lastDownload){URL.revokeObjectURL(lastDownload);lastDownload=null;} }
+function changeStyle(changes){
+  style={...style,...changes};try{localStorage.setItem('ayah-caption-style-v2',JSON.stringify(style));}catch{}
+  invalidateDownload();syncDesign();refreshPreview();
 }
 function refreshPreview(){
-  const [width,height]=shapes[$('shape').value];
-  if(preview.width!==width||preview.height!==height){preview.width=width;preview.height=height;}
+  const [w,h]=dimensions(style);if(preview.width!==w||preview.height!==h){preview.width=w;preview.height=h;}
   lastCue=undefined;paint();
 }
-function invalidateDownload(){
-  $('saveAgain').hidden=true;$('videoStatus').textContent='';
-  if(lastDownload){URL.revokeObjectURL(lastDownload);lastDownload=null;}
-}
-for(const id of styleIds) {
-  $(id).oninput=()=>{
-    invalidateDownload();refreshPreview();
-    try{localStorage.setItem('ayah-caption-style-v1',JSON.stringify(settings()));}catch{}
-  };
-}
-try{
-  const saved=JSON.parse(localStorage.getItem('ayah-caption-style-v1')||'{}');
-  for(const id of styleIds){
-    const el=$(id),v=saved[id];
-    if(el.type==='checkbox'&&typeof v==='boolean') el.checked=v;
-    if(el.type==='color'&&/^#[a-f0-9]{6}$/i.test(v))el.value=v;
-    if(el.tagName==='SELECT'&&[...el.options].some(o=>o.value===v))el.value=v;
+function useTab(key,focus=false){
+  for(const tab of document.querySelectorAll('[role=tab]')){
+    const on=tab.id==='tab-'+key;tab.setAttribute('aria-selected',on);tab.tabIndex=on?0:-1;$(tab.getAttribute('aria-controls')).hidden=!on;if(on&&focus)tab.focus();
   }
-}catch{}
-QURAN.forEach((s,i)=>$('cueSurah').add(new Option((i+1)+' · '+s.name,i+1)));
+}
+const tabs=['text','design','timing'];
+tabs.forEach((key,index)=>{
+  const tab=$('tab-'+key);tab.onclick=()=>useTab(key);
+  tab.onkeydown=e=>{const dir={ArrowRight:1,ArrowLeft:-1}[e.key];if(dir||e.key==='Home'||e.key==='End'){e.preventDefault();useTab(tabs[dir?(index+dir+3)%3:e.key==='Home'?0:2],true);}};
+});
+function button(label,click){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=click;return b;}
+for(const el of document.querySelectorAll('[data-setting]')){
+  const key=el.dataset.setting;el.setAttribute('role','group');
+  for(const [value,label] of choices[key]){const b=button(label,()=>changeStyle({[key]:value}));b.dataset.value=value;el.append(b);}
+}
+for(const [id,label] of Object.entries(colourLabels)){
+  const b=button(label,()=>{colourTarget=id;syncDesign();});b.dataset.key=id;b.prepend(document.createElement('i'));$('colourTargets').append(b);
+}
+for(const [label,hex] of Object.entries(colourSwatches)){
+  const b=button('',()=>changeStyle({[colourTarget]:hex}));b.dataset.hex=hex;b.style.setProperty('--swatch',hex);b.setAttribute('aria-label',label);b.title=label;$('swatches').append(b);
+}
+function rail(el){const min=Number(el.min),pct=100*(Number(el.value)-min)/(Number(el.max)-min||1);el.style.setProperty('--fill',pct+'%');}
+function syncDesign(){
+  for(const el of document.querySelectorAll('[data-setting]'))for(const b of el.children)b.setAttribute('aria-pressed',b.dataset.value===style[el.dataset.setting]);
+  for(const id of ['showName','showNumber'])$(id).setAttribute('aria-checked',style[id]);
+  for(const [id,out] of [['fadeIn','inRead'],['fadeOut','outRead']]){$(id).value=style[id];$(out).textContent=style[id]===0?'Off':style[id].toFixed(2)+' s';rail($(id));}
+  $('customRatio').hidden=style.shape!=='custom';$('ratioW').value=style.ratioW;$('ratioH').value=style.ratioH;
+  $('ratioHint').textContent=dimensions(style).join(' × ')+' px';$('fontField').hidden=style.language==='arabic';$('translationNote').hidden=style.language==='arabic';
+  for(const b of $('colourTargets').children){b.style.setProperty('--swatch',style[b.dataset.key]);b.setAttribute('aria-pressed',b.dataset.key===colourTarget);}
+  for(const b of $('swatches').children)b.setAttribute('aria-pressed',b.dataset.hex===style[colourTarget]);
+  $('hex').value=style[colourTarget].toUpperCase();$('hexHelp').textContent='';
+}
+for(const id of ['showName','showNumber'])$(id).onclick=()=>changeStyle({[id]:!style[id]});
+for(const id of ['fadeIn','fadeOut'])$(id).oninput=()=>changeStyle({[id]:Number($(id).value)});
+for(const id of ['ratioW','ratioH'])$(id).onchange=()=>{const w=$('ratioW').valueAsNumber,h=$('ratioH').valueAsNumber;if(validRatio(w,h))changeStyle({ratioW:w,ratioH:h});else $('ratioHint').textContent='Use whole numbers 1–100 and a ratio between 2:5 and 5:2.';};
+$('hex').oninput=()=>{const hex=$('hex').value.trim();if(/^#?[0-9a-f]{6}$/i.test(hex))changeStyle({[colourTarget]:('#'+hex.replace('#','')).toLowerCase()});else $('hexHelp').textContent='Enter six hex digits, for example #A5E8D0.';};
+$('resetStyle').onclick=()=>changeStyle(Object.fromEntries(['shape','ratioW','ratioH','size','position','font',...Object.keys(colourLabels)].map(k=>[k,defaults[k]])));
+function updatePlayer(){
+  if(!durationSeconds)return;
+  $('seek').max=durationSeconds;$('seek').value=audio.currentTime;rail($('seek'));$('elapsed').textContent=clock(audio.currentTime);$('total').textContent=clock(durationSeconds);
+  const playing=!audio.paused&&!audio.ended;$('play').dataset.playing=playing;$('play').setAttribute('aria-label',playing?'Pause recording':'Play recording');
+}
+$('play').onclick=()=>{if(!audio.paused){audio.pause();return;} if(audio.ended)audio.currentTime=0;audio.play().catch(()=>{$('videoStatus').textContent='Playback could not start. Try pressing play again.';});};
+$('seek').oninput=()=>{audio.currentTime=Number($('seek').value);updatePlayer();paint();};
+for(const ev of ['play','pause','timeupdate','loadedmetadata','ended','seeked'])audio.addEventListener(ev,updatePlayer);
 function seconds3(n){return Number(n.toFixed(3));}
+function cueLabel(c){return clock(c.start)+' · '+info(c).ref;}
 function loadCue(){
-  const c=cues[Number(cueSelect.value)];
-  if(!c)return;
-  adding=false;
-  $('cueSurah').value=c.s;$('cueAyah').value=c.a;$('cueAyah').max=QURAN[c.s-1].verses.length;
-  $('cueStart').value=seconds3(c.start);$('cueEnd').value=seconds3(c.end);
-  $('applyCue').textContent='Apply edit';
+  const c=cues[selected];if(!c)return;adding=false;selectedSurah=c.s;
+  $('cuePick').textContent=cueLabel(c);$('surahPick').textContent=c.s+' · '+QURAN[c.s-1].name;
+  $('cueAyah').value=c.a;$('cueAyah').max=QURAN[c.s-1].verses.length;
+  $('cueStart').value=seconds3(c.start);$('cueEnd').value=seconds3(c.end);$('applyCue').textContent='Apply edit';
 }
-function refreshEditor(selected=0){
-  const passage=passageName();
-  $('passage').textContent=passage.length<100?passage:[...new Set(cues.map(c=>QURAN[c.s-1].name))].join(' · ');
-  cueSelect.replaceChildren(...cues.map((c,i)=>new Option(clock(c.start)+' · '+info(c).ref,String(i))));
-  cueSelect.value=Math.max(0,Math.min(selected,cues.length-1));loadCue();
-  refreshPreview();
+function refreshEditor(next=0){
+  const name=passageName();$('passage').textContent=name.length<100?name:[...new Set(cues.map(c=>QURAN[c.s-1].name))].join(' · ');
+  selected=Math.max(0,Math.min(next,cues.length-1));loadCue();refreshPreview();updatePlayer();
 }
-cueSelect.onchange=()=>{loadCue();$('editStatus').textContent='';};
-$('cueSurah').onchange=()=>{
-  const max=QURAN[+$('cueSurah').value-1].verses.length;$('cueAyah').max=max;
-  if(+$('cueAyah').value>max)$('cueAyah').value=max;
+let pickerOrigin,pickItems=[],pickAction,currentPick;
+function closePicker(){$('picker').hidden=true;document.querySelector('main').inert=false;document.querySelector('header').inert=false;document.querySelector('footer').inert=false;pickerOrigin?.focus();}
+function fillPicker(){
+  const query=$('pickSearch').value.trim().toLowerCase();const list=$('pickList');list.replaceChildren();
+  for(const [value,label] of pickItems){if(!label.toLowerCase().includes(query))continue;const b=button(label,()=>{pickAction(value);closePicker();});b.setAttribute('aria-pressed',value===currentPick);list.append(b);}
+  if(!list.childElementCount)list.textContent='No matches.';
+}
+function openPicker(origin,title,items,current,action){
+  pickerOrigin=origin;pickItems=items;currentPick=current;pickAction=action;$('pickTitle').textContent=title;$('pickSearch').value='';fillPicker();$('picker').hidden=false;
+  for(const tag of ['main','header','footer'])document.querySelector(tag).inert=true;$('pickSearch').focus();
+}
+$('closePick').onclick=closePicker;$('pickSearch').oninput=fillPicker;
+$('picker').onclick=e=>{if(e.target===$('picker'))closePicker();};
+$('picker').onkeydown=e=>{
+  if(e.key==='Escape'){closePicker();return;}
+  const btns=[...$('pickList').querySelectorAll('button')],idx=btns.indexOf(document.activeElement);
+  if(['ArrowDown','ArrowUp'].includes(e.key)&&btns.length){e.preventDefault();btns[(idx+(e.key==='ArrowDown'?1:-1)+btns.length)%btns.length].focus();}
+  if(e.key==='Enter'&&document.activeElement===$('pickSearch')){e.preventDefault();btns[0]?.click();}
+  if(e.key==='Tab'){const first=$('closePick'),last=btns.at(-1)||$('pickSearch');if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}
 };
-$('listenCue').onclick=()=>{const c=cues[+cueSelect.value];if(c){audio.currentTime=c.start;void audio.play().catch(()=>{});}};
+$('cuePick').onclick=()=>openPicker($('cuePick'),'Choose a caption',cues.map((c,i)=>[i,cueLabel(c)]),selected,i=>{selected=i;loadCue();$('editStatus').textContent='';});
+$('surahPick').onclick=()=>openPicker($('surahPick'),'Choose a sūrah',QURAN.map((s,i)=>[i+1,(i+1)+' · '+s.name]),selectedSurah,s=>{selectedSurah=s;$('surahPick').textContent=s+' · '+QURAN[s-1].name;$('cueAyah').max=QURAN[s-1].verses.length;if(+$('cueAyah').value>+$('cueAyah').max)$('cueAyah').value=$('cueAyah').max;});
+$('listenCue').onclick=()=>{if(cues[selected]){audio.currentTime=cues[selected].start;audio.play().catch(()=>{});}};
 $('useStart').onclick=()=>{$('cueStart').value=seconds3(audio.currentTime);};
 $('useEnd').onclick=()=>{$('cueEnd').value=seconds3(audio.currentTime);};
-$('addCue').onclick=()=>{
-  const t=seconds3(audio.currentTime),next=cues.find(c=>c.start>t);
-  adding=true;$('cueStart').value=t;$('cueEnd').value=seconds3(Math.min(t+2,durationSeconds,next?.start??Infinity));
-  $('applyCue').textContent='Add caption';$('editStatus').textContent='Choose the reference and an unused time interval, then add the caption.';
-};
+$('addCue').onclick=()=>{const t=seconds3(audio.currentTime),next=cues.find(c=>c.start>t);adding=true;$('cueStart').value=t;$('cueEnd').value=seconds3(Math.min(t+2,durationSeconds,next?.start??Infinity));$('applyCue').textContent='Add this caption';$('editStatus').textContent='Choose a reference and a free time interval.';};
 $('applyCue').onclick=()=>{
-  const s=+$('cueSurah').value,a=+$('cueAyah').value,start=$('cueStart').valueAsNumber,end=$('cueEnd').valueAsNumber;
-  const message=$('editStatus');
+  const s=selectedSurah,a=+$('cueAyah').value,start=$('cueStart').valueAsNumber,end=$('cueEnd').valueAsNumber,message=$('editStatus');
   if(!Number.isInteger(a)||!QURAN[s-1]?.verses[a-1]){message.textContent='Choose an āyah within this sūrah.';return;}
-  if(!Number.isFinite(start)||!Number.isFinite(end)||start<0||end<=start||end>durationSeconds+.00051){message.textContent='Enter a start and end within the recording. The end must follow the start.';return;}
-  const draft=cues.filter((_,i)=>adding||i!==+cueSelect.value);
-  if(draft.some(c=>start<c.end-.00051 && end>c.start+.00051)){message.textContent='These timings overlap another caption. Adjust its boundary first.';return;}
-  const c={s,a,start,end:Math.min(end,durationSeconds)};draft.push(c);cues=draft.sort((x,y)=>x.start-y.start);
-  invalidateDownload();refreshEditor(cues.indexOf(c));message.textContent='Caption saved. Playback and downloads use the updated timing.';
+  if(!Number.isFinite(start)||!Number.isFinite(end)||start<0||end<=start||end>durationSeconds+.00051){message.textContent='Enter a valid start and end within the recording.';return;}
+  const draft=cues.filter((_,i)=>adding||i!==selected);
+  if(draft.some(c=>start<c.end-.00051&&end>c.start+.00051)){message.textContent='This overlaps another caption. Adjust that boundary first.';return;}
+  const c={s,a,start,end:Math.min(end,durationSeconds)};draft.push(c);cues=draft.sort((x,y)=>x.start-y.start);invalidateDownload();refreshEditor(cues.indexOf(c));message.textContent='Caption saved.';
 };
-$('removeCue').onclick=()=>{
-  if(cues.length===1){$('editStatus').textContent='Keep at least one caption. You can change its reference and timing.';return;}
-  const selected=+cueSelect.value;cues.splice(selected,1);invalidateDownload();refreshEditor(selected);$('editStatus').textContent='Caption removed.';
-};
-$('restore').onclick=()=>{
-  cues=originalCues.map(c=>({...c}));invalidateDownload();refreshEditor();$('editStatus').textContent='Automatic captions restored.';
-};
-})().catch(()=>{document.getElementById('home').hidden=true;document.getElementById('failure').hidden=false;document.getElementById('errorText').textContent='The verse reference could not be opened. Update your browser and reload the page.';document.getElementById('retry').onclick=()=>location.reload();document.getElementById('reset').hidden=true;});
+$('removeCue').onclick=()=>{if(cues.length===1){$('editStatus').textContent='Keep at least one caption.';return;}cues.splice(selected,1);invalidateDownload();refreshEditor(selected);$('editStatus').textContent='Caption removed.';};
+$('restore').onclick=()=>{cues=originalCues.map(c=>({...c}));invalidateDownload();refreshEditor();$('editStatus').textContent='Automatic timings restored.';};
+loadStyle();syncDesign();useTab('text');
+$('exampleAr').textContent=QURAN[0].verses[1][0];$('exampleEn').textContent=QURAN[0].verses[1][1];
+
+})().catch(error=>{document.getElementById('home').hidden=true;document.getElementById('failure').hidden=false;document.getElementById('errorText').textContent='The editor could not start. Update your browser and reload the page.';document.getElementById('retry').onclick=()=>location.reload();document.getElementById('reset').hidden=true;console.error(error);});
 </script>
 </body></html>
