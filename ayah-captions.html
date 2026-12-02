@@ -32,7 +32,7 @@ main{flex:1;display:grid;align-content:center;padding-block:clamp(35px,6vw,88px)
 <div class="field"><span class="label">Verse heading</span><div class="switchrow"><span id="label-name">Sūrah name</span><button id="showName" class="switch" role="switch" aria-labelledby="label-name"></button></div><div class="switchrow"><span id="label-number">Āyah number</span><button id="showNumber" class="switch" role="switch" aria-labelledby="label-number"></button></div></div>
 <p class="source-note" id="translationNote">English translation by M. M. Pickthall.</p></div>
 <div class="sheet" role="tabpanel" aria-labelledby="tab-design" id="panel-design" hidden><h3>Video design</h3>
-<div class="field"><span class="label">Aspect ratio</span><div class="segments ratios" data-setting="shape" aria-label="Aspect ratio"></div><div class="two" id="customRatio" hidden><label>Ratio width<input type="number" id="ratioW" min="1" max="100" step="1"></label><label>Ratio height<input type="number" id="ratioH" min="1" max="100" step="1"></label></div><p class="small" id="ratioHint" role="status"></p></div>
+<div class="field"><span class="label">Aspect ratio</span><div class="segments ratios" data-setting="shape" aria-label="Aspect ratio"></div><div class="two" id="customRatio" hidden><label>Ratio width<input type="number" id="ratioW" min="1" max="100" step="1"></label><label>Ratio height<input type="number" id="ratioH" min="1" max="100" step="1"></label><button class="secondary" id="applyRatio">Apply ratio</button></div><p class="small" id="ratioHint" role="status"></p></div>
 <div class="field"><span class="label">Caption size</span><div class="segments" data-setting="size" aria-label="Caption size"></div></div>
 <div class="field"><span class="label">Position</span><div class="segments" data-setting="position" aria-label="Caption position"></div></div>
 <div class="field" id="fontField"><span class="label">English typeface</span><div class="segments" data-setting="font" aria-label="English typeface"></div></div>
@@ -3789,7 +3789,16 @@ function syncDesign(){
 }
 for(const id of ['showName','showNumber'])$(id).onclick=()=>changeStyle({[id]:!style[id]});
 for(const id of ['fadeIn','fadeOut'])$(id).oninput=()=>changeStyle({[id]:Number($(id).value)});
-for(const id of ['ratioW','ratioH'])$(id).onchange=()=>{const w=$('ratioW').valueAsNumber,h=$('ratioH').valueAsNumber;if(validRatio(w,h))changeStyle({ratioW:w,ratioH:h});else $('ratioHint').textContent='Use whole numbers 1–100 and a ratio between 2:5 and 5:2.';};
+function applyRatio(){
+  const w=$('ratioW').valueAsNumber,h=$('ratioH').valueAsNumber;
+  if(validRatio(w,h)){changeStyle({ratioW:w,ratioH:h});return;}
+  $('ratioHint').textContent='Use whole numbers 1–100 and a ratio between 2:5 and 5:2.';
+}
+$('applyRatio').onclick=applyRatio;
+for(const id of ['ratioW','ratioH']){
+  $(id).oninput=()=>{$('ratioHint').textContent='Apply the ratio to update your video.';};
+  $(id).onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();applyRatio();}};
+}
 $('hex').oninput=()=>{const hex=$('hex').value.trim();if(/^#?[0-9a-f]{6}$/i.test(hex))changeStyle({[colourTarget]:('#'+hex.replace('#','')).toLowerCase()});else $('hexHelp').textContent='Enter six hex digits, for example #A5E8D0.';};
 $('resetStyle').onclick=()=>changeStyle(Object.fromEntries(['shape','ratioW','ratioH','size','position','font',...Object.keys(colourLabels)].map(k=>[k,defaults[k]])));
 function updatePlayer(){
