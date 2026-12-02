@@ -1,0 +1,138 @@
+:root {
+  color-scheme: dark;
+  --background: #0b1113;
+  --ink: #f5f6f6;
+  --muted: #9ba6a7;
+  --gold: #d3c5a8;
+  --gold-pale: #f2eadc;
+  --line: rgba(211, 197, 168, .13);
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+html { min-width: 280px; min-height: 100%; background: var(--background); }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 70% -20%, #233536 0, transparent 55%), var(--background);
+  background-attachment: fixed;
+  min-height: 100svh;
+}
+a { color: inherit; }
+.page {
+  width: min(1120px, 100%);
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: clamp(24px, 4vw, 48px) 36px max(26px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+}
+.masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+.brand { width: 176px; height: auto; display: block; flex-shrink: 0; }
+.brand-label { color: var(--gold); font-size: .875rem; letter-spacing: .19em; text-transform: uppercase; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-block: 48px 52px; }
+.intro { margin-bottom: 32px; }
+h1 { margin: 0 0 12px; font-size: clamp(2.5rem, 5.2vw, 3.75rem); line-height: 1.05; letter-spacing: -.055em; font-weight: 650; }
+h1 span { color: var(--gold); }
+.intro p { color: var(--muted); font-size: 1rem; line-height: 1.6; margin: 0; }
+.collections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.collection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.085);
+  border-radius: 22px;
+  background: linear-gradient(155deg, rgba(255,255,255,.035), rgba(255,255,255,.012));
+  text-decoration: none;
+  transition: transform .3s var(--ease), border-color .3s, background-color .3s, box-shadow .3s;
+  -webkit-tap-highlight-color: rgba(211,197,168,.12);
+}
+.art { height: 190px; position: relative; display: grid; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 50% 70%, rgba(52,101,103,.17), transparent 70%); }
+.art::after { content: ""; position: absolute; bottom: 0; left: 28px; right: 28px; height: 1px; background: linear-gradient(90deg, transparent, var(--line), transparent); }
+.art svg { width: 48px; height: 48px; fill: none; stroke: var(--gold); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.collection-copy { padding: 26px 26px 27px; flex: 1; display: flex; flex-direction: column; }
+.collection h2 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); letter-spacing: -.025em; font-weight: 600; margin: 0 0 10px; line-height: 1.25; }
+.collection p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+.collection-action { display: inline-flex; align-items: center; gap: 9px; color: var(--gold); font-size: .875rem; font-weight: 500; padding-top: 30px; margin-top: auto; }
+.collection-action svg { width: 18px; height: 18px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; }
+.radio .collection-action svg { fill: currentColor; stroke: none; }
+.radio-orbit { position: absolute; border: 1px solid rgba(134,177,175,.12); border-radius: 50%; }
+.orbit-outer { width: 156px; height: 156px; }
+.orbit-inner { width: 118px; height: 118px; border-color: rgba(134,177,175,.19); }
+.radio-core { display: grid; place-items: center; width: 80px; height: 80px; border: 1px solid rgba(211,197,168,.2); border-radius: 50%; background: linear-gradient(150deg,#203536,#142426); box-shadow: 0 10px 24px #0002; }
+.archive-sheet { position: absolute; width: 89px; height: 100px; border: 1px solid rgba(211,197,168,.18); border-radius: 10px; }
+.sheet-back { background: #152426; transform: translate(-17px, 2px) rotate(-13deg); }
+.sheet-middle { background: #1b2b2d; transform: translate(15px, -2px) rotate(12deg); }
+.sheet-front { display: grid; place-items: center; background: linear-gradient(145deg,#283838,#182628); box-shadow: 0 10px 25px #0003; }
+.archive .art { background: radial-gradient(ellipse at 50% 70%, rgba(110,103,82,.12), transparent 70%); }
+.headphone-core { position: relative; width: 90px; height: 90px; border-radius: 28px; border: 1px solid rgba(211,197,168,.18); display: grid; place-items: center; background: linear-gradient(145deg,#293838,#172629); box-shadow: 0 10px 25px #0003; }
+.sound-bars { position: absolute; display: flex; align-items: center; gap: 12px; height: 130px; }
+.sound-bars i { width: 2px; height: 30px; background: #80a8a626; border-radius: 2px; }
+.sound-bars i:nth-child(2n) { height: 58px; }
+.sound-bars i:nth-child(3n) { height: 104px; }
+.sound-bars i:nth-child(5) { height: 138px; }
+footer { display: flex; align-items: center; gap: 22px; color: #9ba6a7; font-size: .875rem; line-height: 1.6; }
+footer>span:last-child { color: var(--gold); letter-spacing: .17em; font-size: .75rem; }
+.footer-line { flex: 1; height: 1px; background: var(--line); }
+.skip-link { position: fixed; z-index: 5; top: 12px; left: 12px; transform: translateY(-180%); background: var(--gold-pale); color: var(--background); padding: 14px 18px; border-radius: 9px; text-decoration: none; font-size: 1rem; }
+.skip-link:focus { transform: none; }
+a:focus-visible { outline: 2px solid var(--gold-pale); outline-offset: 5px; }
+@media (hover: hover) {
+  .collection:hover { transform: translateY(-5px); border-color: rgba(211,197,168,.36); background-color: #ffffff04; box-shadow: 0 18px 40px #0002; }
+  .collection:hover .collection-action { color: var(--gold-pale); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .intro, .collections { animation: arrival .55s var(--ease) both; }
+  .collections { animation-delay: .08s; }
+  @keyframes arrival { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 900px) and (min-width: 681px) {
+  .page { padding-inline: 24px; }
+  .collections { gap: 12px; }
+  .collection-copy { padding: 22px 18px; }
+  .art { height: 165px; }
+}
+@media (max-width: 680px) {
+  .page { padding: 24px 20px max(22px, env(safe-area-inset-bottom)); }
+  .masthead { padding-bottom: 22px; gap: 12px; }
+  .brand { width: 144px; }
+  .brand-label { font-size: .75rem; letter-spacing: .14em; }
+  main { padding-block: 32px; }
+  .intro { margin-bottom: 24px; }
+  h1 { font-size: 2.5rem; margin-bottom: 9px; }
+  .collections { grid-template-columns: 1fr; gap: 12px; }
+  .collection { flex-direction: row; align-items: center; min-height: 132px; border-radius: 18px; }
+  .art { height: 112px; width: 96px; flex: 0 0 96px; overflow: visible; background: none; }
+  .art::after { display: none; }
+  .art svg { width: 34px; height: 34px; }
+  .orbit-outer { width: 84px; height: 84px; }
+  .orbit-inner { width: 66px; height: 66px; }
+  .radio-core { width: 49px; height: 49px; }
+  .archive-sheet { width: 48px; height: 60px; border-radius: 7px; }
+  .sheet-back { transform: translate(-7px, 2px) rotate(-12deg); }
+  .sheet-middle { transform: translate(7px, -2px) rotate(11deg); }
+  .archive .art { background: none; }
+  .headphone-core { width: 57px; height: 57px; border-radius: 18px; }
+  .sound-bars { height: 80px; gap: 6px; }
+  .sound-bars i { height: 20px; }
+  .sound-bars i:nth-child(2n) { height: 35px; }
+  .sound-bars i:nth-child(3n) { height: 61px; }
+  .sound-bars i:nth-child(5) { height: 78px; }
+  .collection-copy { padding: 21px 17px 21px 4px; min-width: 0; }
+  .collection h2 { font-size: 1.25rem; margin-bottom: 6px; }
+  .collection p { font-size: 1rem; line-height: 1.5; }
+  .collection-action { padding-top: 12px; gap: 7px; }
+  .collection-action svg { width: 16px; height: 16px; }
+  footer { gap: 14px; font-size: .875rem; }
+}
+@media (max-width: 350px) {
+  .page { padding-inline: 16px; }
+  .brand { width: 132px; }
+  .brand-label { max-width: 70px; text-align: right; line-height: 1.7; }
+  .art { width: 78px; flex-basis: 78px; }
+  .collection h2 { font-size: 1.125rem; }
+}
