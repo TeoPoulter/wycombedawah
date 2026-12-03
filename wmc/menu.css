@@ -37,11 +37,11 @@ main { flex: 1; display: flex; flex-direction: column; justify-content: center; 
 h1 { margin: 0 0 12px; font-size: clamp(2.5rem, 5.2vw, 3.75rem); line-height: 1.05; letter-spacing: -.055em; font-weight: 650; }
 h1 span { color: var(--gold); }
 .intro p { color: var(--muted); font-size: 1rem; line-height: 1.6; margin: 0; }
-.collections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.collections { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .collection {
   position: relative;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   min-width: 0;
   overflow: hidden;
   border: 1px solid rgba(255,255,255,.085);
@@ -51,7 +51,7 @@ h1 span { color: var(--gold); }
   transition: transform .3s var(--ease), border-color .3s, background-color .3s, box-shadow .3s;
   -webkit-tap-highlight-color: rgba(211,197,168,.12);
 }
-.art { height: 190px; position: relative; display: grid; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 50% 70%, rgba(52,101,103,.17), transparent 70%); }
+.art { height: 200px; width: 170px; flex: 0 0 170px; align-self: center; position: relative; display: grid; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 50% 70%, rgba(52,101,103,.17), transparent 70%); }
 .art::after { content: ""; position: absolute; bottom: 0; left: 28px; right: 28px; height: 1px; background: linear-gradient(90deg, transparent, var(--line), transparent); }
 .art svg { width: 48px; height: 48px; fill: none; stroke: var(--gold); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .collection-copy { padding: 26px 26px 27px; flex: 1; display: flex; flex-direction: column; }
@@ -95,6 +95,8 @@ a:focus-visible { outline: 2px solid var(--gold-pale); outline-offset: 5px; }
   .collections { gap: 12px; }
   .collection-copy { padding: 22px 18px; }
   .art { height: 165px; }
+  .collection { flex-direction: column; }
+  .art { width: 100%; flex-basis: auto; }
 }
 @media (max-width: 680px) {
   .page { padding: 24px 20px max(22px, env(safe-area-inset-bottom)); }

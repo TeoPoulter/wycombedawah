@@ -1,0 +1,95 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime } from '../model.mjs';
+import { createAudioStore, downloadAudio, validateAudio } from '../storage.mjs';
+
+const catalogue = JSON.parse(await readFile(new URL('../catalogue.json', import.meta.url)));
+const fakeAudio = () => new Blob(['ID3', new Uint8Array(2048)], { type: 'audio/mpeg' });
+function fakeCacheStorage() {
+  const entries = new Map();
+  return { failPut: false, async open() { const owner = this; return {
+    async keys() { return [...entries.keys()].map(url => ({ url })); },
+    async match(key) { return entries.get(key.url || key)?.clone(); },
+    async put(key, response) { if (owner.failPut) throw new DOMException('Full', 'QuotaExceededError'); entries.set(key, response.clone()); },
+    async delete(key) { return entries.delete(key); }
+  }; } };
+}
+
+test('exactly 114 complete surah entries with two distinct Hafs sources each', () => {
+  assert.deepEqual(catalogue.surahs.map(s => s.number), Array.from({ length: 114 }, (_, i) => i + 1));
+  assert.equal(catalogue.surahs.reduce((n, s) => n + s.ayahs, 0), 6236);
+  for (const s of catalogue.surahs) {
+    assert.ok(s.arabic && s.name && s.juz.length);
+    assert.deepEqual(Object.keys(s.recordings).sort(), ['ahmed', 'yasser']);
+    assert.equal(new URL(s.recordings.ahmed.url).hostname, 'cdn.mp3quran.net');
+    assert.equal(new URL(s.recordings.yasser.url).hostname, 'audio.safwatulqurra.net');
+    assert.ok(decodeURI(s.recordings.yasser.url).includes('القديم'));
+    for (const r of Object.values(s.recordings)) { assert.ok(r.bytes > 10000); assert.equal(new URL(r.url).protocol, 'https:'); }
+  }
+});
+test('juz intersections cover every ayah once, including partial surahs', () => {
+  for (const s of catalogue.surahs) {
+    let next = 1;
+    for (const j of s.juz) { assert.equal(j.start_ayah, next); assert.ok(j.end_ayah >= next); next = j.end_ayah + 1; }
+    assert.equal(next - 1, s.ayahs);
+  }
+  const juz26 = filterSurahs(catalogue.surahs, { juz: 26 });
+  assert.deepEqual(juz26.map(s => s.number), [46,47,48,49,50,51]);
+  assert.equal(juz26.at(-1).juz.find(j => j.juz === 26).end_ayah, 30);
+});
+test('Arabic, English aliases, numbered searches and saved/juz filters combine', () => {
+  for (const query of ['الأَحْقَاف', 'الاحقاف', 'surah ahqaaf', '٤٦', '46']) {
+    assert.deepEqual(filterSurahs(catalogue.surahs, { query }).map(s => s.number), [46]);
+  }
+  assert.deepEqual(filterSurahs(catalogue.surahs, { query: 'Yaseen' }).map(s => s.number), [36]);
+  assert.equal(normalise('Āl-‘Imrān'), 'alimran');
+  assert.deepEqual(filterSurahs(catalogue.surahs, { juz: 26, savedOnly: true, saved: new Set(['ahmed-46','yasser-47','ahmed-2']) }).map(s => s.number), [46,47]);
+  assert.equal(filterSurahs(catalogue.surahs, { query: '999' }).length, 0);
+});
+test('initial selection is valid and resume cannot seek past a recording', () => {
+  assert.deepEqual(initialSelection({ surah: 999, reciter: 'other' }, catalogue.surahs), { surah: 46, reciter: 'ahmed' });
+  assert.equal(safeResume(998, 999), 0);
+  assert.equal(safeResume(31, 200), 31);
+  assert.equal(safeResume(-3, 200), 0);
+  assert.equal(formatTime(3671), '1:01:11');
+});
+test('downloads validate complete audio and report progress', async () => {
+  const body = fakeAudio(); let progress;
+  const blob = await downloadAudio('https://example.org/audio', { fetcher: async () => new Response(body, { headers: { 'Content-Length': String(body.size), 'Content-Type': body.type } }),
+    onProgress: (done, total) => { progress = [done, total]; } });
+  assert.equal(blob.size, body.size); assert.deepEqual(progress, [body.size, body.size]);
+});
+test('incomplete, partial, HTML and aborted downloads are never accepted', async () => {
+  await assert.rejects(downloadAudio('x', { fetcher: async () => new Response(fakeAudio(), { headers: { 'Content-Length': '9000' } }) }), /incomplete/);
+  await assert.rejects(downloadAudio('x', { fetcher: async () => new Response(fakeAudio(), { status: 206 }) }), /complete/);
+  await assert.rejects(downloadAudio('x', { fetcher: async () => new Response('<html>error</html>', { headers: { 'Content-Type': 'text/html' } }) }), /webpage/);
+  await assert.rejects(validateAudio(new Blob(['<html>', new Uint8Array(500)])), /recognised/);
+  const controller = new AbortController(); controller.abort();
+  await assert.rejects(downloadAudio('x', { signal: controller.signal, fetcher: async () => new Response(fakeAudio()) }), { name: 'AbortError' });
+});
+test('custom recordings survive a new store instance and remain isolated by surah and reciter', async () => {
+  const storage = fakeCacheStorage(), first = createAudioStore(storage);
+  await first.put(trackKey('ahmed', 46), fakeAudio(), { kind: 'custom', name: 'الأحقاف.mp3' });
+  await first.put(trackKey('yasser', 46), fakeAudio(), { kind: 'default', name: 'Al-Ahqaf' });
+  const reloaded = createAudioStore(storage), saved = await reloaded.list();
+  assert.equal(saved.size, 2); assert.equal(saved.get('ahmed-46').name, 'الأحقاف.mp3');
+  assert.equal((await reloaded.get('ahmed-46')).blob.size, fakeAudio().size);
+  assert.equal(await reloaded.get('ahmed-47'), null);
+  await reloaded.remove('ahmed-46'); assert.equal((await reloaded.list()).size, 1);
+  assert.ok(await reloaded.get('yasser-46'));
+});
+test('a failed replacement preserves the previously saved recording', async () => {
+  const storage = fakeCacheStorage(), store = createAudioStore(storage);
+  await store.put('ahmed-46', fakeAudio(), { kind: 'custom', name: 'Original.mp3' });
+  storage.failPut = true;
+  await assert.rejects(store.put('ahmed-46', fakeAudio(), { kind: 'custom', name: 'Replacement.mp3' }), { name: 'QuotaExceededError' });
+  assert.equal((await store.get('ahmed-46')).meta.name, 'Original.mp3');
+});
+test('service-worker updates cannot delete saved-audio storage; loop is on initially', async () => {
+  const sw = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
+  assert.match(sw, /startsWith\('wmc-hifz-shell-'\)/);
+  assert.doesNotMatch(sw, /wmc-hifz-audio/);
+  const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /<audio[^>]*\bloop\b/);
+});
