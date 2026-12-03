@@ -7694,5 +7694,31 @@
     "sourceStartSeconds": 195.2,
     "sourceEndSeconds": 380.180317,
     "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 95,
+    "videoId": "H7tuuzMnVOg",
+    "title": "95 | سورة التين | أحمد النفيس | رمضان 1444",
+    "prayerEvidence": "Actual YouTube video storyboard shows Ahmed at prayer microphone in white headcover and bisht, worshipper immediately behind him; mouth/head moves acrossframes. Ramadan1444 publisher label. /tmp/hifdh-storyboard-H7tuuzMnVOg.jpg",
+    "verification": {
+      "official_channel_confirmed": false,
+      "publisher": "وائل نصيرات (fan/curator)",
+      "prayer_status": "verified_prayer_imagery",
+      "prayer_evidence": "Actual YouTube video storyboard shows Ahmed at prayer microphone in white headcover and bisht, worshipper immediately behind him; mouth/head moves acrossframes. Ramadan1444 publisher label. /tmp/hifdh-storyboard-H7tuuzMnVOg.jpg",
+      "coverage_status": "native_captions_contain_all8_ayahs_first_and_final_target_words",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "No alternate label detected; not independent audio qiraat audit."
+    },
+    "boundaryVerified": "All8ayahs in nativecaptions, publisher single-surahlabel; target startsatthebeginning.",
+    "startSeconds": 0,
+    "endSeconds": 51,
+    "path": "ahmed/095-H7tuuzMnVOg.m4a",
+    "source": "https://www.youtube.com/watch?v=H7tuuzMnVOg",
+    "bytes": 820614,
+    "duration": 50.689,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 50.689161,
+    "encoding": "Original AAC audio (no re-encoding)"
   }
 ]
