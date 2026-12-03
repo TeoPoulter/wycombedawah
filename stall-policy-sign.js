@@ -8,7 +8,7 @@ const agreementField = document.querySelector('#policy-agreed');
 let sending = false;
 const statusMessage = document.querySelector('#sign-status');
 const agreement = policyForm.querySelector('.sign-consent span').textContent.trim();
-const submissionUrl = 'https://furqan-institute.x10.mx/stall-policy-email.php';
+const submissionUrl = 'https://furqaninstitute.co.uk/stall-policy-email.php';
 const today = new Date();
 today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
 dateField.value = today.toISOString().slice(0, 10);
