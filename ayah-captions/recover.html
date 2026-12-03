@@ -1,0 +1,172 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Recover saved projects · Āyah Captions</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#10231f;color:#f8f5e9;font:17px/1.6 system-ui,sans-serif}main{width:min(39rem,100%);margin:auto;padding:9vh 24px 3rem}header{font:1.35rem Georgia,serif;color:#b9ddcc}h1{font:normal clamp(2.4rem,7vw,3.6rem)/1.06 Georgia,serif;margin:2rem 0 1.25rem}h2{font-size:1.1rem;margin-bottom:.25rem}p{margin:.5rem 0 1.3rem}a{color:#c6ebd7;text-underline-offset:.2em}button,input{font:inherit}button{background:#bfe8d0;color:#10231f;font-weight:650;border:0;border-radius:.5rem;padding:.7rem 1rem;cursor:pointer}button:disabled{opacity:.6}li{margin:.2rem 0}footer{margin-top:2.6rem}#status{min-height:1.6em;color:#d3e5da}input{max-width:100%}[hidden]{display:none!important}</style></head>
+<body><main><header>Āyah Captions</header><h1>Recover saved projects</h1>
+<section id="exportArea" hidden><p>Use the browser and device where you edited your recordings. Download a copy of your saved recordings, timings, videos and looks, then open the new website to restore it.</p>
+<button id="save" type="button">Download saved work</button><p id="fileLink"></p><p><a href="https://ayahcaptions.com/recover">Restore at ayahcaptions.com →</a></p></section>
+<section id="importArea" hidden><h2>1. Download your saved work</h2><p>Open the address you used on this device. If you used both, you can restore a file from each.</p><ul>
+<li><a href="https://ayah-captions-wycombe.teopoulter.chatgpt.site/recover">Previous Āyah Captions website</a></li>
+<li><a href="https://wycombedawah.com/ayah-captions/recover.html">Original Wycombe Dawah editor</a></li></ul>
+<h2>2. Restore the file here</h2><p>The file stays in your browser. Your existing projects and saved looks take priority if you restore a file twice.</p>
+<button id="pick" type="button">Choose recovery file</button><input type="file" accept=".ayahbackup" id="restoreFile" hidden></section>
+<p role="status" aria-live="polite" id="status"></p><footer><a href="https://ayahcaptions.com/editor">Open the editor →</a></footer><noscript>Enable JavaScript to move recordings stored in this browser.</noscript></main>
+<script>const projectStores=['projects','files','edits','videos','chunks'];
+function upgradeProjectDatabase(event){
+  const req=event.target;
+  if(event.oldVersion===0){
+    for(const name of projectStores)req.result.createObjectStore(name);
+    return;
+  }
+  // Earlier videos and paused renders baked device-dependent glyphs into pixels.
+  const tx=req.transaction;
+  tx.objectStore('videos').clear();
+  tx.objectStore('chunks').clear();
+  const cursor=tx.objectStore('projects').openCursor();
+  cursor.onsuccess=()=>{
+    const item=cursor.result;
+    if(!item)return;
+    const p=item.value;
+    if(p.hasVideo||p.checkpoint)item.update({...p,hasVideo:false,checkpoint:0,revision:crypto.randomUUID()});
+    item.continue();
+  };
+}
+
+// Transfer only the editor's own stores. Blob slices keep large recordings out of the JSON header.
+const preferences=['ayah-caption-style-v3','ayah-caption-style-v2','ayah-caption-style-v1','ayah-pilot-log-v1'];
+const projectDBName='ayah-caption-projects',designDBName='ayah-captions-designs';
+const magic='AYAHCAP1';
+function openRecoveryDB(name,write){
+  return new Promise((resolve,reject)=>{
+    const req=write?indexedDB.open(name,name===projectDBName?2:1):indexedDB.open(name);
+    let missing=false;
+    req.onupgradeneeded=event=>{
+      if(!write){missing=true;req.transaction.abort();return;}
+      if(name===projectDBName)upgradeProjectDatabase(event);
+      else req.result.createObjectStore('looks',{keyPath:'name'});
+    };
+    req.onerror=()=>missing?resolve(null):reject(req.error);
+    req.onblocked=()=>{document.getElementById('status').textContent='Close other editor tabs on this address to continue.';};
+    req.onsuccess=()=>{req.result.onversionchange=()=>req.result.close();resolve(req.result);};
+  });
+}
+async function snapshotStore(name){
+  const db=await openRecoveryDB(name,false);
+  if(!db)return {version:0,stores:{}};
+  const names=(name===projectDBName?projectStores:['looks']).filter(s=>db.objectStoreNames.contains(s));
+  try{
+    return await new Promise((resolve,reject)=>{
+      const tx=db.transaction(names),stores={};
+      for(const key of names){
+        const bucket=stores[key]=[],cursor=tx.objectStore(key).openCursor();
+        cursor.onsuccess=()=>{const c=cursor.result;if(c){bucket.push([c.key,c.value]);c.continue();}};
+      }
+      tx.oncomplete=()=>resolve({version:db.version,stores});
+      tx.onabort=()=>reject(tx.error);
+    });
+  }finally{db.close();}
+}
+async function makeRecoveryFile(){
+  const [projects,designs]=await Promise.all([snapshotStore(projectDBName),snapshotStore(designDBName)]);
+  const prefs=Object.fromEntries(preferences.map(key=>[key,localStorage.getItem(key)]).filter(e=>e[1]!==null));
+  if(!projects.stores.projects?.length&&!designs.stores.looks?.length&&!Object.keys(prefs).length)throw Error('This browser has no saved work at this address.');
+  const parts=[];let offset=0;
+  const manifest=JSON.stringify({projects,designs,prefs},(key,v)=>{
+    if(!(v instanceof Blob)&&!(v instanceof Uint8Array))return v;
+    const chunk=v instanceof Blob?v:new Blob([v]);
+    const ref={kind:v instanceof File?'file':v instanceof Blob?'blob':'bytes',offset,size:chunk.size,type:chunk.type};
+    if(v instanceof File)Object.assign(ref,{name:v.name,modified:v.lastModified});
+    offset+=chunk.size;parts.push(chunk);return {$ayahBinary:ref};
+  });
+  const json=new TextEncoder().encode(manifest),size=new Uint8Array(4);
+  new DataView(size.buffer).setUint32(0,json.length);
+  return new Blob([magic,size,json,...parts],{type:'application/octet-stream'});
+}
+async function readRecoveryFile(file){
+  const head=await file.slice(0,12).arrayBuffer();
+  if(head.byteLength!==12||new TextDecoder().decode(head.slice(0,8))!==magic)throw Error('Choose an Āyah Captions recovery file.');
+  const size=new DataView(head).getUint32(8),start=12+size;
+  if(!size||start>file.size)throw Error('The recovery file is incomplete. Download it again.');
+  const data=JSON.parse(await file.slice(12,start).text()),bytes=file.size-start;
+  async function unpack(value){
+    if(!value||typeof value!=='object')return value;
+    const ref=value.$ayahBinary;
+    if(ref){
+      if(!['file','blob','bytes'].includes(ref.kind)||![ref.offset,ref.size].every(n=>Number.isSafeInteger(n)&&n>=0)||ref.size>bytes-ref.offset)throw Error('A recording is incomplete in this file.');
+      const blob=file.slice(start+ref.offset,start+ref.offset+ref.size,ref.type);
+      if(ref.kind==='file')return new File([blob],ref.name,{type:ref.type,lastModified:ref.modified});
+      return ref.kind==='bytes'?new Uint8Array(await blob.arrayBuffer()):blob;
+    }
+    for(const [k,v] of Object.entries(value)){
+      if(['__proto__','constructor','prototype'].includes(k))throw Error('Invalid project data.');
+      if(v&&typeof v==='object')value[k]=await unpack(v);
+    }
+    return value;
+  }
+  if(!data.projects?.stores||!data.designs?.stores||!data.prefs)throw Error('This recovery file has an unknown format.');
+  return unpack(data);
+}
+async function mergeStore(name,restore){
+  const db=await openRecoveryDB(name,true);
+  try{return await new Promise((resolve,reject)=>{
+    const tx=db.transaction(name===projectDBName?projectStores:['looks'],'readwrite');
+    const counts={added:0,existing:0};
+    tx.oncomplete=()=>resolve(counts);tx.onabort=()=>reject(tx.error||Error('Restore interrupted. Retry with the same file.'));
+    try{restore(tx,counts);}catch(error){tx.abort();reject(error);}
+  });}finally{db.close();}
+}
+async function restoreRecoveryFile(file){
+  const {projects,designs,prefs}=await readRecoveryFile(file);
+  const stores=projects.stores,files=new Map(stores.files),edits=new Map(stores.edits),videos=new Map(stores.videos),chunks=new Map();
+  for(const [key,data] of stores.chunks||[]){
+    if(!Array.isArray(key))throw Error('Invalid saved video segment.');
+    const list=chunks.get(key[0])||[];list.push([key,data]);chunks.set(key[0],list);
+  }
+  const available=stores.projects||[];
+  for(const [id,p] of available)if(typeof id!=='string'||p?.id!==id||!(files.get(id) instanceof Blob))throw Error('A project is missing its recording. Keep the original and download a fresh copy.');
+  const restored=await mergeStore(projectDBName,(tx,counts)=>{
+    const projectsStore=tx.objectStore('projects');
+    for(const [id,p] of available){
+      const check=projectsStore.getKey(id);
+      check.onsuccess=()=>{
+        if(check.result!==undefined){counts.existing++;return;}
+        if(projects.version<2){p.hasVideo=false;p.checkpoint=0;p.revision=crypto.randomUUID();}
+        projectsStore.add(p,id);tx.objectStore('files').add(files.get(id),id);
+        if(edits.has(id))tx.objectStore('edits').add(edits.get(id),id);
+        if(projects.version>=2){
+          if(videos.has(id))tx.objectStore('videos').add(videos.get(id),id);
+          for(const [key,data] of chunks.get(id)||[])tx.objectStore('chunks').add(data,key);
+        }
+        counts.added++;
+      };
+    }
+  });
+  const looks=await mergeStore(designDBName,(tx,counts)=>{
+    const store=tx.objectStore('looks');
+    for(const [key,look] of designs.stores.looks||[]){
+      if(typeof key!=='string'||key!==look?.name)throw Error('Invalid saved look.');
+      const check=store.getKey(key);check.onsuccess=()=>{if(check.result===undefined){store.add(look);counts.added++;}else counts.existing++;};
+    }
+  });
+  for(const key of preferences)if(typeof prefs[key]==='string'&&localStorage.getItem(key)===null)localStorage.setItem(key,prefs[key]);
+  return 'Restored '+restored.added+' project(s) and '+looks.added+' saved look(s). Already here: '+restored.existing+' project(s), '+looks.existing+' look(s).';
+}
+const el=id=>document.getElementById(id);
+const oldAddress=['ayah-captions-wycombe.teopoulter.chatgpt.site','wycombedawah.com','www.wycombedawah.com'].includes(location.hostname);
+el(oldAddress?'exportArea':'importArea').hidden=false;
+async function act(button,fn){
+  button.disabled=true;el('status').textContent='Reading saved work…';
+  try{el('status').textContent=await fn();}
+  catch(e){el('status').textContent=e.name==='QuotaExceededError'?'This device has insufficient space. Free some space and restore the same file again.':e.message||'This browser could not access saved work.';}
+  finally{button.disabled=false;}
+}
+let downloadURL;
+el('save').onclick=()=>act(el('save'),async()=>{
+  const blob=await makeRecoveryFile(),a=document.createElement('a');
+  if(downloadURL)URL.revokeObjectURL(downloadURL);
+  downloadURL=URL.createObjectURL(blob);a.href=downloadURL;
+  a.download='ayah-captions-'+location.hostname+'-'+new Date().toISOString().slice(0,10)+'.ayahbackup';
+  a.textContent='Download the recovery file again';el('fileLink').replaceChildren(a);a.click();
+  return 'Keep this file until you have opened your recovered work in the new editor.';
+});
+el('pick').onclick=()=>el('restoreFile').click();
+el('restoreFile').onchange=()=>{const f=el('restoreFile').files[0];el('restoreFile').value='';if(f)void act(el('pick'),()=>restoreRecoveryFile(f));};
+</script></body></html>
