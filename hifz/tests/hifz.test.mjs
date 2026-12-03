@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches } from '../model.mjs';
+import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex } from '../model.mjs';
 import { createAudioStore, downloadAudio, validateAudio } from '../storage.mjs';
 
 const catalogue = JSON.parse(await readFile(new URL('../catalogue.json', import.meta.url)));
@@ -125,4 +125,36 @@ test('service-worker updates cannot delete saved-audio storage; loop is on initi
   assert.doesNotMatch(sw, /wmc-hifz-audio/);
   const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
   assert.match(html, /<audio[^>]*\bloop\b/);
+});
+
+test('a restored playlist preserves order and different reciters, removing invalid or duplicate entries', () => {
+  const input = [{surah:46,reciter:'ahmed'}, {surah:46,reciter:'yasser'}, {surah:'46',reciter:'ahmed'},
+    null, {surah:999,reciter:'ahmed'}, {surah:47,reciter:'other'}, {surah:47,reciter:'ahmed'}];
+  const restored = normalisePlaylist(JSON.parse(JSON.stringify(input)), catalogue.surahs);
+  assert.deepEqual(restored, [{surah:46,reciter:'ahmed'}, {surah:46,reciter:'yasser'}, {surah:47,reciter:'ahmed'}]);
+  assert.deepEqual(normalisePlaylist('invalid', catalogue.surahs), []);
+});
+
+test('juz groups include the correct intersecting verses, including surahs shared by consecutive juz', () => {
+  const groups = groupByJuz(catalogue.surahs);
+  assert.equal(groups.length, 30);
+  assert.deepEqual(groups.map(g => g.juz), Array.from({length:30}, (_,i) => i+1));
+  assert.equal(groups.flatMap(g => g.entries).reduce((total, {range}) => total + range.end_ayah - range.start_ayah + 1, 0), 6236);
+  const [juz26] = groupByJuz(catalogue.surahs, 26);
+  assert.deepEqual(juz26.entries.map(e => e.surah.number), [46,47,48,49,50,51]);
+  assert.equal(juz26.entries.at(-1).range.end_ayah, 30);
+  const [juz27] = groupByJuz(catalogue.surahs, 27);
+  assert.equal(juz27.entries[0].surah.number, 51);
+  assert.equal(juz27.entries[0].range.start_ayah, 31);
+});
+
+test('playlist playback advances, wraps only with repeat, and handles empty or single-item lists', () => {
+  assert.equal(nextQueueIndex(0, 3, true), 1);
+  assert.equal(nextQueueIndex(2, 3, true), 0);
+  assert.equal(nextQueueIndex(2, 3, false), -1);
+  assert.equal(nextQueueIndex(0, 3, true, -1), 2);
+  assert.equal(nextQueueIndex(0, 3, false, -1), -1);
+  assert.equal(nextQueueIndex(0, 1, true), 0);
+  assert.equal(nextQueueIndex(0, 1, false), -1);
+  assert.equal(nextQueueIndex(0, 0, true), -1);
 });

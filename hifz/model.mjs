@@ -35,3 +35,33 @@ export function initialSelection(stored, surahs) {
   return { surah: surahs.some(s => s.number === number) ? number : 46,
     reciter: stored?.reciter === 'yasser' ? 'yasser' : 'ahmed' };
 }
+
+export function normalisePlaylist(value, surahs) {
+  if (!Array.isArray(value)) return [];
+  const numbers = new Set(surahs.map(s => s.number)), seen = new Set();
+  return value.flatMap(item => {
+    const number = Number(item?.surah), reciter = item?.reciter;
+    if (!numbers.has(number) || !['ahmed', 'yasser'].includes(reciter)) return [];
+    const key = trackKey(reciter, number);
+    if (seen.has(key)) return [];
+    seen.add(key);
+    return [{ surah: number, reciter }];
+  });
+}
+
+export function groupByJuz(surahs, selected = '') {
+  const groups = new Map();
+  for (const surah of surahs) for (const range of surah.juz) {
+    if (selected && range.juz !== Number(selected)) continue;
+    if (!groups.has(range.juz)) groups.set(range.juz, []);
+    groups.get(range.juz).push({ surah, range });
+  }
+  return [...groups].sort(([a], [b]) => a - b).map(([juz, entries]) => ({ juz, entries }));
+}
+
+export function nextQueueIndex(index, length, repeat, direction = 1) {
+  if (!length) return -1;
+  const next = index + direction;
+  if (next >= 0 && next < length) return next;
+  return repeat ? (next + length) % length : -1;
+}

@@ -7,3 +7,41 @@
 
 /* Keep the listening surface focused on the recording. */
 .surah-display{padding:8px 0 26px}.transport{margin-top:24px}
+
+/* Library, saved playlist and sequence controls. */
+.library-tabs{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:4px;padding:4px;background:#060d0f80;border:1px solid var(--line);border-radius:12px;margin-bottom:16px}
+.library-tabs button{min-height:44px;background:none;border:1px solid transparent;border-radius:8px;color:var(--muted);font-size:14px;padding:6px}
+.library-tabs button[aria-pressed=true]{color:var(--gold-pale);background:#d3c5a812;border-color:#d3c5a83b}
+#playlist-count{font-size:11px;color:var(--muted);margin-left:3px;font-variant-numeric:tabular-nums}
+.library-note{font-size:12px;line-height:1.6;color:var(--muted);margin:12px 2px 0}
+.surah-row{display:flex;align-items:center;gap:0;border:1px solid transparent;border-radius:12px;margin:2px 0}
+.surah-row.is-current{border-color:#d3c5a849;background:#d3c5a80c}
+.surah-row .surah-item{flex:1;min-width:0;width:auto;border:0;margin:0;gap:9px;padding:13px 8px}
+.surah-row .surah-item[aria-current=true]{background:none;border:0}
+.surah-row .surah-number{width:22px}
+.surah-row .list-arabic{font-size:20px}
+.surah-row .surah-copy small{line-height:1.5}
+.icon-button{border:0;background:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;padding:10px;color:var(--muted);border-radius:9px}
+.icon-button svg{width:18px;height:18px}
+.icon-button:hover{color:var(--gold-pale);background:#d3c5a80b}
+.add-track[aria-pressed=true]{color:var(--teal)}
+.small-play{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border:0;border-radius:8px;background:none;color:var(--gold);font-size:13px;padding:8px 9px;white-space:nowrap}
+.small-play svg{width:15px;height:15px;fill:currentColor;stroke:none}
+.small-play:hover{background:#d3c5a80c}
+.juz-heading{display:flex;align-items:center;justify-content:space-between;padding:0 6px 0 12px;background:#162225;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:1}
+.juz-heading h3{font-size:13px;font-weight:600;letter-spacing:.02em;margin:0;color:var(--gold-pale)}
+.juz-group+.juz-group{margin-top:12px}
+.playlist-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}
+.playlist-actions>span{font-size:12px;color:var(--muted)}
+.playlist-toggle{display:flex;align-items:center;justify-content:center;gap:7px;margin:10px auto 0;min-height:44px;padding:8px 14px;background:none;border:1px solid var(--line);border-radius:9px;color:var(--muted);font-size:13px}
+.playlist-toggle svg{width:17px;height:17px}
+.playlist-toggle[aria-pressed=true]{color:var(--teal);border-color:#94bdb53b}
+.queue-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:13px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.queue-bar>div:first-child{display:flex;flex-direction:column;gap:4px;min-width:0}
+.queue-bar b{font-size:13px;font-weight:500;color:var(--gold)}
+.queue-bar span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.queue-controls{display:flex;gap:0}
+.queue-controls .icon-button svg{width:17px;height:17px}
+@media(min-width:681px){.listening{position:sticky;top:24px}}
+@media(max-width:860px){.surah-row .list-arabic{font-size:18px}.surah-row .surah-item{gap:7px;padding-inline:6px}.queue-bar{gap:4px}.player-card{padding:22px}}
+@media(max-width:680px){.library-tabs{margin-bottom:12px}.surah-list{height:280px}.surah-row .surah-item{padding:12px 8px;gap:9px}.surah-row .surah-copy b{font-size:15px}.surah-row .list-arabic{font-size:20px}.juz-group+.juz-group{margin-top:8px}.library-note{font-size:12px}.queue-bar{margin-bottom:16px}.player-card{padding:20px}}

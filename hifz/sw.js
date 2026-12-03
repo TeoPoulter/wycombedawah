@@ -1,4 +1,4 @@
-const SHELL = 'wmc-hifz-shell-v6';
+const SHELL = 'wmc-hifz-shell-v9';
 const FILES = ['./', 'index.html', 'style.css', 'app.mjs', 'model.mjs', 'storage.mjs',
   'catalogue.json', 'manifest.webmanifest', '../wmc/wmc-logo.png'];
 self.addEventListener('install', event => {

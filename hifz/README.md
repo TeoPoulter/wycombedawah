@@ -20,10 +20,20 @@ A saved default is used only when its source URL matches the current catalogue e
 
 Browser storage clearance, private browsing restrictions and storage eviction can remove downloads. The app requests persistent storage after saves, subject to browser permission. Save recordings before travelling, in the same browser or Home Screen app used for listening. Streaming alone still requires a connection.
 
-Whole-recording repeat is on by default. There is no autoplay on page load. Lock-screen controls use Media Session where supported. Actual iPhone/Safari background behaviour has not been tested on a physical device.
+Selecting a surah or a reciter starts playback. Whole-recording repeat is on by default. There is no autoplay on page load. A failed or superseded playback request cannot leave the play button showing an outdated state. Lock-screen controls use Media Session where supported. Actual iPhone/Safari background behaviour has not been tested on a physical device.
+
+## Playlist and juz listening
+
+The library has Surahs, Juz and Playlist views. The Juz view includes every intersecting surah with its actual ayah range, so surahs spanning a boundary appear under both relevant headings. The play action queues the full recordings for that juz, in Qur’an order, using the selected reciter. These are full-surah audio files, not verse-aligned juz excerpts; this limitation is stated in the view.
+
+The personal playlist stores ordered surah/reciter pairs in `wmc-hifdh-playlist-v1` in localStorage. Different reciters of the same surah are separate entries; exact duplicates are prevented. Add/remove controls work by touch or keyboard. The playlist survives reloads in the same browser, but does not sync between devices and does not itself download audio. Complete cached recordings retain offline playback in a queue.
+
+Playing a playlist or juz disables native single-track looping and advances on the audio `ended` event. The whole sequence repeats by default; repeat can be switched off. Queued entries start at the beginning instead of applying a previous individual listening position. The player offers previous/next recording controls and an exit back to single-surah listening. Removing the current playlist entry moves to the next remaining entry; removing the last entry stops playback. Reloading retains the playlist without automatically starting it.
 
 ## Development checks
 
 Run `node --test hifz/tests/*.test.mjs` and `node --check hifz/app.mjs`. Serve the repository root over localhost. Increment the shell cache version whenever shell files change.
 
 Tests cover catalogue integrity, juz intersections, multilingual search, resume bounds, source-aware cached audio, incomplete downloads, cancellation, custom-file persistence and cache isolation. All 226 audio endpoints returned HTTP 200, matching file sizes and CORS headers. Browser checks include direct AAC playback, replacing a stale saved default, saving and switching immediately to a local Blob, looping with the network disabled, unavailable-source handling and the simplified layout. Earlier checks also covered mobile layout, offline reload and custom-file restoration.
+
+Playlist checks cover stored entry validation, reciter-specific entries, all 30 juz ranges and sequence boundaries. Browser checks verified one-tap surah/reciter switching, saved and streamed playlist entries, natural end advancement, repeat wrapping, stopping with repeat off, removing current and final entries, reload persistence, mixed reciters, juz playback and offline saved sequences. Layouts were reviewed at desktop, 820px tablet and 390px phone widths without horizontal overflow.
