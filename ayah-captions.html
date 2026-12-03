@@ -782,7 +782,7 @@ $('toDesk').onclick=()=>{
 if(!publicationAllowed())return;
 const captions=workspaceSRT();if(captions.length>160000||visibleCues(settings()).length>1500){$('videoStatus').textContent='This project exceeds the workspace limit. Download the SRT and split it into smaller projects.';return;}
 const f=document.createElement('form');f.action=publishingDesk+'/handover';f.method='POST';f.target='_blank';f.rel='noopener';
-for(const [name,value] of Object.entries({name:basename().slice(0,95),captions,basis:authorisedRows(cues)?'supplied':'bundled'})){const input=document.createElement('textarea');input.name=name;input.value=value;f.append(input);}
+for(const [name,value] of Object.entries({name:basename().slice(0,95),captions,basis:authorisedRows(cues)?'supplied':cues.length&&cues.every(c=>c.fromSrt)?'unverified':'bundled'})){const input=document.createElement('textarea');input.name=name;input.value=value;f.append(input);}
 f.hidden=true;document.body.append(f);f.submit();f.remove();pilotMark('workspace_handover_sent');
 };
 function parseReviewed(text,duration,known,lookup){
