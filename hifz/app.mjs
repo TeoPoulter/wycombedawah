@@ -1,4 +1,4 @@
-import { filterSurahs, trackKey, formatTime, formatBytes, safeResume, initialSelection, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex, recordingOptions, resolveRecording, normaliseEntry, enabledReciters, recordingForJuz } from './model.mjs';
+import { filterSurahs, trackKey, formatTime, formatBytes, safeResume, initialSelection, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex, recordingOptions, resolveRecording, normaliseEntry, enabledReciters, recordingForJuz, recitersForSurah } from './model.mjs';
 import { createAudioStore, downloadAudio, validateAudio } from './storage.mjs';
 
 const $ = id => document.getElementById(id);
@@ -9,14 +9,12 @@ const positionsKey = 'wmc-hifz-positions-prayer-v2';
 const playlistKey = 'wmc-hifdh-playlist-v1';
 const recitersKey = 'wmc-hifdh-enabled-reciters-v1';
 let visibleReciters = ['ahmed', 'yasser'];
-const viewKey = 'wmc-hifdh-library-view-v1';
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } };
 const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } };
 let catalogue, state, saved = new Map(), outdated = new Map(), savedOnly = false, selectionVersion = 0;
 let objectURL, currentRecording, job, offlineReady = false, storageAvailable = true, customBusy = false;
 let playlist = [], queue = null, singleRepeat = true, playlistPersisted = true;
-let libraryView = read(viewKey, 'juz');
-if (!['surahs', 'juz', 'playlist'].includes(libraryView)) libraryView = 'juz';
+let libraryView = 'surahs';
 let lastPositionWrite = 0;
 const positions = read(positionsKey, {});
 const currentKey = () => trackKey(state.reciter, state.surah, state.recording);
@@ -64,11 +62,14 @@ function renderReciters() {
   const legend = document.createElement('legend'); legend.className='sr-only'; legend.textContent='Choose a reciter'; field.append(legend);
   // A playlist keeps its explicitly chosen voices, even if hidden from the picker.
   const ids = visibleReciters.includes(state.reciter) ? visibleReciters : [...visibleReciters, state.reciter];
-  for (const id of ids) {
+  const available = recitersForSurah(surah(), ids, new Set(saved.keys()));
+  field.hidden = !available.length;
+  field.dataset.count = available.length;
+  for (const id of available) {
     const r = catalogue.reciters[id], label = document.createElement('label'); label.className='reciter';
     const input = document.createElement('input'); input.type='radio'; input.name='reciter'; input.value=id; input.checked=id===state.reciter;
-    const span=document.createElement('span'), name=document.createElement('b'), ar=document.createElement('span');
-    name.textContent=r.name; ar.textContent=r.arabic; ar.lang='ar'; ar.dir='rtl'; span.append(name,ar); label.append(input,span); field.append(label);
+    const span=document.createElement('span'), name=document.createElement('b');
+    name.textContent=r.name; span.append(name); label.append(input,span); field.append(label);
   }
 }
 function renderSettings() {
@@ -97,9 +98,11 @@ function renderList() {
   const isPlaylist = libraryView === 'playlist', isJuz = libraryView === 'juz';
   let matches = filterSurahs(catalogue.surahs, { query: $('surah-search').value,
     juz: isPlaylist ? '' : $('juz-filter').value, savedOnly: !isPlaylist && savedOnly, saved: new Set(saved.keys()), reciter: state.reciter });
-  if (!isPlaylist && state.reciter === 'zubayr') matches = matches.filter(s => recordingOptions(s, 'zubayr').length || [...saved.keys()].some(k => k.startsWith(`zubayr-${s.number}-`) || k === `zubayr-${s.number}`));
+  if (!isPlaylist) matches = matches.filter(s => recitersForSurah(s, visibleReciters, new Set(saved.keys())).length);
   const fragment = document.createDocumentFragment();
   const row = (s, reciter = state.reciter, range, selectedEntry) => {
+    const available = recitersForSurah(s, visibleReciters, new Set(saved.keys()));
+    if (!isPlaylist && !selectedEntry && !available.includes(reciter) && available.length) reciter = available[0];
     const entry = selectedEntry || libraryEntry(s, reciter), added = inPlaylist(entry);
     const wrapper = document.createElement('div'); wrapper.className = 'surah-row';
     const button = document.createElement('button');
@@ -157,8 +160,7 @@ function renderList() {
   $('list-title').textContent = isPlaylist ? 'Your playlist' : isJuz ? 'Juz' : 'Surahs';
   $('list-count').textContent = isPlaylist ? `${count} recording${count === 1 ? '' : 's'}` : `${count} / 114`;
   $('playlist-count').textContent = playlist.length;
-  $('juz-note').textContent = state.reciter === 'zubayr' ? 'Available recordings play in order. Some are excerpts; they don’t cover the whole juz.' : 'Full surahs play, including those crossing juz boundaries.';
-  $('library-filters').hidden = isPlaylist; $('juz-note').hidden = !isJuz; $('playlist-actions').hidden = !isPlaylist;
+  $('library-filters').hidden = isPlaylist; $('playlist-actions').hidden = !isPlaylist;
   $('play-playlist').disabled = !playlist.some(canPlayEntry);
   $('playlist-actions').querySelector('span').textContent = playlistPersisted ? 'Saved in this browser' : 'This visit only';
   $('surah-search').placeholder = isPlaylist ? 'Find in playlist' : 'Find a surah';
@@ -248,7 +250,7 @@ function renderSave() {
   $('remove').disabled = !!job || customBusy;
   $('remove').textContent = meta?.kind === 'custom' ? 'Restore default recording' : 'Remove download';
   $('save-note').textContent = meta ? `Available on this device · ${formatBytes(meta.bytes)}`
-    : source ? `${source.bytes ? `${formatBytes(source.bytes)} · ` : ''}Save before your journey to listen without signal.`
+    : source ? `${source.bytes ? formatBytes(source.bytes) : 'Download for offline listening'}`
     : 'Add your preferred recording in Settings.';
   const all = [...saved.values(), ...outdated.values()];
   const total = all.reduce((sum, item) => sum + item.bytes, 0);
@@ -280,6 +282,10 @@ function rememberPosition() {
 
 async function selectRecording({ scroll = false, autoplay = false, resume = true } = {}) {
   const version = ++selectionVersion;
+  if (!queue && (!visibleReciters.includes(state.reciter) || !canPlayEntry(state))) {
+    const fallback = recitersForSurah(surah(), visibleReciters, new Set(saved.keys()))[0];
+    if (fallback) state = libraryEntry(surah(), fallback);
+  }
   const key = currentKey();
   currentRecording = null;
   audio.pause();
@@ -292,8 +298,7 @@ async function selectRecording({ scroll = false, autoplay = false, resume = true
   $('surah-arabic').textContent = s.arabic;
   $('surah-name').textContent = s.name;
   $('surah-meta').textContent = `${s.ayahs} ayahs · Juz ${s.juz.map(j => j.juz).join(', ')}`;
-  renderRecordingChoice();
-  document.querySelectorAll('input[name=reciter]').forEach(input => { input.checked = input.value === state.reciter; });
+  renderRecordingChoice(); renderReciters();
   renderList(); renderSource(); renderSave(); status('');
   write(prefsKey, state);
   document.title = `${s.name} · WMC Hifdh`;
@@ -312,7 +317,7 @@ async function selectRecording({ scroll = false, autoplay = false, resume = true
     if (saved.delete(currentKey())) { renderList(); renderSource(); renderSave(); }
     if (source) currentRecording = { url: source.url, offline: false, key: currentKey(), identity: source.url };
   }
-  if (!currentRecording) { status(`A recording by ${catalogue.reciters[state.reciter].name} hasn’t been added for this surah. Choose another reciter, or add your own in Settings.`); return; }
+  if (!currentRecording) { status('No recording available. Choose a reciter in Settings.'); return; }
   currentRecording.resume = resume;
   audio.preload = 'metadata';
   audio.src = currentRecording.url;
@@ -406,7 +411,7 @@ $('surah-list').addEventListener('click', event => {
   rememberPosition(); state = entry; selectRecording({ scroll: true, autoplay: true });
 });
 document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => {
-  libraryView = button.dataset.view; write(viewKey, libraryView); renderList();
+  libraryView = button.dataset.view; renderList();
 }));
 $('add-current').addEventListener('click', () => { if (state) togglePlaylist({...state}); });
 $('play-playlist').addEventListener('click', () => startQueue(playlist));
@@ -434,11 +439,11 @@ $('enabled-reciters').addEventListener('change', event => {
   if (!selected.length) { input.checked = true; $('settings-note').textContent = 'Keep at least one reciter switched on.'; return; }
   visibleReciters = enabledReciters(selected, catalogue.reciters);
   const stored = write(recitersKey, visibleReciters);
-  $('settings-note').textContent = stored ? 'Saved in this browser. Your playlist stays unchanged.' : 'This browser couldn’t save your choices. They apply for this visit.';
+  $('settings-note').textContent = stored ? 'Saved in this browser.' : 'This browser couldn’t save your choices. They apply for this visit.';
   if (!visibleReciters.includes(state.reciter) && !queue) {
     const wasPlaying = !audio.paused; rememberPosition();
     state = libraryEntry(surah(), visibleReciters[0]); renderReciters(); selectRecording({autoplay:wasPlaying});
-  } else renderReciters();
+  } else { renderReciters(); renderList(); }
 });
 $('surah-search').addEventListener('input', renderList);
 $('juz-filter').addEventListener('change', renderList);

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex, enabledReciters, normaliseEntry, resolveRecording, recordingOptions, recordingForJuz } from '../model.mjs';
+import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex, enabledReciters, normaliseEntry, resolveRecording, recordingOptions, recordingForJuz, recitersForSurah } from '../model.mjs';
 import { createAudioStore, downloadAudio, validateAudio } from '../storage.mjs';
 
 const catalogue = JSON.parse(await readFile(new URL('../catalogue.json', import.meta.url)));
@@ -207,4 +207,15 @@ test('Zubayr recordings have valid ranges, distinct files and traceable source i
     assert.doesNotMatch(source.sourceLabel,/Ibn Katheer|Khalaf|Susi|Ibn Wardan|Riwayah Switch/i);
   }
   assert.equal(count,audit.recordings.length);
+});
+
+
+test('the player offers only enabled reciters with audio for this surah, including personal files', () => {
+  const all=['ahmed','yasser','husary','zubayr'];
+  assert.deepEqual(recitersForSurah(catalogue.surahs[45],all),['ahmed','yasser','husary']);
+  assert.deepEqual(recitersForSurah(catalogue.surahs[35],all),all);
+  assert.deepEqual(recitersForSurah(catalogue.surahs[95],['ahmed','yasser']),['yasser']);
+  assert.deepEqual(recitersForSurah(catalogue.surahs[45],['zubayr']),[]);
+  assert.deepEqual(recitersForSurah(catalogue.surahs[45],['zubayr'],new Set(['zubayr-46'])),['zubayr']);
+  assert.deepEqual(recitersForSurah(catalogue.surahs[45],['zubayr'],new Set(['zubayr-460'])),[]);
 });

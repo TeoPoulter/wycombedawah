@@ -20,7 +20,7 @@ Husary uses MP3Quran's Hafs murattal collection (reciter/moshaf ID 118, `mahmoud
 
 Zubayr's supplied Finder exports and Voice Memos provide 85 recordings across 53 surahs, including full recitations and labelled verse excerpts. Named ranges retain their source labels; ambiguous and combined files were transcribed locally and compared with the Qur'an to identify surahs and transitions. `zubayr-sources.json` records source filenames, hashes, intervals and the basis for each range. This is content identification, not a specialist phonetic verification of every verse. Explicit non-Hafs recordings and Qunut-only recordings are excluded. Original private files are unchanged; published audio has file metadata and artwork removed. AAC originals retain their audio stream; Apple Lossless sources are converted to 256 kbps AAC for browser compatibility.
 
-Multiple Zubayr performances of a surah appear in a compact recording selector. Each has its own playlist, offline-download and playback-position identity. The library shows surahs with available Zubayr recordings. Juz playback chooses the available recording with the greatest overlap for each surah, and clearly states that excerpts may not cover the whole juz.
+Multiple Zubayr performances of a surah appear in a compact recording selector. Each has its own playlist, offline-download and playback-position identity. The library shows surahs available from the enabled voices. The player only shows voices with audio for the current surah, including personal downloads; it falls back to another enabled voice when necessary. Juz playback chooses the available recording with the greatest overlap for each surah, with excerpt ranges shown in the recording selector.
 
 ## Offline and personal recordings
 
@@ -34,7 +34,7 @@ Selecting a surah or a reciter starts playback. Whole-recording repeat is on by 
 
 ## Playlist and juz listening
 
-The library has Surahs, Juz and Playlist views. The Juz view includes every intersecting surah with its actual ayah range, so surahs spanning a boundary appear under both relevant headings. The play action queues the full recordings for that juz, in Qur’an order, using the selected reciter. These are full-surah audio files, not verse-aligned juz excerpts; this limitation is stated in the view.
+The library has Surahs, Juz and Playlist views and always opens on Surahs. The Juz view includes every intersecting surah with its actual ayah range, so surahs spanning a boundary appear under both relevant headings. The play action queues the full recordings for that juz, in Qur’an order, using the selected reciter. These are full-surah audio files, not verse-aligned juz excerpts; this limitation is stated in the view.
 
 The personal playlist stores ordered surah/reciter entries, with a recording ID where several performances are available, in `wmc-hifdh-playlist-v1` in localStorage. Different reciters of the same surah are separate entries; exact duplicates are prevented. Add/remove controls work by touch or keyboard. The playlist survives reloads in the same browser, but does not sync between devices and does not itself download audio. Complete cached recordings retain offline playback in a queue.
 

@@ -69,3 +69,27 @@
 @media(max-width:680px){.settings-dialog{padding:20px}.settings-heading{margin-bottom:16px}.repeat-button{font-size:13px}}
 
 .reciter>span{height:100%}
+
+/* Compact reciter choices and a shorter mobile listening surface. */
+.reciter>span{min-height:48px;padding:11px 10px;justify-content:center;gap:0;border-radius:10px}
+.reciter b{line-height:1.35}
+.reciters[data-count="1"]{grid-template-columns:1fr}
+.reciters[data-count="3"] .reciter:last-child{grid-column:1/-1}
+@media(max-width:680px){
+  .page{padding:16px 14px max(20px,env(safe-area-inset-bottom))}
+  .masthead{padding-bottom:14px}.brand{width:112px}.menu-link{font-size:12px;padding:10px 13px}
+  .intro{padding:20px 0 18px;align-items:center}.intro h1{font-size:38px}
+  .workspace{gap:14px}.library-controls{padding:12px 12px 0}.library-tabs{margin-bottom:10px}
+  .library-tabs button{font-size:13px}.search-wrap input{height:46px}.filters{gap:8px;margin-top:8px}
+  .list-heading{margin:14px 3px 8px}.surah-list{height:clamp(190px,29svh,244px);padding-inline:7px}
+  .surah-row .surah-item{min-height:61px;padding:9px 7px}.surah-row .surah-copy small{margin-top:2px}
+  .player-card{padding:18px 16px;border-radius:18px}.surah-display{padding:2px 0 18px}
+  .surah-display h2{font-size:40px;line-height:1.35}.surah-display>p{font-size:19px}
+  .surah-display .surah-meta{font-size:12px;margin-top:6px}.reciters{gap:7px}
+  .reciter b{font-size:13px}.transport{margin-top:16px}.recording-choice{margin-top:12px;gap:8px}
+  .recording-choice>label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .recording-choice select{font-size:13px}.play-controls{margin-top:8px;gap:26px}.play-button{width:68px;height:68px}
+  .play-options{margin-top:10px;gap:6px}.repeat-button,.speed-label select{font-size:12px;min-height:44px}
+  .playlist-toggle{margin-top:4px}.save-area{margin-top:14px;padding-top:14px}.save-button{min-height:46px;padding:12px}
+  .save-area p{margin-top:7px}footer{margin-top:24px}
+}

@@ -49,8 +49,8 @@
         <section class="library" aria-label="Choose a surah">
           <div class="library-controls">
             <div class="library-tabs" role="group" aria-label="Browse recordings">
-              <button type="button" data-view="surahs" aria-pressed="false">Surahs</button>
-              <button type="button" data-view="juz" aria-pressed="true">Juz</button>
+              <button type="button" data-view="surahs" aria-pressed="true">Surahs</button>
+              <button type="button" data-view="juz" aria-pressed="false">Juz</button>
               <button type="button" data-view="playlist" aria-pressed="false">Playlist <span id="playlist-count">0</span></button>
             </div>
             <label class="search-wrap" for="surah-search"><svg><use href="#i-search"/></svg><input id="surah-search" type="search" placeholder="Find a surah" autocomplete="off" aria-label="Find a surah by name or number"></label>
@@ -58,9 +58,8 @@
               <label class="select-wrap"><span class="sr-only">Filter by juz</span><select id="juz-filter" aria-label="Filter by juz"><option value="">All juz</option></select></label>
               <button class="filter-button" id="saved-filter" aria-pressed="false"><svg><use href="#i-save"/></svg>Saved</button>
             </div>
-            <p id="juz-note" class="library-note">Full surahs play, including those crossing juz boundaries.</p>
             <div id="playlist-actions" class="playlist-actions" hidden><span>Saved in this browser</span><button id="play-playlist" class="small-play"><svg><use href="#i-play"/></svg>Play playlist</button></div>
-            <div class="list-heading"><span id="list-title">Juz</span><span id="list-count">Loading…</span></div>
+            <div class="list-heading"><span id="list-title">Surahs</span><span id="list-count">Loading…</span></div>
           </div>
           <div class="surah-list" id="surah-list" role="group" aria-label="Surahs"></div>
           <p class="empty" id="empty" hidden>No surahs found. Try a different name or filter.</p>
@@ -97,7 +96,7 @@
               <button id="save" class="save-button" disabled><svg><use href="#i-save"/></svg><span>Save offline</span></button>
               <button id="cancel-save" class="text-button" hidden>Cancel download</button>
               <progress id="download-progress" max="100" value="0" hidden aria-label="Download progress"></progress>
-              <p id="save-note">Save before your journey to listen without signal.</p>
+              <p id="save-note"></p>
             </div>
           </div>
 

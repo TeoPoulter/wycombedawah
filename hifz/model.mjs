@@ -19,6 +19,10 @@ export function recordingOptions(surah, reciter) {
   const value = surah?.recordings?.[reciter];
   return Array.isArray(value) ? value : value ? [value] : [];
 }
+export function recitersForSurah(surah, reciters, saved = new Set()) {
+  return reciters.filter(id => recordingOptions(surah, id).some(r => r.url)
+    || [...saved].some(key => key === trackKey(id, surah.number) || key.startsWith(`${trackKey(id, surah.number)}-`)));
+}
 export function resolveRecording(surah, entry) {
   const options = recordingOptions(surah, entry.reciter);
   return entry.recording ? options.find(r => r.id === entry.recording) || null : options[0] || null;
