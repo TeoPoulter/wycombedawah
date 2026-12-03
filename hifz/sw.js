@@ -1,6 +1,7 @@
-const SHELL = 'wmc-hifz-shell-v14';
+const SHELL = 'wmc-hifz-shell-v15';
 const FILES = ['./', 'index.html', 'style.css', 'app.mjs', 'model.mjs', 'storage.mjs',
-  'catalogue.json', 'manifest.webmanifest', '../wmc/wmc-logo.png'];
+  'catalogue.json', 'manifest.webmanifest', '../wmc/wmc-logo.png',
+  '../wmc/icons/wmc-app-192-v1.png', '../wmc/icons/wmc-app-512-v1.png', '../wmc/icons/wmc-apple-152-v1.png', '../wmc/icons/wmc-apple-167-v1.png', '../wmc/icons/wmc-apple-180-v1.png', '../wmc/icons/wmc-favicon-16-v1.png', '../wmc/icons/wmc-favicon-32-v1.png', '../wmc/icons/wmc-favicon-48-v1.png', '../wmc/icons/wmc-maskable-512-v1.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(SHELL).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
 });

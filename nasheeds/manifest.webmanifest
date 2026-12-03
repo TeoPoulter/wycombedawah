@@ -1,0 +1,30 @@
+{
+  "name": "WMC Nasheeds",
+  "short_name": "Nasheeds",
+  "id": "/nasheeds/",
+  "start_url": "/nasheeds/",
+  "scope": "/nasheeds/",
+  "display": "standalone",
+  "background_color": "#031114",
+  "theme_color": "#031114",
+  "icons": [
+    {
+      "src": "/wmc/icons/wmc-app-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wmc/icons/wmc-app-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wmc/icons/wmc-maskable-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

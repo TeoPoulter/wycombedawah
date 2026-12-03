@@ -1,1 +1,31 @@
-{"name":"WMC Hifdh","short_name":"Hifdh","description":"Qur’an recitation for memorisation","start_url":"./","scope":"./","display":"standalone","background_color":"#0b1113","theme_color":"#0b1113","icons":[{"src":"../wmc/wmc-logo.png","sizes":"2000x2000","type":"image/png","purpose":"any"}]}
+{
+  "name": "WMC Hifdh",
+  "short_name": "Hifdh",
+  "description": "Qur’an recitation for memorisation",
+  "start_url": "/hifz/",
+  "scope": "/hifz/",
+  "display": "standalone",
+  "background_color": "#0b1113",
+  "theme_color": "#0b1113",
+  "icons": [
+    {
+      "src": "/wmc/icons/wmc-app-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wmc/icons/wmc-app-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wmc/icons/wmc-maskable-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/hifz/"
+}

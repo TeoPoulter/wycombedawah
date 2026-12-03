@@ -325,7 +325,7 @@ async function selectRecording({ scroll = false, autoplay = false, resume = true
   if (!navigator.onLine && !currentRecording.offline) status('This recording is not saved on this device. Connect to the internet to listen or save it.');
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({ title: s.name, artist: catalogue.reciters[state.reciter].name,
-      album: 'WMC Hifdh', artwork: [{ src: new URL('../wmc/wmc-logo.png', location.href).href, sizes: '2000x2000', type: 'image/png' }] });
+      album: 'WMC Hifdh', artwork: [{ src: new URL('../wmc/icons/wmc-app-512-v1.png', location.href).href, sizes: '512x512', type: 'image/png' }] });
   }
   if (autoplay) await play(version);
 }

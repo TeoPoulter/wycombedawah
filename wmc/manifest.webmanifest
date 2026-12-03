@@ -1,0 +1,30 @@
+{
+  "name": "Wycombe Muslim Collective",
+  "short_name": "WMC",
+  "id": "/wmc/",
+  "start_url": "/wmc/",
+  "scope": "/wmc/",
+  "display": "standalone",
+  "background_color": "#0b1113",
+  "theme_color": "#0b1113",
+  "icons": [
+    {
+      "src": "/wmc/icons/wmc-app-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wmc/icons/wmc-app-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wmc/icons/wmc-maskable-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

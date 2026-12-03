@@ -126,7 +126,7 @@ async function mountPlayer(start=0,autoplay=true){
  const video=document.querySelector('.video');provider=providerFor(selected);
  if(provider==='audio'){
   const card=document.createElement('div');card.id='player';card.className='audio-art';
-  const logo=document.createElement('img');logo.src='logo.png';logo.alt='';logo.width=160;logo.height=160;
+  const logo=document.createElement('img');logo.src='../wmc/icons/wmc-app-512-v1.png';logo.alt='';logo.width=160;logo.height=160;
   const label=document.createElement('p');label.textContent='Audio recording';
   const audio=document.createElement('audio');audio.preload='metadata';audio.hidden=true;
   card.append(logo,label,audio);video.replaceChildren(card);
