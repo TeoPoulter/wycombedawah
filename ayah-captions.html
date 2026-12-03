@@ -11,9 +11,11 @@ main{flex:1;display:grid;align-content:center;padding-block:clamp(35px,6vw,88px)
 @media(prefers-reduced-motion:reduce){*,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 .looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:17px 0 23px}.looks button{font-size:.8rem;min-width:0;color:var(--muted);padding:0 0 3px}.look-tile{display:block;position:relative;overflow:hidden;aspect-ratio:1.55;border:1px solid #536360;border-radius:8px;margin-bottom:5px}.look-tile img{width:100%;height:100%;object-fit:cover;display:block}.look-tile i{position:absolute;inset:12%;pointer-events:none}.look-tile.classic{background:#000}.look-tile.jade{background:linear-gradient(145deg,#234c45,#0a1a20)}.jade i{border:3px double #e4c88a}.sand i{border:1px solid #ebd6a5}.blue i{border:1px solid #dde3ec}.looks button[aria-pressed=true] .look-tile{outline:2px solid var(--mint);outline-offset:2px}.looks button[aria-pressed=true]{color:var(--ink)}.scene-colour{margin:12px 0}.scene-colour .swatches{padding:9px 0 0;gap:8px}.scene-colour .swatches button{width:24px;height:24px}.scene-sheet .segments{flex-wrap:wrap}.scene-sheet .segments button{flex:1 1 auto;min-height:37px}.adjust{border-top:1px solid var(--line);margin-top:18px;padding-top:13px}.adjust summary{display:flex;justify-content:space-between;align-items:center;min-height:36px;font-weight:550}.adjust .small{margin:8px 0}.save-look,.saved-row{display:flex;align-items:end;gap:9px;margin-top:13px}.save-look label{flex:1;min-width:0;font-size:.85rem}.save-look input{margin-top:4px}.saved-row{align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding-bottom:4px}.saved-row button:first-child{min-width:0;overflow-wrap:anywhere}.scene-sheet .hexlabel input[aria-invalid=true]{border-color:#efa9a0}.scene-sheet .small:empty{display:none}#photoInfo{overflow-wrap:anywhere;margin-top:7px}@media(max-width:390px){.tabs button{padding-inline:4px}.sheet{padding:14px}.looks{gap:6px}}
 .archive{margin-top:34px;border-top:1px solid var(--line);padding-top:16px}.archive>details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:650;list-style:none;padding:8px 0}.archive>details>summary:before{content:'▸';color:var(--mint);margin-right:2px}.archive>details[open]>summary:before{content:'▾'}.archive>details>summary span:first-child{flex:1}.archive-body{max-width:900px;padding:8px 0 0}.archive .small-actions,.wave-editor .small-actions,#phraseDetails .small-actions{gap:8px 14px;display:flex;flex-wrap:wrap;margin:10px 0}.archive #projectList{max-height:420px;overflow:auto}.project-row{display:flex;align-items:center;gap:6px 12px;border-top:1px solid var(--line);padding:11px 0;flex-wrap:wrap}.project-info{flex:1;min-width:min(180px,100%);overflow-wrap:anywhere}.project-info strong,.project-info small{display:block}.project-info small{color:var(--muted)}.review-strip{margin:14px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--mint);font-size:.91rem}.review-strip button{font-size:.83rem}.wave-editor{margin:12px 0;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--inset)}#why{color:var(--gold);margin-bottom:8px}#waveBox{height:82px;position:relative;touch-action:pan-y}#waveCanvas{display:block;width:100%;height:100%;border-radius:6px}.handle{position:absolute;top:0;bottom:0;transform:translateX(-50%);width:23px;touch-action:none;padding:0;display:grid;align-content:start;font-size:11px;font-weight:bold;color:#d3ffed;text-shadow:0 1px 3px #000}.handle:after{content:'';position:absolute;top:18px;bottom:0;left:50%;width:2px;background:var(--mint)}.handle.end{color:var(--gold);align-content:end}.handle.end:after{top:0;bottom:18px;background:var(--gold)}.wave-times{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}#filterReview[aria-pressed=true]{color:var(--gold)}.archive .small-actions button,.wave-editor .small-actions button{min-height:38px}#queueStatus:not(:empty){padding:6px 0 10px}#splitStatus{overflow-wrap:anywhere}
+
+.desk-nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.desk-handover{margin:.8rem 0}.desk-handover summary{cursor:pointer;font-weight:600}.desk-handover p{margin:.5rem 0}@media(max-width:520px){.desk-nav{gap:.4rem;font-size:.8rem}.desk-nav a:last-child{display:none}}
 </style></head>
 <body>
-<header><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Āyah Captions</div><a class="by" href="https://wycombedawah.com/">Wycombe Dawah</a></div></header>
+<header><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Āyah Captions</div><div class="desk-nav"><a class="by" href="https://ayah-captions-wycombe.teopoulter.chatgpt.site/?via=editor">Publishing workspace</a> <a class="by" href="https://wycombedawah.com/">Wycombe Dawah</a></div></div></header>
 <main class="wrap">
 <section id="home" class="home">
 <div class="intro"><h1>Your recitation,<br><em>captioned.</em></h1><p>Turn your recording into a video with Arabic and English captions that follow each āyah.</p>
@@ -27,7 +29,7 @@ main{flex:1;display:grid;align-content:center;padding-block:clamp(35px,6vw,88px)
 <div class="workspace"><div class="work-left">
 <div class="monitor"><div class="stage"><canvas id="preview" width="1280" height="720" aria-label="Caption preview"></canvas></div><div class="transport" id="player"><button class="play" id="play" aria-label="Play recording"><span aria-hidden="true" class="play-icon"></span></button><span class="time" id="elapsed">0:00</span><input id="seek" class="rail" type="range" min="0" max="1" step=".01" value="0" aria-label="Recording position"><span class="time" id="total">0:00</span></div></div>
 <p id="accessibleCaption" class="sr"></p><audio id="audio" preload="metadata" playsinline hidden></audio>
-<div class="review-strip"><span id="reviewSummary"></span><button id="reviewNext" class="secondary" hidden>Review moments</button></div><div class="export-row"><button id="export" class="primary">Download video</button><button id="subs" class="secondary">Download subtitles</button></div><p class="small" id="videoStatus" role="status"></p><a id="saveAgain" hidden>Save video file</a>
+<div class="review-strip"><span id="reviewSummary"></span><button id="reviewNext" class="secondary" hidden>Review moments</button></div><div class="export-row"><button id="export" class="primary">Download video</button><button id="subs" class="secondary">Download subtitles</button></div><details class="desk-handover"><summary>Studio handover</summary><p class="small">Send the project name and subtitle text to your publishing workspace for review. Your recording stays here. To render a checked version, import its reviewed SRT.</p><div class="export-row"><button type="button" id="toDesk" class="secondary">Send subtitles to workspace</button><button type="button" id="reviewFileButton" class="secondary">Apply reviewed SRT</button></div><input hidden id="reviewFile" type="file" accept=".srt,application/x-subrip,text/plain"></details><p class="small" id="videoStatus" role="status"></p><a id="saveAgain" hidden>Save video file</a>
 </div><fieldset id="editor"><legend class="sr">Caption editor</legend>
 <div class="tabs" role="tablist" aria-label="Editor sections"><button type="button" role="tab" id="tab-text" aria-controls="panel-text" aria-selected="true">Text</button><button type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false">Design</button><button type="button" role="tab" id="tab-backdrop" aria-controls="panel-backdrop" aria-selected="false">Backdrop</button><button type="button" role="tab" id="tab-timing" aria-controls="panel-timing" aria-selected="false">Timing</button></div>
 <div class="sheet" role="tabpanel" aria-labelledby="tab-text" id="panel-text"><h3>Caption text</h3><div class="field"><span class="label">Caption length</span><div class="segments" data-setting="captionUnit" aria-label="Caption length"></div><p class="small" id="phraseHint"></p></div><div class="field"><span class="label">Language</span><div class="segments" data-setting="language" aria-label="Caption language"></div></div>
@@ -666,6 +668,56 @@ if(job===generation){$('editor').disabled=false;$('another').disabled=false;$('p
 }
 $('export').onclick=exportVideo;
 
+// Publishing desk integration
+// Works inside the existing editor closure with the same caption rows used for export.
+const publishingDesk='https://ayah-captions-wycombe.teopoulter.chatgpt.site';
+function workspaceSRT(){
+return visibleCues(settings()).map((c,i)=>(i+1)+'\r\n'+stamp(c.start)+' --> '+stamp(c.end)+'\r\n'+parts(c,settings()).join('\r\n')+'\r\n').join('\r\n');
+}
+$('toDesk').onclick=()=>{
+const captions=workspaceSRT();if(captions.length>160000||visibleCues(settings()).length>1500){$('videoStatus').textContent='This project exceeds the workspace limit. Download the SRT and split it into smaller projects.';return;}
+const f=document.createElement('form');f.action=publishingDesk+'/handover';f.method='POST';f.target='_blank';f.rel='noopener';
+for(const [name,value] of Object.entries({name:basename().slice(0,95),captions})){const input=document.createElement('textarea');input.name=name;input.value=value;f.append(input);}
+f.hidden=true;document.body.append(f);f.submit();f.remove();
+};
+function parseReviewed(text,duration,known,lookup){
+const seconds=(h,m,s,ms)=>Number(h)*3600+Number(m)*60+Number(s)+Number(ms)/1000;
+const blocks=text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trim().split(/\n[ \t]*\n+/);
+if(!blocks.length||blocks.length>1500)throw Error('Choose an SRT with 1 to 1,500 cues.');
+let previous=0;
+return blocks.map((block,i)=>{
+const lines=block.trim().split('\n');if(/^\d+$/.test(lines[0]))lines.shift();
+const m=/^(\d{2,3}):([0-5]\d):([0-5]\d)[,.](\d{3})\s*-->\s*(\d{2,3}):([0-5]\d):([0-5]\d)[,.](\d{3})$/.exec(lines.shift()||'');
+if(!m)throw Error('Check the timing on cue '+(i+1)+'.');
+const start=seconds(...m.slice(1,5)),end=seconds(...m.slice(5));
+if(end<=start||start<previous-.00051||end>duration+.001)throw Error('Cue '+(i+1)+' overlaps another caption or falls outside this recording.');
+previous=end;
+let s,a;const ref=/^(?:[^\n<>]{1,80} · )?(\d{1,3}):(\d{1,3})$/.exec(lines[0]?.trim()||'');
+if(ref){s=Number(ref[1]);a=Number(ref[2]);lines.shift();}
+else{
+const ids=new Map(known.filter(c=>c.start<end-.025&&c.end>start+.025).map(c=>[c.s+':'+c.a,c]));
+if(ids.size!==1)throw Error('Cue '+(i+1)+' needs a verse reference, for example 1:2 on its own line.');
+const c=[...ids.values()][0];s=c.s;a=c.a;
+}
+const verse=lookup(s,a);if(!verse)throw Error('Invalid verse reference on cue '+(i+1)+'.');
+if(lines[0]?.trim()===verse.name)lines.shift();
+const ar=[],en=[];for(const line of lines){if(!line.trim())continue;(/^[\s\p{P}\p{N}]*\p{Script=Arabic}/u.test(line)?ar:en).push(line.trim());}
+if(!ar.length&&!en.length)throw Error('Cue '+(i+1)+' contains no caption text.');
+return {s,a,start,end:Math.min(end,duration),ar:ar.join(' '),en:en.join(' '),reviewed:true,fromSrt:true};
+});
+}
+$('reviewFileButton').onclick=()=>$('reviewFile').click();
+$('reviewFile').onchange=async e=>{
+const file=e.target.files[0];e.target.value='';if(!file)return;
+const ticket=generation,projectId=activeProject?.id;
+try{
+if(file.size>640000)throw Error('Choose an SRT smaller than 640 KB.');
+const text=await file.text();if(ticket!==generation||activeProject?.id!==projectId||exporting||queueMode)throw Error('Reopen the intended recording before applying this file.');
+const rows=parseReviewed(text,durationSeconds,originalCues,(s,a)=>QURAN[s-1]?.verses[a-1]?{name:SURA_NAMES[s]||QURAN[s-1].name}:null);
+audio.pause();cues=rows;invalidateDownload();await saveChanges();refreshEditor();$('videoStatus').textContent=rows.length+' reviewed captions applied. Check the preview before exporting the video. Restore automatic timings to return to recognition.';
+}catch(error){$('videoStatus').textContent=error.message;}
+};
+
 // Backdrops and frames are baked into an opaque layer, separately from fading text.
 const sceneDefaults={
 backdropMode:'solid',photoKey:'dunes',imageFit:'fill',imageDim:45,imageZoom:100,focusX:50,focusY:50,
@@ -1002,6 +1054,7 @@ $('cueStart').value=seconds3(c.start);$('cueEnd').value=seconds3(c.end);$('apply
 }
 function refreshEditor(next=0){
 const name=passageName();$('passage').textContent=name.length<100?name:[...new Set(cues.map(c=>QURAN[c.s-1].name))].join(' · ');
+$('translationNote').textContent=cues.some(c=>c.fromSrt)?'Text imported from your reviewed SRT. Check permission for the edition you use.':'English translation by M. M. Pickthall.';
 selected=Math.max(0,Math.min(next,cues.length-1));loadCue();refreshPreview();updatePlayer();
 }
 let pickerOrigin,pickItems=[],pickAction,currentPick;
@@ -1090,7 +1143,7 @@ cuts.push({ar,en,t});
 return cuts;
 }
 function splitCue(c,config){
-if(config.captionUnit!=='phrases')return [c];
+if(c.fromSrt||config.captionUnit!=='phrases')return [c];
 const [arText,enText]=QURAN[c.s-1].verses[c.a-1],ar=arText.split(/\s+/),en=enText.split(/\s+/);
 const cuts=c.manualCuts??mappedCuts(c,ar,enText,config.language);
 const points=[{ar:0,en:0,t:c.start},...cuts.filter(x=>x.t>c.start&&x.t<c.end),{ar:ar.length,en:en.length,t:c.end}];
@@ -1208,7 +1261,7 @@ cues=cues.map((x,i)=>i===selected?{...c,manualCuts:cuts}:x);
 changeStyle({captionUnit:'phrases'});refreshEditor(selected);
 }
 $('addSplit').onclick=()=>{
-const c=cues[selected],[ar,en]=QURAN[c.s-1].verses[c.a-1],t=audio.currentTime;
+const c=cues[selected];if(c.fromSrt){$('splitStatus').textContent='Imported cues preserve the reviewed phrase breaks.';return;}const [ar,en]=QURAN[c.s-1].verses[c.a-1],t=audio.currentTime;
 const current=c.manualCuts??mappedCuts(c,ar.split(/\s+/),en,'both');
 const cuts=[...current,{...splitWords,t}].sort((a,b)=>a.t-b.t);
 let prev={t:c.start,ar:0,en:0};
