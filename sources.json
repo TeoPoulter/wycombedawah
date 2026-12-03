@@ -603,10 +603,165 @@
       "thumbnail_visually_inspected": true,
       "native_transcript_status": "unavailable",
       "transcript_opening_fatiha": false,
-      "coverage_status": "pending_boundary_verification",
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
       "transcript_prayer_markers": [],
       "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
-      "publication_gate": "hold_pending_prayer_or_boundary_verification"
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "بسم الله الرحمن الرحيم",
+          "offset": 0,
+          "duration": 4200
+        },
+        {
+          "text": "الحمد لله رب العالمين",
+          "offset": 4200,
+          "duration": 5080
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم",
+          "offset": 9280,
+          "duration": 4980
+        },
+        {
+          "text": "الدين إياك نعبد وإياك",
+          "offset": 14260,
+          "duration": 4240
+        },
+        {
+          "text": "نستعين اهدنا الصراط",
+          "offset": 18500,
+          "duration": 3500
+        },
+        {
+          "text": "المستقيم صراط الذين أنعمت",
+          "offset": 22000,
+          "duration": 5340
+        },
+        {
+          "text": "عليهم غير المغضوب عليهم ولا",
+          "offset": 27340,
+          "duration": 5220
+        },
+        {
+          "text": "الضالين",
+          "offset": 32560,
+          "duration": 8180
+        },
+        {
+          "text": "آمين يا",
+          "offset": 42220,
+          "duration": 4980
+        },
+        {
+          "text": "أيها الذين آمنوا لا تقدموا بين",
+          "offset": 47200,
+          "duration": 4940
+        },
+        {
+          "text": "يدي الله ورسوله واتقوا",
+          "offset": 52140,
+          "duration": 4350
+        },
+        {
+          "text": "الله إن الله",
+          "offset": 56490,
+          "duration": 4700
+        },
+        {
+          "text": "سميع عليم يا أيها",
+          "offset": 61190,
+          "duration": 4860
+        },
+        {
+          "text": "الذين آمنوا لا ترفعوا",
+          "offset": 66050,
+          "duration": 3960
+        },
+        {
+          "text": "أصواتكم فوق صوت النبي ولا",
+          "offset": 70010,
+          "duration": 5140
+        },
+        {
+          "text": "تجهروا له",
+          "offset": 75150,
+          "duration": 1780
+        },
+        {
+          "text": "بالقول كجهر",
+          "offset": 76930,
+          "duration": 5140
+        },
+        {
+          "text": "بعضكم جهروا له بالقول كجهر بعضكم لبعض أن تحبط أعمالكم",
+          "offset": 82070,
+          "duration": 5370
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "شيء عليم",
+          "offset": 498350,
+          "duration": 3920
+        },
+        {
+          "text": "يمنون عليك أن أسلموا",
+          "offset": 502270,
+          "duration": 5040
+        },
+        {
+          "text": "قل لا تمنوا علي",
+          "offset": 507310,
+          "duration": 4000
+        },
+        {
+          "text": "إسلامكم يمنوا علي إسلامكم بل الله يمن",
+          "offset": 511310,
+          "duration": 4670
+        },
+        {
+          "text": "عليكم أن هداكم",
+          "offset": 515980,
+          "duration": 3360
+        },
+        {
+          "text": "للإيمان",
+          "offset": 519340,
+          "duration": 3900
+        },
+        {
+          "text": "إن",
+          "offset": 523240,
+          "duration": 9200
+        },
+        {
+          "text": "كنتم صادقين",
+          "offset": 532440,
+          "duration": 4320
+        },
+        {
+          "text": "إن الله يعلم غيب السلام إن الله يعلم غيب",
+          "offset": 536760,
+          "duration": 4310
+        },
+        {
+          "text": "السماوات والأرض والله",
+          "offset": 541070,
+          "duration": 4840
+        },
+        {
+          "text": "بصير بما",
+          "offset": 545910,
+          "duration": 3400
+        },
+        {
+          "text": "تعملون",
+          "offset": 549310,
+          "duration": 3360
+        }
+      ]
     },
     "path": "ahmed/049-ytleyDXkJb0.m4a",
     "source": "https://www.youtube.com/watch?v=ytleyDXkJb0",
@@ -714,9 +869,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 49.016,
-    "startSeconds": 212,
-    "endSeconds": 261,
+    "duration": 44.053,
+    "startSeconds": 217.45,
+    "endSeconds": 261.5,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -724,11 +879,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/001-DjLiulD9yhk-212-261.m4a",
-    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=212s",
-    "bytes": 793736,
-    "sourceStartSeconds": 212,
-    "sourceEndSeconds": 261,
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/001-DjLiulD9yhk-217_45-261_5.m4a",
+    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=217s",
+    "bytes": 713590,
+    "sourceStartSeconds": 217.45,
+    "sourceEndSeconds": 261.5,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1414,9 +1570,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 532.008,
-    "startSeconds": 261,
-    "endSeconds": 793,
+    "duration": 532.32,
+    "startSeconds": 261.5,
+    "endSeconds": 793.807,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1424,11 +1580,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/067-DjLiulD9yhk-261-793.m4a",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/067-DjLiulD9yhk-261_5-793_807.m4a",
     "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=261s",
-    "bytes": 8604705,
-    "sourceStartSeconds": 261,
-    "sourceEndSeconds": 793,
+    "bytes": 8610152,
+    "sourceStartSeconds": 261.5,
+    "sourceEndSeconds": 793.807,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1437,9 +1594,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 412.023,
-    "startSeconds": 793,
-    "endSeconds": 1205,
+    "duration": 411.68,
+    "startSeconds": 793.807,
+    "endSeconds": 1205.473,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1447,11 +1604,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/068-DjLiulD9yhk-793-1205.m4a",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/068-DjLiulD9yhk-793_807-1205_47.m4a",
     "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=793s",
-    "bytes": 6664708,
-    "sourceStartSeconds": 793,
-    "sourceEndSeconds": 1205,
+    "bytes": 6658853,
+    "sourceStartSeconds": 793.807,
+    "sourceEndSeconds": 1205.473,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1460,9 +1618,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 416.008,
-    "startSeconds": 1205,
-    "endSeconds": 1621,
+    "duration": 415.581,
+    "startSeconds": 1205.473,
+    "endSeconds": 1621.033,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1470,11 +1628,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/069-DjLiulD9yhk-1205-1621.m4a",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/069-DjLiulD9yhk-1205_47-1621_03.m4a",
     "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=1205s",
-    "bytes": 6728403,
-    "sourceStartSeconds": 1205,
-    "sourceEndSeconds": 1621,
+    "bytes": 6721872,
+    "sourceStartSeconds": 1205.473,
+    "sourceEndSeconds": 1621.033,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1483,9 +1642,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 231.001,
-    "startSeconds": 1621,
-    "endSeconds": 1852,
+    "duration": 232.105,
+    "startSeconds": 1621.033,
+    "endSeconds": 1853.13,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1493,11 +1652,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/070-DjLiulD9yhk-1621-1852.m4a",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/070-DjLiulD9yhk-1621_03-1853_13.m4a",
     "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=1621s",
-    "bytes": 3736833,
-    "sourceStartSeconds": 1621,
-    "sourceEndSeconds": 1852,
+    "bytes": 3754450,
+    "sourceStartSeconds": 1621.033,
+    "sourceEndSeconds": 1853.13,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1506,9 +1666,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 254.004,
-    "startSeconds": 1852,
-    "endSeconds": 2106,
+    "duration": 252.827,
+    "startSeconds": 1853.13,
+    "endSeconds": 2105.949,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1516,11 +1676,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/071-DjLiulD9yhk-1852-2106.m4a",
-    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=1852s",
-    "bytes": 4109171,
-    "sourceStartSeconds": 1852,
-    "sourceEndSeconds": 2106,
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/071-DjLiulD9yhk-1853_13-2105_95.m4a",
+    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=1853s",
+    "bytes": 4089992,
+    "sourceStartSeconds": 1853.13,
+    "sourceEndSeconds": 2105.949,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1529,9 +1690,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 259.022,
-    "startSeconds": 2106,
-    "endSeconds": 2365,
+    "duration": 259.026,
+    "startSeconds": 2105.949,
+    "endSeconds": 2364.96,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1539,11 +1700,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/072-DjLiulD9yhk-2106-2365.m4a",
-    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2106s",
-    "bytes": 4190167,
-    "sourceStartSeconds": 2106,
-    "sourceEndSeconds": 2365,
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/072-DjLiulD9yhk-2105_95-2364_96.m4a",
+    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2105s",
+    "bytes": 4190164,
+    "sourceStartSeconds": 2105.949,
+    "sourceEndSeconds": 2364.96,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1552,9 +1714,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 197.02,
-    "startSeconds": 2365,
-    "endSeconds": 2562,
+    "duration": 197.13,
+    "startSeconds": 2364.96,
+    "endSeconds": 2562.084,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1562,11 +1724,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/073-DjLiulD9yhk-2365-2562.m4a",
-    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2365s",
-    "bytes": 3187162,
-    "sourceStartSeconds": 2365,
-    "sourceEndSeconds": 2562,
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/073-DjLiulD9yhk-2364_96-2562_08.m4a",
+    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2364s",
+    "bytes": 3189060,
+    "sourceStartSeconds": 2364.96,
+    "sourceEndSeconds": 2562.084,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1575,9 +1738,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 234.007,
-    "startSeconds": 2562,
-    "endSeconds": 2796,
+    "duration": 233.877,
+    "startSeconds": 2562.084,
+    "endSeconds": 2795.954,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1585,11 +1748,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/074-DjLiulD9yhk-2562-2796.m4a",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/074-DjLiulD9yhk-2562_08-2795_95.m4a",
     "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2562s",
-    "bytes": 3785312,
-    "sourceStartSeconds": 2562,
-    "sourceEndSeconds": 2796,
+    "bytes": 3783448,
+    "sourceStartSeconds": 2562.084,
+    "sourceEndSeconds": 2795.954,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1598,9 +1762,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 250.017,
-    "startSeconds": 2796,
-    "endSeconds": 3046,
+    "duration": 250.248,
+    "startSeconds": 2795.954,
+    "endSeconds": 3046.189,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1608,11 +1772,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/075-DjLiulD9yhk-2796-3046.m4a",
-    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2796s",
-    "bytes": 4044712,
-    "sourceStartSeconds": 2796,
-    "sourceEndSeconds": 3046,
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/075-DjLiulD9yhk-2795_95-3046_19.m4a",
+    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=2795s",
+    "bytes": 4048257,
+    "sourceStartSeconds": 2795.954,
+    "sourceEndSeconds": 3046.189,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1621,9 +1786,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 296.001,
-    "startSeconds": 3046,
-    "endSeconds": 3342,
+    "duration": 295.79,
+    "startSeconds": 3046.189,
+    "endSeconds": 3341.976,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1631,11 +1796,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/076-DjLiulD9yhk-3046-3342.m4a",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/076-DjLiulD9yhk-3046_19-3341_98.m4a",
     "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=3046s",
-    "bytes": 4787802,
-    "sourceStartSeconds": 3046,
-    "sourceEndSeconds": 3342,
+    "bytes": 4784548,
+    "sourceStartSeconds": 3046.189,
+    "sourceEndSeconds": 3341.976,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1644,9 +1810,9 @@
     "url": "https://www.youtube.com/watch?v=DjLiulD9yhk",
     "title": "جزء تبارك من جامع الدخيل بالرياض 1426 - الشيخ ياسر الدوسري",
     "channel": "إصدارات - القرآن الكريم",
-    "duration": 205.011,
-    "startSeconds": 3342,
-    "endSeconds": 3547,
+    "duration": 206.985,
+    "startSeconds": 3341.976,
+    "endSeconds": 3548.95,
     "venueEvidence": "إصدار (صدى التميز للإنتاج والتوزيع) بالرياض\nقراءة من صلاة التراويح والقيام من جامع الدخيل بالرياض 1426\nسورة جزء تبارك\nالشيخ ياسر الدوسري\n",
     "prayerEvidence": "Publisher explicitly Taraweeh and Qiyam1426 atDakhil, release bySada AlTamayyuz",
     "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
@@ -1654,11 +1820,12 @@
     "riwayah": "Hafs an Asim expected; not independently verse-audited",
     "reciter": "yasser",
     "videoId": "DjLiulD9yhk",
-    "path": "yasser/077-DjLiulD9yhk-3342-3547.m4a",
-    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=3342s",
-    "bytes": 3316648,
-    "sourceStartSeconds": 3342,
-    "sourceEndSeconds": 3547,
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/077-DjLiulD9yhk-3341_98-3548_95.m4a",
+    "source": "https://www.youtube.com/watch?v=DjLiulD9yhk&t=3341s",
+    "bytes": 3348451,
+    "sourceStartSeconds": 3341.976,
+    "sourceEndSeconds": 3548.95,
     "encoding": "Original AAC audio (no re-encoding)"
   },
   {
@@ -1676,11 +1843,159 @@
       "thumbnail_visually_inspected": true,
       "native_transcript_status": "unavailable",
       "transcript_opening_fatiha": false,
-      "coverage_status": "pending_boundary_verification",
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
       "official_channel_basis": "metadata handle @Ahmad_Alnufais",
       "transcript_prayer_markers": [],
       "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
-      "publication_gate": "hold_pending_prayer_or_boundary_verification"
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript": {
+        "lang": "ar",
+        "availableLangs": [
+          "ar"
+        ],
+        "transcript": [
+          {
+            "text": "الحمد لله رب",
+            "offset": 0,
+            "duration": 1720
+          },
+          {
+            "text": "العالمين",
+            "offset": 1720,
+            "duration": 3860
+          },
+          {
+            "text": "الرحمن الرحيم مالك يوم",
+            "offset": 5580,
+            "duration": 4300
+          },
+          {
+            "text": "الدين إياك نعبد وإياك",
+            "offset": 9880,
+            "duration": 5360
+          },
+          {
+            "text": "نستعين إهدنا الصراط",
+            "offset": 15240,
+            "duration": 4720
+          },
+          {
+            "text": "المستقيم صراط الذين أنعمت",
+            "offset": 19960,
+            "duration": 5140
+          },
+          {
+            "text": "عليهم غير المغضوب عليهم ولا",
+            "offset": 25100,
+            "duration": 3920
+          },
+          {
+            "text": "الضالين غير المغضوب عليهم ولا غضب",
+            "offset": 29020,
+            "duration": 1200
+          },
+          {
+            "text": "آمين",
+            "offset": 38820,
+            "duration": 1400
+          }
+        ]
+      },
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "الحمد لله رب",
+          "offset": 0,
+          "duration": 1720
+        },
+        {
+          "text": "العالمين",
+          "offset": 1720,
+          "duration": 3860
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم",
+          "offset": 5580,
+          "duration": 4300
+        },
+        {
+          "text": "الدين إياك نعبد وإياك",
+          "offset": 9880,
+          "duration": 5360
+        },
+        {
+          "text": "نستعين إهدنا الصراط",
+          "offset": 15240,
+          "duration": 4720
+        },
+        {
+          "text": "المستقيم صراط الذين أنعمت",
+          "offset": 19960,
+          "duration": 5140
+        },
+        {
+          "text": "عليهم غير المغضوب عليهم ولا",
+          "offset": 25100,
+          "duration": 3920
+        },
+        {
+          "text": "الضالين غير المغضوب عليهم ولا غضب",
+          "offset": 29020,
+          "duration": 1200
+        },
+        {
+          "text": "آمين",
+          "offset": 38820,
+          "duration": 1400
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "الحمد لله رب",
+          "offset": 0,
+          "duration": 1720
+        },
+        {
+          "text": "العالمين",
+          "offset": 1720,
+          "duration": 3860
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم",
+          "offset": 5580,
+          "duration": 4300
+        },
+        {
+          "text": "الدين إياك نعبد وإياك",
+          "offset": 9880,
+          "duration": 5360
+        },
+        {
+          "text": "نستعين إهدنا الصراط",
+          "offset": 15240,
+          "duration": 4720
+        },
+        {
+          "text": "المستقيم صراط الذين أنعمت",
+          "offset": 19960,
+          "duration": 5140
+        },
+        {
+          "text": "عليهم غير المغضوب عليهم ولا",
+          "offset": 25100,
+          "duration": 3920
+        },
+        {
+          "text": "الضالين غير المغضوب عليهم ولا غضب",
+          "offset": 29020,
+          "duration": 1200
+        },
+        {
+          "text": "آمين",
+          "offset": 38820,
+          "duration": 1400
+        }
+      ]
     },
     "path": "ahmed/001-hZwA9D2nDqM.m4a",
     "source": "https://www.youtube.com/watch?v=hZwA9D2nDqM",
@@ -2945,10 +3260,165 @@
       "thumbnail_visually_inspected": true,
       "native_transcript_status": "unavailable",
       "transcript_opening_fatiha": false,
-      "coverage_status": "pending_boundary_verification",
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
       "transcript_prayer_markers": [],
       "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
-      "publication_gate": "hold_pending_prayer_or_boundary_verification"
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "الله أكبر",
+          "offset": 0,
+          "duration": 1960
+        },
+        {
+          "text": "الحمد لله رب العالمين",
+          "offset": 10800,
+          "duration": 4880
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم",
+          "offset": 15680,
+          "duration": 4940
+        },
+        {
+          "text": "الدين إياك نعبد",
+          "offset": 20620,
+          "duration": 4600
+        },
+        {
+          "text": "وإياك نستعين خذوا إياك نستعين اهدنا الصراط",
+          "offset": 25220,
+          "duration": 4240
+        },
+        {
+          "text": "المستقيم صراط الذين أنعمت",
+          "offset": 29460,
+          "duration": 5240
+        },
+        {
+          "text": "عليهم غير المغضوب عليهم ولا",
+          "offset": 34700,
+          "duration": 4080
+        },
+        {
+          "text": "الضالين",
+          "offset": 38780,
+          "duration": 6260
+        },
+        {
+          "text": "آمين إذا وقعت",
+          "offset": 47560,
+          "duration": 4860
+        },
+        {
+          "text": "الواقعة ليس لوقعتها",
+          "offset": 52420,
+          "duration": 4810
+        },
+        {
+          "text": "كاذبة خافضة",
+          "offset": 57230,
+          "duration": 3980
+        },
+        {
+          "text": "الرافعة إذا رجت الأرض",
+          "offset": 61210,
+          "duration": 5380
+        },
+        {
+          "text": "رجا وبست الجبال",
+          "offset": 66590,
+          "duration": 4600
+        },
+        {
+          "text": "بسا فكانت",
+          "offset": 71190,
+          "duration": 3740
+        },
+        {
+          "text": "هباء",
+          "offset": 74930,
+          "duration": 2800
+        },
+        {
+          "text": "منبثا",
+          "offset": 77730,
+          "duration": 3580
+        },
+        {
+          "text": "وكنتم أزواجا ثلاثة",
+          "offset": 82620,
+          "duration": 4960
+        },
+        {
+          "text": "فأصحاب الميمنة ما أصحاب",
+          "offset": 87580,
+          "duration": 5020
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "نعيم",
+          "offset": 708810,
+          "duration": 2600
+        },
+        {
+          "text": "وأما إن كان من أصحاب",
+          "offset": 714090,
+          "duration": 5000
+        },
+        {
+          "text": "اليمين فسلام لك",
+          "offset": 719090,
+          "duration": 5280
+        },
+        {
+          "text": "من أصحاب اليمين",
+          "offset": 724370,
+          "duration": 3560
+        },
+        {
+          "text": "وأما إن كان من",
+          "offset": 729740,
+          "duration": 3660
+        },
+        {
+          "text": "المكذبين",
+          "offset": 733400,
+          "duration": 2080
+        },
+        {
+          "text": "الطالين",
+          "offset": 735480,
+          "duration": 5920
+        },
+        {
+          "text": "فنزل من حميم",
+          "offset": 742320,
+          "duration": 4660
+        },
+        {
+          "text": "وتصلية جحيم إن",
+          "offset": 747620,
+          "duration": 4880
+        },
+        {
+          "text": "هذا لهو حق اليقين",
+          "offset": 752500,
+          "duration": 4620
+        },
+        {
+          "text": "فسبح باسم ربك",
+          "offset": 759670,
+          "duration": 3740
+        },
+        {
+          "text": "العظيم",
+          "offset": 763410,
+          "duration": 2300
+        }
+      ]
     },
     "path": "ahmed/056-OHgMppzCFpA.m4a",
     "source": "https://www.youtube.com/watch?v=OHgMppzCFpA",
@@ -3516,10 +3986,166 @@
       "thumbnail_visually_inspected": true,
       "native_transcript_status": "unavailable",
       "transcript_opening_fatiha": false,
-      "coverage_status": "pending_boundary_verification",
+      "coverage_status": "final_ayah_confirmed_generated_ASR_first_ayah_omitted_in_ASR_gap_publisher_claims_surah",
       "transcript_prayer_markers": [],
       "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
-      "publication_gate": "hold_pending_prayer_or_boundary_verification"
+      "publication_gate": "hold_pending_prayer_or_boundary_verification",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "الله أكبر",
+          "offset": 0,
+          "duration": 3280
+        },
+        {
+          "text": "الحمد لله رب العالمين",
+          "offset": 9260,
+          "duration": 5020
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم",
+          "offset": 14280,
+          "duration": 5380
+        },
+        {
+          "text": "الدين إياك نعبد وإياك نستعين",
+          "offset": 19660,
+          "duration": 5360
+        },
+        {
+          "text": "اهدنا الصراط المستقيم",
+          "offset": 24940,
+          "duration": 4120
+        },
+        {
+          "text": "صراط الذين أنعمت عليهم غير",
+          "offset": 29060,
+          "duration": 5020
+        },
+        {
+          "text": "المغضوب عليهم ولا",
+          "offset": 34080,
+          "duration": 2520
+        },
+        {
+          "text": "الضالين",
+          "offset": 36600,
+          "duration": 7560
+        },
+        {
+          "text": "آمين",
+          "offset": 46320,
+          "duration": 1400
+        },
+        {
+          "text": "ما الحق وما أدراك",
+          "offset": 59170,
+          "duration": 5300
+        },
+        {
+          "text": "ما الحق",
+          "offset": 64470,
+          "duration": 4200
+        },
+        {
+          "text": "كذبت ثمود وعاد بالقارعة",
+          "offset": 68670,
+          "duration": 5280
+        },
+        {
+          "text": "فأما ثمود فأهلكوا بالطاغية",
+          "offset": 73950,
+          "duration": 5320
+        },
+        {
+          "text": "وأما عاد فأهلكوا",
+          "offset": 78880,
+          "duration": 4960
+        },
+        {
+          "text": "بريح صرصر عاتية",
+          "offset": 83840,
+          "duration": 4000
+        },
+        {
+          "text": "سخرها عليهم سبع ليال",
+          "offset": 87840,
+          "duration": 3780
+        },
+        {
+          "text": "وثمانية أيام حسوما",
+          "offset": 91620,
+          "duration": 4340
+        },
+        {
+          "text": "فترى القوم فيها صرعا كأنهم",
+          "offset": 95960,
+          "duration": 5380
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "تنزيل من رب العالمين",
+          "offset": 411720,
+          "duration": 5300
+        },
+        {
+          "text": "ولو تقول علينا بعض الأقاويل",
+          "offset": 417020,
+          "duration": 4960
+        },
+        {
+          "text": "لأخذنا منه باليمين ثم",
+          "offset": 421980,
+          "duration": 4720
+        },
+        {
+          "text": "لقطعنا منه الوتين فما",
+          "offset": 426700,
+          "duration": 4710
+        },
+        {
+          "text": "منكم من أحد عنه حاجزين فما منكم من أحدهم",
+          "offset": 431410,
+          "duration": 2110
+        },
+        {
+          "text": "وإنه لتذكرة",
+          "offset": 436370,
+          "duration": 3760
+        },
+        {
+          "text": "للمتقين وإنا",
+          "offset": 440130,
+          "duration": 4760
+        },
+        {
+          "text": "لنعلم أن منكم",
+          "offset": 444890,
+          "duration": 4220
+        },
+        {
+          "text": "مكذبين وإنه",
+          "offset": 449110,
+          "duration": 5120
+        },
+        {
+          "text": "لحسرة على الكافرين كافرين",
+          "offset": 454230,
+          "duration": 5310
+        },
+        {
+          "text": "وإنه لحق اليقين",
+          "offset": 461500,
+          "duration": 5400
+        },
+        {
+          "text": "فسبح باسم ربك العظيم",
+          "offset": 467500,
+          "duration": 4940
+        }
+      ],
+      "coverage_note": "ASR skips a short opening interval where firstayah likely occurs; no evidence recording itself omits it. Needs direct audio firstayah review for independent confirmation."
     },
     "path": "ahmed/069-eyfbmdh9C_c.m4a",
     "source": "https://www.youtube.com/watch?v=eyfbmdh9C_c",
@@ -3544,10 +4170,165 @@
       "thumbnail_visually_inspected": true,
       "native_transcript_status": "unavailable",
       "transcript_opening_fatiha": false,
-      "coverage_status": "pending_boundary_verification",
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
       "transcript_prayer_markers": [],
       "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
-      "publication_gate": "hold_pending_prayer_or_boundary_verification"
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "بسم الله الرحمن",
+          "offset": 0,
+          "duration": 3680
+        },
+        {
+          "text": "الرحيم",
+          "offset": 3680,
+          "duration": 2280
+        },
+        {
+          "text": "سأل سائل بعذاب",
+          "offset": 8580,
+          "duration": 4860
+        },
+        {
+          "text": "واقع للكافرين ليس له",
+          "offset": 13440,
+          "duration": 5040
+        },
+        {
+          "text": "دافع من الله ذي المعارج",
+          "offset": 18480,
+          "duration": 4500
+        },
+        {
+          "text": "أمائكة والروح إليه في يوم",
+          "offset": 26880,
+          "duration": 4920
+        },
+        {
+          "text": "كان مقداره خمسين ألف سنة",
+          "offset": 31800,
+          "duration": 4920
+        },
+        {
+          "text": "فاصبر صبرا جميلا",
+          "offset": 36720,
+          "duration": 3980
+        },
+        {
+          "text": "إنهم يرونه بعيدا",
+          "offset": 40700,
+          "duration": 5020
+        },
+        {
+          "text": "ونراه قريبا يوم",
+          "offset": 45720,
+          "duration": 4680
+        },
+        {
+          "text": "تكون السماء كالمهل",
+          "offset": 50400,
+          "duration": 4320
+        },
+        {
+          "text": "وتكون الجبال كالعهم ولا يسأل",
+          "offset": 54720,
+          "duration": 5190
+        },
+        {
+          "text": "حميم حميما يبصرونهم",
+          "offset": 59910,
+          "duration": 5020
+        },
+        {
+          "text": "يود المجرم لو يفتدي من عذاب",
+          "offset": 64930,
+          "duration": 5240
+        },
+        {
+          "text": "يومئذ ببنيه",
+          "offset": 70170,
+          "duration": 4760
+        },
+        {
+          "text": "وصاحبته وأخيه",
+          "offset": 74930,
+          "duration": 4440
+        },
+        {
+          "text": "وفصيلته التي",
+          "offset": 79370,
+          "duration": 3340
+        },
+        {
+          "text": "تؤويه ومن",
+          "offset": 82800,
+          "duration": 4820
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "لقادرون على أن نبدل",
+          "offset": 276710,
+          "duration": 5200
+        },
+        {
+          "text": "خيرا منهم وما نحن بمسبوقين",
+          "offset": 281910,
+          "duration": 5120
+        },
+        {
+          "text": "فذرهم يخوضوا ويلعبوا",
+          "offset": 287030,
+          "duration": 5360
+        },
+        {
+          "text": "حتى",
+          "offset": 292390,
+          "duration": 4780
+        },
+        {
+          "text": "يلاقوا يومهم الذي",
+          "offset": 297170,
+          "duration": 2810
+        },
+        {
+          "text": "يوعدون يوم يخرجون",
+          "offset": 299980,
+          "duration": 5180
+        },
+        {
+          "text": "من الأجداف سراعا",
+          "offset": 305160,
+          "duration": 3400
+        },
+        {
+          "text": "كأنهم إلى نصب",
+          "offset": 308560,
+          "duration": 3860
+        },
+        {
+          "text": "يوفضون",
+          "offset": 312420,
+          "duration": 3900
+        },
+        {
+          "text": "خاشعة أبصارهم ترهقهم ذلة هم ترهقهم ذلة",
+          "offset": 319120,
+          "duration": 5350
+        },
+        {
+          "text": "ذلك اليوم الذي كانوا",
+          "offset": 324470,
+          "duration": 4980
+        },
+        {
+          "text": "يوعدون",
+          "offset": 329450,
+          "duration": 2180
+        }
+      ]
     },
     "path": "ahmed/070-JusT6kgvCrs.m4a",
     "source": "https://www.youtube.com/watch?v=JusT6kgvCrs",
@@ -3572,10 +4353,166 @@
       "thumbnail_visually_inspected": true,
       "native_transcript_status": "unavailable",
       "transcript_opening_fatiha": false,
-      "coverage_status": "pending_boundary_verification",
+      "coverage_status": "final_ayah_confirmed_generated_ASR_first_ayah_omitted_in_ASR_gap_publisher_claims_surah",
       "transcript_prayer_markers": [],
       "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
-      "publication_gate": "hold_pending_prayer_or_boundary_verification"
+      "publication_gate": "hold_pending_prayer_or_boundary_verification",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "بسم الله الرحمن الرحيم",
+          "offset": 2740,
+          "duration": 3960
+        },
+        {
+          "text": "قال يا قوم إني لكم نذير",
+          "offset": 24940,
+          "duration": 5220
+        },
+        {
+          "text": "مبين أن اعبدوا الله",
+          "offset": 30160,
+          "duration": 4600
+        },
+        {
+          "text": "واتقوه وأطيعون",
+          "offset": 34760,
+          "duration": 3120
+        },
+        {
+          "text": "يغفر لكم من ذنوبكم",
+          "offset": 39340,
+          "duration": 4040
+        },
+        {
+          "text": "ويؤخركم إلى أجر",
+          "offset": 43380,
+          "duration": 3100
+        },
+        {
+          "text": "مسمى إن",
+          "offset": 46480,
+          "duration": 4840
+        },
+        {
+          "text": "أجل الله إذا جاء لكم الله إذا جاء لا",
+          "offset": 51320,
+          "duration": 4790
+        },
+        {
+          "text": "يؤخر لو كنتم",
+          "offset": 56110,
+          "duration": 3700
+        },
+        {
+          "text": "تعلمون قال رب",
+          "offset": 59810,
+          "duration": 4040
+        },
+        {
+          "text": "إني دعوت قومي ليلا",
+          "offset": 63850,
+          "duration": 4160
+        },
+        {
+          "text": "ونهارا فلم",
+          "offset": 68010,
+          "duration": 4720
+        },
+        {
+          "text": "يزدهم دعائي",
+          "offset": 72730,
+          "duration": 5000
+        },
+        {
+          "text": "إلا فرارا وإني كلما",
+          "offset": 77730,
+          "duration": 5370
+        },
+        {
+          "text": "دعوتهم لتغفر لهم جعلوا",
+          "offset": 83100,
+          "duration": 3960
+        },
+        {
+          "text": "أصابعهم في آذانهم",
+          "offset": 87060,
+          "duration": 3880
+        },
+        {
+          "text": "واستغشوا ثيابهم وأصروا",
+          "offset": 90940,
+          "duration": 4300
+        },
+        {
+          "text": "واستكبروا استكبارا",
+          "offset": 95240,
+          "duration": 3260
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "أنصارا وقال نوح رب",
+          "offset": 275390,
+          "duration": 5040
+        },
+        {
+          "text": "لا تذر على الأرض من الكافرين",
+          "offset": 280430,
+          "duration": 4360
+        },
+        {
+          "text": "ديارا إنك إن",
+          "offset": 284790,
+          "duration": 4240
+        },
+        {
+          "text": "تذرهم يضلوا عبادك ولا",
+          "offset": 289030,
+          "duration": 4740
+        },
+        {
+          "text": "يلدوا إلا فاجرا كفا إلا فاجرا",
+          "offset": 293770,
+          "duration": 2650
+        },
+        {
+          "text": "كفارا رب اغفر لي",
+          "offset": 296420,
+          "duration": 5200
+        },
+        {
+          "text": "ولوالدي ولمن دخل",
+          "offset": 301620,
+          "duration": 5280
+        },
+        {
+          "text": "بيتي مؤمنا",
+          "offset": 306900,
+          "duration": 1860
+        },
+        {
+          "text": "وللمؤمنين",
+          "offset": 308760,
+          "duration": 4200
+        },
+        {
+          "text": "والمؤمنات",
+          "offset": 312960,
+          "duration": 8140
+        },
+        {
+          "text": "ولا تزد الظالمين إلا",
+          "offset": 321100,
+          "duration": 4540
+        },
+        {
+          "text": "تبارا",
+          "offset": 326110,
+          "duration": 2580
+        }
+      ],
+      "coverage_note": "ASR skips a short opening interval where firstayah likely occurs; no evidence recording itself omits it. Needs direct audio firstayah review for independent confirmation."
     },
     "path": "ahmed/071-fzgsKaIqRiY.m4a",
     "source": "https://www.youtube.com/watch?v=fzgsKaIqRiY",
@@ -3709,6 +4646,3053 @@
     "duration": 252.68,
     "sourceStartSeconds": 0,
     "sourceEndSeconds": 252.679546,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "bd9TZDfNyhA",
+    "title": "الشيخ ياسر الدوسري 😍 سورة آل عمران 1435 من صلاة التراويح 🌙 جامع الدخيل",
+    "duration": 4989.156,
+    "channel": null,
+    "description": null,
+    "upload_date": null,
+    "surah": 3,
+    "url": "https://www.youtube.com/watch?v=bd9TZDfNyhA",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "bd9TZDfNyhA",
+    "path": "yasser/003-bd9TZDfNyhA.m4a",
+    "source": "https://www.youtube.com/watch?v=bd9TZDfNyhA",
+    "bytes": 80687636,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 4989.155556,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "VspmD5WN1Uo",
+    "title": "تلاوه عذبه من صلاة التراويح 🌙 جامع الدخيل ليالي رمضان 😍 1435 الشيخ ياسر الدوسري ✨",
+    "duration": 1419.598,
+    "channel": "آيات المساجد ",
+    "description": "#الشيخ ياسر الدوسري\n#ليالي رمضان 1435\n#الشيخ ناصر القطامي\n#ليالي رمضان 1439",
+    "upload_date": "20240923",
+    "surah": 23,
+    "url": "https://www.youtube.com/watch?v=VspmD5WN1Uo",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "chapterEvidence": "Video thumbnail explicitly says المؤمنون andرمضان1435; title explicitly saysTaraweeh atDakhil.",
+    "boundaryVerified": "Arabic transcript confirms first and last verses of the named surah.",
+    "reciter": "yasser",
+    "videoId": "VspmD5WN1Uo",
+    "path": "yasser/023-VspmD5WN1Uo.m4a",
+    "source": "https://www.youtube.com/watch?v=VspmD5WN1Uo",
+    "bytes": 22959169,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1419.598367,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "uJN43da_P5E",
+    "title": "سورة الشعراء من الروائع للشيخ ياسر الدوسري عام ١٤٣١هـ",
+    "duration": 1617.084,
+    "channel": "تلاوات الشيخ ياسر الدوسري",
+    "description": "",
+    "upload_date": "20220721",
+    "surah": 26,
+    "url": "https://www.youtube.com/watch?v=uJN43da_P5E",
+    "venueEvidence": "Visual venue corroboration: thumbnail shows distinctive black-and-gold semicircular door, white walls, windows and prayer hall arrangement matching official channel Dakhil-labelled Dukhan video v5tYKw1em-s. This is inference, not an explicit venue statement for this upload.",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-venue-visually-corroborated",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "venueReferenceUrl": "https://www.youtube.com/watch?v=v5tYKw1em-s",
+    "thumbnailLocal": "/tmp/hifdh-thumb-uJN43da_P5E.jpg",
+    "reciter": "yasser",
+    "videoId": "uJN43da_P5E",
+    "path": "yasser/026-uJN43da_P5E.m4a",
+    "source": "https://www.youtube.com/watch?v=uJN43da_P5E",
+    "bytes": 26152925,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1617.084082,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "eKOxe9DoIPQ",
+    "title": "سورة القصص من صلاة التراويح 🌙 1435 من ليالي رمضان جامع الدخيل ✨ الشيخ ياسر الدوسري",
+    "duration": 1725.219,
+    "channel": "آيات المساجد ",
+    "description": "الشيخ #ياسر #الدوسري #الشيخ #ناصر #القطامي #ليالي #رمضان #1435 #ليالي #رمضان #1436.",
+    "upload_date": null,
+    "surah": 28,
+    "url": "https://www.youtube.com/watch?v=eKOxe9DoIPQ",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "eKOxe9DoIPQ",
+    "path": "yasser/028-eKOxe9DoIPQ.m4a",
+    "source": "https://www.youtube.com/watch?v=eKOxe9DoIPQ",
+    "bytes": 27901798,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1725.21941,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "GRERJBSvF_E",
+    "title": "الشيخ ياسر الدوسري ✨ سورة العنكبوت 🌙 من صلاة التراويح 1435 جامع الدخيل ليالي رمضان 😍",
+    "duration": 1243.312,
+    "channel": "آيات المساجد ",
+    "description": "الشيخ #ياسر #الدوسري #ليالي #رمضان# 1435.",
+    "upload_date": null,
+    "surah": 29,
+    "url": "https://www.youtube.com/watch?v=GRERJBSvF_E",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "GRERJBSvF_E",
+    "path": "yasser/029-GRERJBSvF_E.m4a",
+    "source": "https://www.youtube.com/watch?v=GRERJBSvF_E",
+    "bytes": 20108155,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1243.312472,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "BS7ukAR2X_o",
+    "title": "\"سورة الروم\" من يريد أن يخشع قلبه وتهتز جوارحه فليستمع لهذا العجم النادر للشيخ ياسر الدوسري | 1431",
+    "duration": 1081.655,
+    "channel": "وذكر بالقرآن - ياسر الدوسري",
+    "description": "\"سورة الروم كاملة\" من أجمل وأروع مارتله الشيخ د.ياسر الدوسري بالعجم.. من محراب جامع الدخيل 1431 ✨ || المقطع كامل ||. ♦️وذكر ...",
+    "upload_date": null,
+    "surah": 30,
+    "url": "https://www.youtube.com/watch?v=BS7ukAR2X_o",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Publisher claims full surah",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "BS7ukAR2X_o",
+    "path": "yasser/030-BS7ukAR2X_o.m4a",
+    "source": "https://www.youtube.com/watch?v=BS7ukAR2X_o",
+    "bytes": 17493887,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1081.655147,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "BN25jPJRdhE",
+    "title": "الشيخ ياسر الدوسري ✨ #سورة #لقمان 😍 من صلاة #التراويح 🌙 #رمضان #1435 #جامع #الدخيل",
+    "duration": 782.118,
+    "channel": "آيات المساجد ",
+    "description": "الشيخ ياسر الدوسري ليالي رمضان #1735 #الشيخ ياسر الدوسري ليالي رمضان #1434 #الشيخ ناصر القطامي ليالي رمضان #1436.",
+    "upload_date": null,
+    "surah": 31,
+    "url": "https://www.youtube.com/watch?v=BN25jPJRdhE",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "BN25jPJRdhE",
+    "path": "yasser/031-BN25jPJRdhE.m4a",
+    "source": "https://www.youtube.com/watch?v=BN25jPJRdhE",
+    "bytes": 12649563,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 782.117732,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "pW4OZjjGci0",
+    "title": "تلاوة تفوق الوصف ~ سورة السجدة اجمل ما رتل الشيخ ياسر الدوسري في جامع الدخيل",
+    "duration": 595.313,
+    "channel": "تراتيل الوحي",
+    "description": "رمضان 1432.",
+    "upload_date": null,
+    "surah": 32,
+    "url": "https://www.youtube.com/watch?v=pW4OZjjGci0",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "pW4OZjjGci0",
+    "path": "yasser/032-pW4OZjjGci0.m4a",
+    "source": "https://www.youtube.com/watch?v=pW4OZjjGci0",
+    "bytes": 9628503,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 595.313197,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "UeoBLMeGn1s",
+    "title": "\"سورة الأحزاب\" تلاوة نادرة من أجمل ما قد تسمع لـ د.ياسر الدوسري | ليلة 25 رمضان 1434هـ",
+    "duration": 1993.271,
+    "channel": "تراتيل الوحي",
+    "description": "#ياسر_الدوسري \nبيات وعجم هادئ جميل ❤️",
+    "upload_date": "20230317",
+    "surah": 33,
+    "url": "https://www.youtube.com/watch?v=UeoBLMeGn1s",
+    "venueEvidence": "Visual venue corroboration: thumbnail shows distinctive black-and-gold semicircular door, white walls, windows and prayer hall arrangement matching official channel Dakhil-labelled Dukhan video v5tYKw1em-s. This is inference, not an explicit venue statement for this upload.",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-venue-visually-corroborated",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "venueReferenceUrl": "https://www.youtube.com/watch?v=v5tYKw1em-s",
+    "thumbnailLocal": "/tmp/hifdh-thumb-UeoBLMeGn1s.jpg",
+    "originalVideoDuration": 1993,
+    "boundaryVerified": "Arabic transcript confirmsleadingFatiha0–39.7s then33:1 through33:73. LeadingFatiha intentionallyretainedperuser.",
+    "reciter": "yasser",
+    "videoId": "UeoBLMeGn1s",
+    "path": "yasser/033-UeoBLMeGn1s.m4a",
+    "source": "https://www.youtube.com/watch?v=UeoBLMeGn1s",
+    "bytes": 32237202,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1993.270567,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "lZHNX3mXDdI",
+    "title": "ليلة 27 رمضان - سورة الطور - ياسر الدوسري HD",
+    "duration": 451.21,
+    "channel": "Ayaati I اياتي",
+    "description": "",
+    "upload_date": "20140809",
+    "surah": 52,
+    "url": "https://www.youtube.com/watch?v=lZHNX3mXDdI",
+    "venueEvidence": "Visual venue corroboration: thumbnail shows distinctive black-and-gold semicircular door, white walls, windows and prayer hall arrangement matching official channel Dakhil-labelled Dukhan video v5tYKw1em-s. This is inference, not an explicit venue statement for this upload.",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-venue-visually-corroborated",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "venueReferenceUrl": "https://www.youtube.com/watch?v=v5tYKw1em-s",
+    "thumbnailLocal": "/tmp/hifdh-thumb-lZHNX3mXDdI.jpg",
+    "boundaryVerified": "Arabic transcript confirms first and last verses of the named surah.",
+    "reciter": "yasser",
+    "videoId": "lZHNX3mXDdI",
+    "path": "yasser/052-lZHNX3mXDdI.m4a",
+    "source": "https://www.youtube.com/watch?v=lZHNX3mXDdI",
+    "bytes": 7298037,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 451.210159,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "PXNz-5ZBqcc",
+    "title": "سورة النجم ياسر الدوسري في مسجد الدخيل",
+    "duration": 435.978,
+    "channel": "الشيخ أ.د.ياسر بن راشد الدوسري",
+    "description": "مقامات #السعودية #سورة #ياسر_الدوسري #مقام.",
+    "upload_date": null,
+    "surah": 53,
+    "url": "https://www.youtube.com/watch?v=PXNz-5ZBqcc",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "PXNz-5ZBqcc",
+    "path": "yasser/053-PXNz-5ZBqcc.m4a",
+    "source": "https://www.youtube.com/watch?v=PXNz-5ZBqcc",
+    "bytes": 7051833,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 435.977868,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "zzGy85ZkkzE",
+    "title": "من روائع الشيخ ياسر الدوسري - سورة القمر",
+    "duration": 425.204,
+    "channel": "Hwak5000",
+    "description": "السلام عليكم ورحمة الله وبركاته\r\n\r\nهذه تلاوة خاشعة ورائعة للشيخ ياسر الدوسري من سورة القمر \r\n\r\nهذه التلاوة كانت في رمضان 1429 هـ في جامع الدخيل في حي الشهداء في مدينة الرياض \r\n\r\nأسأل الله أن يجعلها خالصة لوجهه الكريم وأن ينفع بها كل من سمعها \r\n\r\nولا تنسونا من صالح دعواتكم \r\n\r\nإدعولي بالثبات يا أخوان ويا أخوات \r\n\r\nبارك الله فيكم جميعاً \r\n\r\n\r\n..",
+    "upload_date": "20091008",
+    "surah": 54,
+    "url": "https://www.youtube.com/watch?v=zzGy85ZkkzE",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "zzGy85ZkkzE",
+    "path": "yasser/054-zzGy85ZkkzE.m4a",
+    "source": "https://www.youtube.com/watch?v=zzGy85ZkkzE",
+    "bytes": 6877436,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 425.20381,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "sWb3t9Y2BcE",
+    "title": "سورة الرحمن لياسر الدوسري ليلة 27 رمضان 1431هـ",
+    "duration": 597.751,
+    "channel": "Adel Tube",
+    "description": "ياسر الدوسري يتلو سورة الرحمن أمام ألوف المصلين ليلة السابع و العشرين من رمضان 1431هجري من جامع الدخيل بالرياض",
+    "upload_date": "20100914",
+    "surah": 55,
+    "url": "https://www.youtube.com/watch?v=sWb3t9Y2BcE",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "sWb3t9Y2BcE",
+    "path": "yasser/055-sWb3t9Y2BcE.m4a",
+    "source": "https://www.youtube.com/watch?v=sWb3t9Y2BcE",
+    "bytes": 9667932,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 597.751293,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "ZI99YFQPlKc",
+    "title": "سورة الواقعة (كاملة)| شاهد الابداع والتحبير المنفرد ~ للشيخ ياسر الدوسري | بجامع الدخيل",
+    "duration": 685.476,
+    "channel": "معين الأرواح | ياسر الدوسري ",
+    "description": "صلاة العشاء للشيخ ياسر الدوسري بجامع الدخيل 1434-1-24 هـ. (معين الأرواح) قناة يوتيوبية قرآنية مهتمة بنشر تلاوات الشيخ ﴿ياسر ...",
+    "upload_date": null,
+    "surah": 56,
+    "url": "https://www.youtube.com/watch?v=ZI99YFQPlKc",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Publisher claims full surah",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "ZI99YFQPlKc",
+    "path": "yasser/056-ZI99YFQPlKc.m4a",
+    "source": "https://www.youtube.com/watch?v=ZI99YFQPlKc",
+    "bytes": 11086648,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 685.476281,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "HlrM1RSkyu4",
+    "title": "أ.د. ياسر الدوسري سورة \"الحديد\" في جامع الدخيل من تراويح رمضان 1435هـ#تشويقات_رمضانية.",
+    "duration": 771.228,
+    "channel": "تلاوات الحرمين ",
+    "description": "",
+    "upload_date": "20240203",
+    "surah": 57,
+    "url": "https://www.youtube.com/watch?v=HlrM1RSkyu4",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "HlrM1RSkyu4",
+    "path": "yasser/057-HlrM1RSkyu4.m4a",
+    "source": "https://www.youtube.com/watch?v=HlrM1RSkyu4",
+    "bytes": 12473457,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 771.227574,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "qTRZUXGG-80",
+    "title": "سورة الحشر الشيخ ياسر الدوسري تراويح 1432 جامع الدخيل",
+    "duration": 626.01,
+    "channel": "دروب العلم و الحكمة",
+    "description": null,
+    "upload_date": null,
+    "surah": 59,
+    "url": "https://www.youtube.com/watch?v=qTRZUXGG-80",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "qTRZUXGG-80",
+    "path": "yasser/059-qTRZUXGG-80.m4a",
+    "source": "https://www.youtube.com/watch?v=qTRZUXGG-80",
+    "bytes": 10124915,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 626.009977,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "tOc30YJPJGQ",
+    "title": "سورة المنافقون من الزمن الجميل من قيام رمضان عام ١٤٣١ ه‍ـ بمسجد الدخيل للشيخ ياسر الدوسري",
+    "duration": 260.435,
+    "channel": "صدقة جارية ",
+    "description": null,
+    "upload_date": null,
+    "surah": 63,
+    "url": "https://www.youtube.com/watch?v=tOc30YJPJGQ",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Title names surah; duration consistent. First/last verses need playback check.",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "tOc30YJPJGQ",
+    "path": "yasser/063-tOc30YJPJGQ.m4a",
+    "source": "https://www.youtube.com/watch?v=tOc30YJPJGQ",
+    "bytes": 4212716,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 260.435011,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "id": "gfU3_SPoQGY",
+    "title": "سورة التحريم | أرح قلبك! سكينة عجيبة وراحة لاتوصف! في هذه التلاوة النادرة للشيخ ياسر الدوسري | 1435",
+    "duration": 436.001,
+    "channel": "wadhakar the Qur'an",
+    "description": "\"يَا أَيُّهَا الَّذِينَ آمَنُوا تُوبُوا إِلَى الله\"\n\nبابه مفتوح، ورحمته أوسع من كل شيء\nتحبير نادر جداً للشيخ ياسر الدوسري\n🕌 جامع الدخيل | رمضان 1435هـ\n📖 سورة التحريم كاملة \n\n\nلحفظ المقطع على الرابط التالي :\nhttps://t.me/wathker_tv\n\nلا تنسى\n الضغط على زر الإعجاب والإشتراك في القناة 💙\nوكلماتك الطيبة في التعليقات تسعدنا✨\n\nلمتابعة بقية حسابات \"وذكر بالقرآن\" \n\nعلى مواقع التواصل الإجتماعي 📲\n\nحياكم  🤗💙\n\n*القنوات الرسمية لقناة وذكر بالقرآن*\n\n\n✅ اليوتيوب  YouTube :\n\nhttps://youtube.com/c/%D9%88%D8%B0%D9%83%D8%B1%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86\n \n✅ التويتر  Twitter :\n\nhttps://twitter.com/wadhakar_bialan?t=-0FDSs4KcRMcf7wmztfZtw&s=09\n \n✅ الانستقرام  Instagram :\n\nhttps://instagram.com/wadhakar_bialan?utm_medium=copy_link\n\n✅ التيليجرام  Telegram :\n\nhttps://t.me/wadhakar_bialan\n\n✅التيك توك Tik Tok :\n\nhttps://vm.tiktok.com/ZSe826CpP/\n\n✅قناة اليوتيوب الثانية YouTube2 :\n\nhttps://youtube.com/channel/UCzQ4bP2lLaXNebP5-zRJZpw\n\n✅ مجموعة الواتس آب ||\nhttps://chat.whatsapp.com/FhHwsL6DmpR80Cg9QSW1rZ\n\n\n✅ قناة الواتس آب ||\nhttps://whatsapp.com/channel/0029VaCrNpX4CrfrRxnL481V\n\n\n✅ التيليجرام مسار الانتاج \"للقنوات\" :\nhttps://t.me/wathker_tv\n\n\n____________________________",
+    "upload_date": "20250706",
+    "surah": 66,
+    "url": "https://www.youtube.com/watch?v=gfU3_SPoQGY",
+    "venueEvidence": "Publisher explicitly identifies Jami Al-Dakhil in title or recording description",
+    "prayerEvidence": "Publisher identifies prayer/Taraweeh or Dakhil recording. Needs playback check where prayer not explicit.",
+    "completeness": "Publisher claims full surah",
+    "status": "candidate-full-surah-explicit-venue",
+    "riwayah": "Hafs an Asim expected for these reciter prayer recordings; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "gfU3_SPoQGY",
+    "path": "yasser/066-gfU3_SPoQGY.m4a",
+    "source": "https://www.youtube.com/watch?v=gfU3_SPoQGY",
+    "bytes": 7052524,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 436.001088,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 78,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 263.361,
+    "startSeconds": 0.0,
+    "endSeconds": 263.352,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/078-vmwzbXV_pX0-0-263_352.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "bytes": 4260227,
+    "sourceStartSeconds": 0.0,
+    "sourceEndSeconds": 263.352,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 79,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 192.015,
+    "startSeconds": 263.352,
+    "endSeconds": 455.362,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/079-vmwzbXV_pX0-263_352-455_362.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=263s",
+    "bytes": 3106167,
+    "sourceStartSeconds": 263.352,
+    "sourceEndSeconds": 455.362,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 80,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 172.111,
+    "startSeconds": 455.362,
+    "endSeconds": 627.47,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/080-vmwzbXV_pX0-455_362-627_47.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=455s",
+    "bytes": 2784593,
+    "sourceStartSeconds": 455.362,
+    "sourceEndSeconds": 627.47,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 81,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 107.558,
+    "startSeconds": 627.47,
+    "endSeconds": 735.01,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/081-vmwzbXV_pX0-627_47-735_01.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=627s",
+    "bytes": 1740633,
+    "sourceStartSeconds": 627.47,
+    "sourceEndSeconds": 735.01,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 82,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 94.36,
+    "startSeconds": 735.01,
+    "endSeconds": 829.35,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/082-vmwzbXV_pX0-735_01-829_35.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=735s",
+    "bytes": 1526962,
+    "sourceStartSeconds": 735.01,
+    "sourceEndSeconds": 829.35,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 83,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 174.008,
+    "startSeconds": 829.35,
+    "endSeconds": 1003.353,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/083-vmwzbXV_pX0-829_35-1003_35.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=829s",
+    "bytes": 2815010,
+    "sourceStartSeconds": 829.35,
+    "sourceEndSeconds": 1003.353,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 84,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 120.354,
+    "startSeconds": 1003.353,
+    "endSeconds": 1123.705,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/084-vmwzbXV_pX0-1003_35-1123_7.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1003s",
+    "bytes": 1947544,
+    "sourceStartSeconds": 1003.353,
+    "sourceEndSeconds": 1123.705,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 85,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 134.306,
+    "startSeconds": 1123.705,
+    "endSeconds": 1258.007,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/085-vmwzbXV_pX0-1123_7-1258_01.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1123s",
+    "bytes": 2173260,
+    "sourceStartSeconds": 1123.705,
+    "sourceEndSeconds": 1258.007,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 86,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 72.055,
+    "startSeconds": 1258.007,
+    "endSeconds": 1330.051,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/086-vmwzbXV_pX0-1258_01-1330_05.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1258s",
+    "bytes": 1166464,
+    "sourceStartSeconds": 1258.007,
+    "sourceEndSeconds": 1330.051,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 87,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 79.238,
+    "startSeconds": 1330.051,
+    "endSeconds": 1409.286,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/087-vmwzbXV_pX0-1330_05-1409_29.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1330s",
+    "bytes": 1282609,
+    "sourceStartSeconds": 1330.051,
+    "sourceEndSeconds": 1409.286,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 88,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 109.02,
+    "startSeconds": 1409.286,
+    "endSeconds": 1518.299,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/088-vmwzbXV_pX0-1409_29-1518_3.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1409s",
+    "bytes": 1764380,
+    "sourceStartSeconds": 1409.286,
+    "sourceEndSeconds": 1518.299,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 89,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 234.344,
+    "startSeconds": 1518.299,
+    "endSeconds": 1752.625,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/089-vmwzbXV_pX0-1518_3-1752_62.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1518s",
+    "bytes": 3790897,
+    "sourceStartSeconds": 1518.299,
+    "sourceEndSeconds": 1752.625,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 90,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 82.424,
+    "startSeconds": 1752.625,
+    "endSeconds": 1835.037,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/090-vmwzbXV_pX0-1752_62-1835_04.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1752s",
+    "bytes": 1333942,
+    "sourceStartSeconds": 1752.625,
+    "sourceEndSeconds": 1835.037,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 91,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 58.248,
+    "startSeconds": 1835.037,
+    "endSeconds": 1893.268,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/091-vmwzbXV_pX0-1835_04-1893_27.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1835s",
+    "bytes": 942936,
+    "sourceStartSeconds": 1835.037,
+    "sourceEndSeconds": 1893.268,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 92,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 99.98,
+    "startSeconds": 1893.268,
+    "endSeconds": 1993.239,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/092-vmwzbXV_pX0-1893_27-1993_24.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1893s",
+    "bytes": 1617838,
+    "sourceStartSeconds": 1893.268,
+    "sourceEndSeconds": 1993.239,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 93,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 58.314,
+    "startSeconds": 1993.239,
+    "endSeconds": 2051.531,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/093-vmwzbXV_pX0-1993_24-2051_53.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=1993s",
+    "bytes": 944140,
+    "sourceStartSeconds": 1993.239,
+    "sourceEndSeconds": 2051.531,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 94,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 26.353,
+    "startSeconds": 2051.531,
+    "endSeconds": 2077.863,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/094-vmwzbXV_pX0-2051_53-2077_86.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2051s",
+    "bytes": 427051,
+    "sourceStartSeconds": 2051.531,
+    "sourceEndSeconds": 2077.863,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 95,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 42.188,
+    "startSeconds": 2077.863,
+    "endSeconds": 2120.038,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/095-vmwzbXV_pX0-2077_86-2120_04.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2077s",
+    "bytes": 683155,
+    "sourceStartSeconds": 2077.863,
+    "sourceEndSeconds": 2120.038,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 96,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 75.223,
+    "startSeconds": 2120.038,
+    "endSeconds": 2195.257,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/096-vmwzbXV_pX0-2120_04-2195_26.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2120s",
+    "bytes": 1217535,
+    "sourceStartSeconds": 2120.038,
+    "sourceEndSeconds": 2195.257,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 97,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 39.478,
+    "startSeconds": 2195.257,
+    "endSeconds": 2234.718,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/097-vmwzbXV_pX0-2195_26-2234_72.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2195s",
+    "bytes": 639595,
+    "sourceStartSeconds": 2195.257,
+    "sourceEndSeconds": 2234.718,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 98,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 98.678,
+    "startSeconds": 2234.718,
+    "endSeconds": 2333.377,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/098-vmwzbXV_pX0-2234_72-2333_38.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2234s",
+    "bytes": 1597537,
+    "sourceStartSeconds": 2234.718,
+    "sourceEndSeconds": 2333.377,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 99,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 99.448,
+    "startSeconds": 2333.377,
+    "endSeconds": 2432.819,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/099-vmwzbXV_pX0-2333_38-2432_82.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2333s",
+    "bytes": 1608492,
+    "sourceStartSeconds": 2333.377,
+    "sourceEndSeconds": 2432.819,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 100,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 64.093,
+    "startSeconds": 2432.819,
+    "endSeconds": 2496.891,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/100-vmwzbXV_pX0-2432_82-2496_89.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2432s",
+    "bytes": 1037645,
+    "sourceStartSeconds": 2432.819,
+    "sourceEndSeconds": 2496.891,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 101,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 77.32,
+    "startSeconds": 2496.891,
+    "endSeconds": 2574.19,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/101-vmwzbXV_pX0-2496_89-2574_19.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2496s",
+    "bytes": 1251331,
+    "sourceStartSeconds": 2496.891,
+    "sourceEndSeconds": 2574.19,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 102,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 46.623,
+    "startSeconds": 2574.19,
+    "endSeconds": 2620.791,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/102-vmwzbXV_pX0-2574_19-2620_79.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2574s",
+    "bytes": 755230,
+    "sourceStartSeconds": 2574.19,
+    "sourceEndSeconds": 2620.791,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 103,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 20.177,
+    "startSeconds": 2620.791,
+    "endSeconds": 2640.967,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/103-vmwzbXV_pX0-2620_79-2640_97.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2620s",
+    "bytes": 326978,
+    "sourceStartSeconds": 2620.791,
+    "sourceEndSeconds": 2640.967,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 104,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 57.981,
+    "startSeconds": 2640.967,
+    "endSeconds": 2698.939,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/104-vmwzbXV_pX0-2640_97-2698_94.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2640s",
+    "bytes": 938633,
+    "sourceStartSeconds": 2640.967,
+    "sourceEndSeconds": 2698.939,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 105,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 37.648,
+    "startSeconds": 2698.939,
+    "endSeconds": 2736.575,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/105-vmwzbXV_pX0-2698_94-2736_57.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2698s",
+    "bytes": 610143,
+    "sourceStartSeconds": 2698.939,
+    "sourceEndSeconds": 2736.575,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 106,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 25.764,
+    "startSeconds": 2736.575,
+    "endSeconds": 2762.337,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/106-vmwzbXV_pX0-2736_57-2762_34.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2736s",
+    "bytes": 417430,
+    "sourceStartSeconds": 2736.575,
+    "sourceEndSeconds": 2762.337,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 107,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 39.267,
+    "startSeconds": 2762.337,
+    "endSeconds": 2801.586,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/107-vmwzbXV_pX0-2762_34-2801_59.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2762s",
+    "bytes": 636356,
+    "sourceStartSeconds": 2762.337,
+    "sourceEndSeconds": 2801.586,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 108,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 14.6,
+    "startSeconds": 2801.586,
+    "endSeconds": 2816.179,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/108-vmwzbXV_pX0-2801_59-2816_18.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2801s",
+    "bytes": 236885,
+    "sourceStartSeconds": 2801.586,
+    "sourceEndSeconds": 2816.179,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 109,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 43.66,
+    "startSeconds": 2816.179,
+    "endSeconds": 2859.828,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/109-vmwzbXV_pX0-2816_18-2859_83.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2816s",
+    "bytes": 707188,
+    "sourceStartSeconds": 2816.179,
+    "sourceEndSeconds": 2859.828,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 110,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 24.462,
+    "startSeconds": 2859.828,
+    "endSeconds": 2884.276,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/110-vmwzbXV_pX0-2859_83-2884_28.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2859s",
+    "bytes": 396634,
+    "sourceStartSeconds": 2859.828,
+    "sourceEndSeconds": 2884.276,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 111,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 37.212,
+    "startSeconds": 2884.276,
+    "endSeconds": 2921.477,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/111-vmwzbXV_pX0-2884_28-2921_48.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2884s",
+    "bytes": 602977,
+    "sourceStartSeconds": 2884.276,
+    "sourceEndSeconds": 2921.477,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 112,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 12.713,
+    "startSeconds": 2921.477,
+    "endSeconds": 2934.181,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/112-vmwzbXV_pX0-2921_48-2934_18.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2921s",
+    "bytes": 206407,
+    "sourceStartSeconds": 2921.477,
+    "sourceEndSeconds": 2934.181,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 113,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 22.555,
+    "startSeconds": 2934.181,
+    "endSeconds": 2956.715,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/113-vmwzbXV_pX0-2934_18-2956_72.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2934s",
+    "bytes": 365841,
+    "sourceStartSeconds": 2934.181,
+    "sourceEndSeconds": 2956.715,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 114,
+    "id": "vmwzbXV_pX0",
+    "url": "https://www.youtube.com/watch?v=vmwzbXV_pX0",
+    "title": "✨️جزء عم كامل✨️ ختمة من أجمل الختمات للشيخ ياسر الدوسري رمضان 1426",
+    "channel": "نسيم التلاوة",
+    "duration": 39.936,
+    "startSeconds": 2956.715,
+    "endSeconds": 2996.651247,
+    "venueEvidence": "Publisher description states جامع الدخيل رمضان1426; includes37 chapter timestamps",
+    "prayerEvidence": "Ramadan khatma1426; live-prayer source claimed by publisher",
+    "completeness": "Full chapter interval supplied by publisher; trim/first-and-last-verse check still needed",
+    "status": "candidate-full-surah-segment-explicit-venue",
+    "riwayah": "Hafs an Asim expected; not independently verse-audited",
+    "reciter": "yasser",
+    "videoId": "vmwzbXV_pX0",
+    "boundaryVerified": "Publisher chapter divisions refined with Arabic captions and local audio silence transitions.",
+    "path": "yasser/114-vmwzbXV_pX0-2956_72-2996_65.m4a",
+    "source": "https://www.youtube.com/watch?v=vmwzbXV_pX0&t=2956s",
+    "bytes": 646729,
+    "sourceStartSeconds": 2956.715,
+    "sourceEndSeconds": 2996.651247,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 38,
+    "videoId": "SjesdB4RD4o",
+    "youtubeUrl": "https://www.youtube.com/watch?v=SjesdB4RD4o",
+    "officialArchive": "https://yaldosry.com/taraweeh/3191",
+    "contemporaryVenueSource": "https://mazameer.com/vb/threads/142683/",
+    "evidence": "Taraweeh night 26 Ramadan 1432. Official archive says complete Sad; contemporary recorder's Dakhil roundup explicitly lists night 26 Sad. Native captions include 38:1 through 38:88. The video includes a short concluding spoken 'صدق الله العظيم' after the last ayah.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/SjesdB4RD4o.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "Bayt Alhuda mirror descriptions use a generic Haram hashtag despite naming pre-Haram 1432 prayer dates. The exact dated contemporary Dakhil reports and official archive supply the venue cross-reference. The audio has not been waveform-matched to the original MP3.",
+    "title": "تراويح ليلة 26 سورة ص كاملة - الشيخ ياسر الدوسري - رمضان 1432هـ",
+    "durationSeconds": 1042,
+    "channel": "بيت الهدى | Bayt Alhuda",
+    "reciter": "yasser",
+    "prayerEvidence": "Taraweeh night 26 Ramadan 1432. Official archive says complete Sad; contemporary recorder's Dakhil roundup explicitly lists night 26 Sad. Native captions include 38:1 through 38:88. The video includes a short concluding spoken 'صدق الله العظيم' after the last ayah.",
+    "venueEvidence": "Taraweeh night 26 Ramadan 1432. Official archive says complete Sad; contemporary recorder's Dakhil roundup explicitly lists night 26 Sad. Native captions include 38:1 through 38:88. The video includes a short concluding spoken 'صدق الله العظيم' after the last ayah.",
+    "path": "yasser/038-SjesdB4RD4o.m4a",
+    "source": "https://www.youtube.com/watch?v=SjesdB4RD4o",
+    "bytes": 16856534,
+    "duration": 1042.251,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1042.250884,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 45,
+    "videoId": "ZXWoM_T54TA",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ZXWoM_T54TA",
+    "officialArchive": "https://yaldosry.com/taraweeh/3198",
+    "contemporaryVenueSource": "https://mazameer.com/vb/threads/141925/",
+    "evidence": "Taraweeh night 27 Ramadan 1432. Contemporary eyewitness explicitly names Dakhil and links complete Jathiyah. Official archive full/date matches publisher. Native captions include 45:1 through 45:37.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/ZXWoM_T54TA.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "Bayt Alhuda mirror descriptions use a generic Haram hashtag despite naming pre-Haram 1432 prayer dates. The exact dated contemporary Dakhil reports and official archive supply the venue cross-reference. The audio has not been waveform-matched to the original MP3.",
+    "title": "تراويح ليلة 27 سورة الجاثية كاملة - الشيخ ياسر الدوسري - رمضان 1432هـ",
+    "durationSeconds": 613,
+    "channel": "بيت الهدى | Bayt Alhuda",
+    "reciter": "yasser",
+    "prayerEvidence": "Taraweeh night 27 Ramadan 1432. Contemporary eyewitness explicitly names Dakhil and links complete Jathiyah. Official archive full/date matches publisher. Native captions include 45:1 through 45:37.",
+    "venueEvidence": "Taraweeh night 27 Ramadan 1432. Contemporary eyewitness explicitly names Dakhil and links complete Jathiyah. Official archive full/date matches publisher. Native captions include 45:1 through 45:37.",
+    "path": "yasser/045-ZXWoM_T54TA.m4a",
+    "source": "https://www.youtube.com/watch?v=ZXWoM_T54TA",
+    "bytes": 9917228,
+    "duration": 613.123,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 613.122902,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 58,
+    "videoId": "3OYoJGWXlos",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3OYoJGWXlos",
+    "officialArchive": "https://yaldosry.com/taraweeh/c/216",
+    "contemporaryVenueSource": "https://mazameer.com/vb/threads/142005/",
+    "evidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Mujadilah. Native captions first/last ayah checked.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/3OYoJGWXlos.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "Bayt Alhuda mirror descriptions use a generic Haram hashtag despite naming pre-Haram 1432 prayer dates. The exact dated contemporary Dakhil reports and official archive supply the venue cross-reference. The audio has not been waveform-matched to the original MP3.",
+    "title": "تراويح ليلة 28 سورة المجادلة كاملة - الشيخ ياسر الدوسري - رمضان 1432هـ",
+    "durationSeconds": 508,
+    "channel": "بيت الهدى | Bayt Alhuda",
+    "reciter": "yasser",
+    "prayerEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Mujadilah. Native captions first/last ayah checked.",
+    "venueEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Mujadilah. Native captions first/last ayah checked.",
+    "path": "yasser/058-3OYoJGWXlos.m4a",
+    "source": "https://www.youtube.com/watch?v=3OYoJGWXlos",
+    "bytes": 8219171,
+    "duration": 508.169,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 508.168707,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 60,
+    "videoId": "0zvSkGI6Q5Y",
+    "youtubeUrl": "https://www.youtube.com/watch?v=0zvSkGI6Q5Y",
+    "officialArchive": "https://yaldosry.com/taraweeh/c/216",
+    "contemporaryVenueSource": "https://mazameer.com/vb/threads/142005/",
+    "evidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Mumtahanah. Native captions first/last ayah checked.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/0zvSkGI6Q5Y.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "Bayt Alhuda mirror descriptions use a generic Haram hashtag despite naming pre-Haram 1432 prayer dates. The exact dated contemporary Dakhil reports and official archive supply the venue cross-reference. The audio has not been waveform-matched to the original MP3.",
+    "title": "تراويح ليلة 28 سورة الممتحنة كاملة - الشيخ ياسر الدوسري - رمضان 1432هـ",
+    "durationSeconds": 407,
+    "channel": "بيت الهدى | Bayt Alhuda",
+    "reciter": "yasser",
+    "prayerEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Mumtahanah. Native captions first/last ayah checked.",
+    "venueEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Mumtahanah. Native captions first/last ayah checked.",
+    "path": "yasser/060-0zvSkGI6Q5Y.m4a",
+    "source": "https://www.youtube.com/watch?v=0zvSkGI6Q5Y",
+    "bytes": 6579315,
+    "duration": 406.767,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 406.767166,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 61,
+    "videoId": "OxD7ki0PZuE",
+    "youtubeUrl": "https://www.youtube.com/watch?v=OxD7ki0PZuE",
+    "officialArchive": "https://yaldosry.com/taraweeh/c/216",
+    "contemporaryVenueSource": "https://mazameer.com/vb/threads/142005/",
+    "evidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Saff. Native captions first/last ayah checked.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/OxD7ki0PZuE.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "Bayt Alhuda mirror descriptions use a generic Haram hashtag despite naming pre-Haram 1432 prayer dates. The exact dated contemporary Dakhil reports and official archive supply the venue cross-reference. The audio has not been waveform-matched to the original MP3.",
+    "title": "تراويح ليلة 28 سورة الصف كاملة - الشيخ ياسر الدوسري - رمضان 1432هـ",
+    "durationSeconds": 245,
+    "channel": "بيت الهدى | Bayt Alhuda",
+    "reciter": "yasser",
+    "prayerEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Saff. Native captions first/last ayah checked.",
+    "venueEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Saff. Native captions first/last ayah checked.",
+    "path": "yasser/061-OxD7ki0PZuE.m4a",
+    "source": "https://www.youtube.com/watch?v=OxD7ki0PZuE",
+    "bytes": 3966024,
+    "duration": 245.156,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 245.156281,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 62,
+    "videoId": "Hp41cXlakgQ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Hp41cXlakgQ",
+    "officialArchive": "https://yaldosry.com/taraweeh/c/216",
+    "contemporaryVenueSource": "https://mazameer.com/vb/threads/142005/",
+    "evidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Jumua. Native captions first/last ayah checked.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/Hp41cXlakgQ.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "Bayt Alhuda mirror descriptions use a generic Haram hashtag despite naming pre-Haram 1432 prayer dates. The exact dated contemporary Dakhil reports and official archive supply the venue cross-reference. The audio has not been waveform-matched to the original MP3.",
+    "title": "تراويح ليلة 28 سورة الجمعة كاملة - الشيخ ياسر الدوسري - رمضان 1432هـ",
+    "durationSeconds": 232,
+    "channel": "بيت الهدى | Bayt Alhuda",
+    "reciter": "yasser",
+    "prayerEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Jumua. Native captions first/last ayah checked.",
+    "venueEvidence": "Taraweeh night 28 Ramadan 1432. Contemporary recorder explicitly places the service at Dakhil and lists complete Jumua. Native captions first/last ayah checked.",
+    "path": "yasser/062-Hp41cXlakgQ.m4a",
+    "source": "https://www.youtube.com/watch?v=Hp41cXlakgQ",
+    "bytes": 3750931,
+    "duration": 231.874,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 231.874467,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 64,
+    "videoId": "U-R9y0Py3II",
+    "youtubeUrl": "https://www.youtube.com/watch?v=U-R9y0Py3II",
+    "officialArchive": null,
+    "contemporaryVenueSource": null,
+    "evidence": "Uploader's title explicitly states Masjid Al-Dakhil. Native captions confirm complete 64:1–18. No precise prayer date supplied; venue is publisher attribution, not independently verified.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/U-R9y0Py3II.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "The venue is explicit in uploader title, but no independent recording-date corroboration yet.",
+    "title": "سورة التغابن لفضيلة الشيخ ياسر الدوسري من جامع الدخيل",
+    "durationSeconds": 319,
+    "channel": "القران الكريم.      ",
+    "reciter": "yasser",
+    "prayerEvidence": "Uploader's title explicitly states Masjid Al-Dakhil. Native captions confirm complete 64:1–18. No precise prayer date supplied; venue is publisher attribution, not independently verified.",
+    "venueEvidence": "Uploader's title explicitly states Masjid Al-Dakhil. Native captions confirm complete 64:1–18. No precise prayer date supplied; venue is publisher attribution, not independently verified.",
+    "path": "yasser/064-U-R9y0Py3II.m4a",
+    "source": "https://www.youtube.com/watch?v=U-R9y0Py3II",
+    "bytes": 5158923,
+    "duration": 318.926,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 318.926077,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 65,
+    "videoId": "L23Bip2IKes",
+    "youtubeUrl": "https://www.youtube.com/watch?v=L23Bip2IKes",
+    "officialArchive": null,
+    "contemporaryVenueSource": null,
+    "evidence": "Uploader's title explicitly states Masjid Al-Dakhil; description includes verses 1–12. Native timed captions confirm complete surah: 65:1 starts 1.2s, 65:12 ends approximately 463.5s. No precise prayer date supplied; venue is publisher attribution, not independently verified.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/L23Bip2IKes.json",
+    "completeByCaptionBoundaryCheck": true,
+    "hafsStatus": "No alternate qiraat label found. Specific ijazah or verse-by-verse reading verification not performed.",
+    "caveat": "The venue is explicit in uploader title, but no independent recording-date corroboration yet.",
+    "title": "سورة الطلاق لفضيلة الشيخ ياسر الدوسري من جامع الدخيل",
+    "durationSeconds": 464,
+    "channel": "القران الكريم.      ",
+    "reciter": "yasser",
+    "prayerEvidence": "Uploader's title explicitly states Masjid Al-Dakhil; description includes verses 1–12. Native timed captions confirm complete surah: 65:1 starts 1.2s, 65:12 ends approximately 463.5s. No precise prayer date supplied; venue is publisher attribution, not independently verified.",
+    "venueEvidence": "Uploader's title explicitly states Masjid Al-Dakhil; description includes verses 1–12. Native timed captions confirm complete surah: 65:1 starts 1.2s, 65:12 ends approximately 463.5s. No precise prayer date supplied; venue is publisher attribution, not independently verified.",
+    "path": "yasser/065-L23Bip2IKes.m4a",
+    "source": "https://www.youtube.com/watch?v=L23Bip2IKes",
+    "bytes": 7509492,
+    "duration": 464.283,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 464.282993,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 22,
+    "videoId": "tHRQ4Jamzyo",
+    "title": "وأذن في الناس بالحج  | سورة الحج رمضان ١٤٤٥ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "available",
+      "transcript_opening_fatiha": false,
+      "coverage_status": "first_and_final_surah_ayah_present_in_native_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [],
+      "prayer_evidence": "Actual YouTube video storyboard sheet (nine frames) shows Ahmed leading congregation, with folded hands at microphone. File /tmp/hifdh-prayer-storyboard-022.jpg.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited"
+    },
+    "path": "ahmed/022-tHRQ4Jamzyo.m4a",
+    "source": "https://www.youtube.com/watch?v=tHRQ4Jamzyo",
+    "bytes": 26091463,
+    "duration": 1613.253,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 1613.252789,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 76,
+    "videoId": "KFBXTOaF84g",
+    "title": "ما سر هذه السورة العظيمة تسمعها وكأنك لم تسمعها من قبل سورة الإنسان ١٤٤٥ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "available",
+      "transcript_opening_fatiha": false,
+      "coverage_status": "first_and_final_surah_ayah_present_in_native_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited"
+    },
+    "path": "ahmed/076-KFBXTOaF84g.m4a",
+    "source": "https://www.youtube.com/watch?v=KFBXTOaF84g",
+    "bytes": 6112122,
+    "duration": 377.858,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 377.858322,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 77,
+    "videoId": "Qz0pL2w8YA0",
+    "title": "سورة المرسلات | إن المتقين في ظلال وعيون",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "available",
+      "transcript_opening_fatiha": true,
+      "coverage_status": "first_and_final_surah_ayah_present_in_native_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [
+        {
+          "text": "الحمد لله رب العالمين",
+          "offset": 919
+        },
+        {
+          "text": "امين",
+          "offset": 39040
+        }
+      ],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited"
+    },
+    "path": "ahmed/077-Qz0pL2w8YA0.m4a",
+    "source": "https://www.youtube.com/watch?v=Qz0pL2w8YA0",
+    "bytes": 5702778,
+    "duration": 352.549,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 352.548571,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 78,
+    "videoId": "m0j9_kncGB4",
+    "title": "التلاوة المنتشرة الآن كاملة سورة النبأ رمضان ١٤٤٧ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "available",
+      "transcript_opening_fatiha": true,
+      "coverage_status": "first_and_final_surah_ayah_present_in_native_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [
+        {
+          "text": "بسم الله الرحمن الرحيم الحمد لله رب",
+          "offset": 1719
+        },
+        {
+          "text": "امين",
+          "offset": 50840
+        }
+      ],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited"
+    },
+    "path": "ahmed/078-m0j9_kncGB4.m4a",
+    "source": "https://www.youtube.com/watch?v=m0j9_kncGB4",
+    "bytes": 5993460,
+    "duration": 370.544,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 370.544036,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 79,
+    "videoId": "--Tgpgk_Oik",
+    "title": "سورة النازعات من الليلة الأخيرة من رمضان ١٤٤٢ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "available",
+      "transcript_opening_fatiha": true,
+      "coverage_status": "first_and_final_surah_ayah_present_in_native_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [
+        {
+          "text": "الحمد لله رب العالمين،",
+          "offset": 700
+        },
+        {
+          "text": "امين.",
+          "offset": 42700
+        },
+        {
+          "text": "الله اكبر.",
+          "offset": 345494
+        }
+      ],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited"
+    },
+    "path": "ahmed/079---Tgpgk_Oik.m4a",
+    "source": "https://www.youtube.com/watch?v=--Tgpgk_Oik",
+    "bytes": 5646418,
+    "duration": 349.066,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 349.065578,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 80,
+    "videoId": "kS1s2txYNDY",
+    "title": "سورة عبس من آخر ليلة رمضان ١٤٤٢ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "unavailable",
+      "transcript_opening_fatiha": false,
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "اهدنا الصراط المستقيم صراط الذين",
+          "offset": 24940,
+          "duration": 5340
+        },
+        {
+          "text": "أنعمت عليهم غير المغضوب عليهم ولا",
+          "offset": 30280,
+          "duration": 5060
+        },
+        {
+          "text": "الضالين",
+          "offset": 35340,
+          "duration": 6600
+        },
+        {
+          "text": "آمين عبس",
+          "offset": 43640,
+          "duration": 5040
+        },
+        {
+          "text": "وتولى أن جاءه",
+          "offset": 48680,
+          "duration": 5260
+        },
+        {
+          "text": "الأعمى وما يدريك لعله",
+          "offset": 53940,
+          "duration": 4130
+        },
+        {
+          "text": "يزكى أو يذكر",
+          "offset": 58070,
+          "duration": 3100
+        },
+        {
+          "text": "فتنفعه الذكرى أما",
+          "offset": 61170,
+          "duration": 5320
+        },
+        {
+          "text": "من استغنى فأنت له تصدى",
+          "offset": 66490,
+          "duration": 5280
+        },
+        {
+          "text": "وما عليك ألا يزكى",
+          "offset": 71770,
+          "duration": 3880
+        },
+        {
+          "text": "آأك يسعى وهو يخشى",
+          "offset": 78880,
+          "duration": 5120
+        },
+        {
+          "text": "فأنت عنه تلهى",
+          "offset": 84000,
+          "duration": 4300
+        },
+        {
+          "text": "كلا إنها",
+          "offset": 88300,
+          "duration": 4580
+        },
+        {
+          "text": "تذكرة فمن شاء",
+          "offset": 92880,
+          "duration": 4880
+        },
+        {
+          "text": "ذكره في صحف",
+          "offset": 97760,
+          "duration": 3060
+        },
+        {
+          "text": "مكرمة مرفوعة",
+          "offset": 100820,
+          "duration": 4400
+        },
+        {
+          "text": "مطهرة بأيدي سفرة",
+          "offset": 105220,
+          "duration": 4730
+        },
+        {
+          "text": "كرام بررة قتل",
+          "offset": 109950,
+          "duration": 4780
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "أخيه",
+          "offset": 207640,
+          "duration": 2120
+        },
+        {
+          "text": "وأمه وأبيه وصاحبته",
+          "offset": 213320,
+          "duration": 4930
+        },
+        {
+          "text": "وبنيه",
+          "offset": 218250,
+          "duration": 3920
+        },
+        {
+          "text": "لكل امرئ منهم",
+          "offset": 222170,
+          "duration": 4320
+        },
+        {
+          "text": "يومئذ شأن",
+          "offset": 226490,
+          "duration": 3100
+        },
+        {
+          "text": "يغنيه",
+          "offset": 229590,
+          "duration": 3980
+        },
+        {
+          "text": "وجوه يومئذ",
+          "offset": 233570,
+          "duration": 3780
+        },
+        {
+          "text": "مسفرة ضاحكة",
+          "offset": 237350,
+          "duration": 3560
+        },
+        {
+          "text": "مستبشرة ووجوه",
+          "offset": 240910,
+          "duration": 3890
+        },
+        {
+          "text": "يومئذ عليها غبارة",
+          "offset": 244800,
+          "duration": 4460
+        },
+        {
+          "text": "ترهقها قترة",
+          "offset": 249260,
+          "duration": 2600
+        },
+        {
+          "text": "أولئك هم الكفرة الفجرة",
+          "offset": 254820,
+          "duration": 4680
+        }
+      ]
+    },
+    "path": "ahmed/080-kS1s2txYNDY.m4a",
+    "source": "https://www.youtube.com/watch?v=kS1s2txYNDY",
+    "bytes": 4292705,
+    "duration": 265.381,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 265.380862,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 81,
+    "videoId": "zFfGvioT9N4",
+    "title": "إذا الشمس كورت رمضان ١٤٤٢ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "unavailable",
+      "transcript_opening_fatiha": false,
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "الله أكبر",
+          "offset": 0,
+          "duration": 3040
+        },
+        {
+          "text": "الحمد لله رب العالمين",
+          "offset": 4880,
+          "duration": 4100
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم الدين",
+          "offset": 8980,
+          "duration": 5100
+        },
+        {
+          "text": "إياك نعبد وإياك نستعين اهدنا",
+          "offset": 14080,
+          "duration": 4820
+        },
+        {
+          "text": "الصراط المستقيم صراط الذين أنعمت عليهم غير",
+          "offset": 18900,
+          "duration": 5200
+        },
+        {
+          "text": "المغضوب عليهم ولا الضال وعليهم ولا",
+          "offset": 24100,
+          "duration": 2300
+        },
+        {
+          "text": "الضالين",
+          "offset": 26400,
+          "duration": 7220
+        },
+        {
+          "text": "آمين إذا الشمس كورت",
+          "offset": 35640,
+          "duration": 5100
+        },
+        {
+          "text": "وإذا النجوم كدرت",
+          "offset": 40740,
+          "duration": 4780
+        },
+        {
+          "text": "وإذا الجبال سيرت وإذا العشار",
+          "offset": 45520,
+          "duration": 4920
+        },
+        {
+          "text": "عطلت وإذا الوحوش حشرت وإذا",
+          "offset": 50440,
+          "duration": 5020
+        },
+        {
+          "text": "البحر وإذا البحار سجرت وإذا النفوس",
+          "offset": 55460,
+          "duration": 5070
+        },
+        {
+          "text": "زوجت وإذا الموؤودة سئلت",
+          "offset": 60530,
+          "duration": 4400
+        },
+        {
+          "text": "بأي ذنب",
+          "offset": 64930,
+          "duration": 3340
+        },
+        {
+          "text": "قتلت وإذا الصحف نشرت",
+          "offset": 68270,
+          "duration": 4840
+        },
+        {
+          "text": "وإذا السماء كشقت",
+          "offset": 73110,
+          "duration": 5020
+        },
+        {
+          "text": "وإذا الجحيم سعرت وإذا",
+          "offset": 78130,
+          "duration": 4910
+        },
+        {
+          "text": "الجنة أزلفت علمت نفس",
+          "offset": 83040,
+          "duration": 5140
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "وما صاحبكم بمجنون",
+          "offset": 128410,
+          "duration": 5280
+        },
+        {
+          "text": "ولقد رآه وَلَقَدْ رَآهُ بِالْأُفُقِ",
+          "offset": 133690,
+          "duration": 4470
+        },
+        {
+          "text": "الْمُبِينَ وَمَا هُوَ عَلَى الْغَيْبِ",
+          "offset": 138160,
+          "duration": 4200
+        },
+        {
+          "text": "بِضَنِينَ وَمَا هُوَ بِقَوْلِ شَيْطَانِ",
+          "offset": 142360,
+          "duration": 4920
+        },
+        {
+          "text": "الرَّجِيمِ فَأَيْنَ",
+          "offset": 147280,
+          "duration": 3420
+        },
+        {
+          "text": "تَذْهَبُونَ إِنْ هُوَ",
+          "offset": 150700,
+          "duration": 4820
+        },
+        {
+          "text": "إِلَّا ذِكْرٌ لِلْعَالَمِينَ",
+          "offset": 155520,
+          "duration": 4480
+        },
+        {
+          "text": "لمن شاء منكم",
+          "offset": 159790,
+          "duration": 5020
+        },
+        {
+          "text": "أن يستقيم لمن شاء من وما",
+          "offset": 164810,
+          "duration": 3760
+        },
+        {
+          "text": "تشاءون إلا أن",
+          "offset": 168570,
+          "duration": 4860
+        },
+        {
+          "text": "يشاء الله رب",
+          "offset": 173430,
+          "duration": 4820
+        },
+        {
+          "text": "العالمين",
+          "offset": 178250,
+          "duration": 2980
+        }
+      ]
+    },
+    "path": "ahmed/081-zFfGvioT9N4.m4a",
+    "source": "https://www.youtube.com/watch?v=zFfGvioT9N4",
+    "bytes": 2981603,
+    "duration": 184.297,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 184.29678,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 83,
+    "videoId": "qeFKfBwuMRA",
+    "title": "ختامه مسك | رمضان ١٤٤٣ هـ",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "unavailable",
+      "transcript_opening_fatiha": false,
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "الحمد لله رب العالمين",
+          "offset": 0,
+          "duration": 4100
+        },
+        {
+          "text": "الرحمن الرحيم",
+          "offset": 4100,
+          "duration": 3940
+        },
+        {
+          "text": "مالك يوم الدين",
+          "offset": 8040,
+          "duration": 3920
+        },
+        {
+          "text": "إياك نعبد وإياك",
+          "offset": 11960,
+          "duration": 3460
+        },
+        {
+          "text": "نستعين إهدنا الصراط",
+          "offset": 15420,
+          "duration": 4860
+        },
+        {
+          "text": "المستقيم صراط الذين أنعمت",
+          "offset": 20280,
+          "duration": 4660
+        },
+        {
+          "text": "عليهم غير المغضوب عليهم ولا الضباب عليهم غير المغضوب عليهم ولا",
+          "offset": 24940,
+          "duration": 3840
+        },
+        {
+          "text": "الضالين",
+          "offset": 28780,
+          "duration": 8420
+        },
+        {
+          "text": "آمين ويل",
+          "offset": 39760,
+          "duration": 3380
+        },
+        {
+          "text": "للمطففين الذين إذا اكتالوا على",
+          "offset": 43140,
+          "duration": 5280
+        },
+        {
+          "text": "الناس يستوفون وإذا كالوهم",
+          "offset": 48420,
+          "duration": 5100
+        },
+        {
+          "text": "أو وزنوهم يخسرون إذا كالوهم أو وزنوهم يخسرون ألا يظن",
+          "offset": 53520,
+          "duration": 4610
+        },
+        {
+          "text": "أولئك أنهم",
+          "offset": 58130,
+          "duration": 3440
+        },
+        {
+          "text": "مبعوثون ليوم",
+          "offset": 61570,
+          "duration": 4460
+        },
+        {
+          "text": "عظيم يوم يقوم",
+          "offset": 66030,
+          "duration": 4480
+        },
+        {
+          "text": "الناس لرب العالمين كلا",
+          "offset": 70510,
+          "duration": 4920
+        },
+        {
+          "text": "إن كتاب الفجار",
+          "offset": 75430,
+          "duration": 5220
+        },
+        {
+          "text": "لفي سجين وما",
+          "offset": 80650,
+          "duration": 3450
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "أهلهم انقلبوا فكهين",
+          "offset": 261220,
+          "duration": 4600
+        },
+        {
+          "text": "وإذا رأوهم قالوا",
+          "offset": 265820,
+          "duration": 4040
+        },
+        {
+          "text": "إنها رأوهم قالوا إن هؤلاء",
+          "offset": 269860,
+          "duration": 4530
+        },
+        {
+          "text": "لضالون",
+          "offset": 274390,
+          "duration": 5200
+        },
+        {
+          "text": "وما أرسلوا عليهم",
+          "offset": 280370,
+          "duration": 3880
+        },
+        {
+          "text": "حافظين فاليوم",
+          "offset": 284250,
+          "duration": 4800
+        },
+        {
+          "text": "الذين آمنوا من الكفار يضحكون",
+          "offset": 289050,
+          "duration": 5020
+        },
+        {
+          "text": "على الأراض",
+          "offset": 294070,
+          "duration": 2060
+        },
+        {
+          "text": "للأرائك ينظرون",
+          "offset": 301840,
+          "duration": 2800
+        },
+        {
+          "text": "هل ثوب الكفار ما كانوا",
+          "offset": 308160,
+          "duration": 4480
+        },
+        {
+          "text": "يفعلون",
+          "offset": 312640,
+          "duration": 2120
+        },
+        {
+          "text": "الله",
+          "offset": 317480,
+          "duration": 1400
+        }
+      ]
+    },
+    "path": "ahmed/083-qeFKfBwuMRA.m4a",
+    "source": "https://www.youtube.com/watch?v=qeFKfBwuMRA",
+    "bytes": 5200335,
+    "duration": 321.503,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 321.503492,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 84,
+    "videoId": "OzKubh8gATw",
+    "title": "سورة الانشقاق رمضان 1443",
+    "prayerEvidence": "verified_prayer_imagery",
+    "verification": {
+      "metadata_fetched": true,
+      "official_channel_confirmed": true,
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited",
+      "prayer_status": "verified_prayer_imagery",
+      "thumbnail_visually_inspected": true,
+      "native_transcript_status": "unavailable",
+      "transcript_opening_fatiha": false,
+      "coverage_status": "first_and_final_surah_ayah_present_in_generated_captions_not_every_ayah_audited",
+      "transcript_prayer_markers": [],
+      "prayer_evidence": "Original video thumbnail shows Ahmed leading congregation in salah; contact sheet visually reviewed.",
+      "publication_gate": "prayer_and_boundary_evidence_available_riwayah_not_independently_audited",
+      "generated_transcript_status": "available",
+      "generated_transcript_first_segments": [
+        {
+          "text": "الله أكبر الحمد",
+          "offset": 0,
+          "duration": 5280
+        },
+        {
+          "text": "لله رب العالمين",
+          "offset": 5280,
+          "duration": 5040
+        },
+        {
+          "text": "الرحمن الرحيم مالك يوم",
+          "offset": 10320,
+          "duration": 4300
+        },
+        {
+          "text": "الدين إياك نعبد وإياك",
+          "offset": 14620,
+          "duration": 5360
+        },
+        {
+          "text": "نستعين إهدنا الصراط",
+          "offset": 19980,
+          "duration": 4720
+        },
+        {
+          "text": "المستقيم صراط الذين أنعمت",
+          "offset": 24700,
+          "duration": 5120
+        },
+        {
+          "text": "عليهم غير المغضوب عليهم ولا",
+          "offset": 29820,
+          "duration": 3940
+        },
+        {
+          "text": "الضالين صراط الذين",
+          "offset": 33760,
+          "duration": 1200
+        },
+        {
+          "text": "آمين بسم الله الرحمن الرحيم إذا",
+          "offset": 43580,
+          "duration": 4320
+        },
+        {
+          "text": "السماء انشقت وأذنت",
+          "offset": 47900,
+          "duration": 5280
+        },
+        {
+          "text": "لربها وحقت وإذا وأدنت لربها وحقت وإذا الأرض مدت",
+          "offset": 53180,
+          "duration": 4590
+        },
+        {
+          "text": "وألقت ما فيها وتخلت وأدنت",
+          "offset": 57770,
+          "duration": 4880
+        },
+        {
+          "text": "لربها وحقت يا أيها",
+          "offset": 62650,
+          "duration": 4980
+        },
+        {
+          "text": "الإنسان إنك كادح إلى",
+          "offset": 67630,
+          "duration": 4620
+        },
+        {
+          "text": "ربك كدحا فملاقيه",
+          "offset": 72250,
+          "duration": 3720
+        },
+        {
+          "text": "فأما من أوتي كتابه",
+          "offset": 75970,
+          "duration": 4380
+        },
+        {
+          "text": "بيمينه اتي كتابه بيمينه فسوف يحاسب حسابا",
+          "offset": 80350,
+          "duration": 4390
+        },
+        {
+          "text": "يسيرا وينقلب إلى",
+          "offset": 84740,
+          "duration": 4660
+        }
+      ],
+      "generated_transcript_last_segments": [
+        {
+          "text": "لهم لا يؤمنون",
+          "offset": 144800,
+          "duration": 3720
+        },
+        {
+          "text": "وإذا قرئ عليهم القرآن لا",
+          "offset": 149760,
+          "duration": 4920
+        },
+        {
+          "text": "يسجدون",
+          "offset": 154680,
+          "duration": 2740
+        },
+        {
+          "text": "وإذا قرئ عليهم",
+          "offset": 157420,
+          "duration": 4800
+        },
+        {
+          "text": "القرآن إذا قرئ عليهم القرآن لا يسجدون",
+          "offset": 162220,
+          "duration": 5090
+        },
+        {
+          "text": "بل الذين كفروا",
+          "offset": 169550,
+          "duration": 3120
+        },
+        {
+          "text": "يكذبون والله",
+          "offset": 172670,
+          "duration": 4820
+        },
+        {
+          "text": "أعلم بما يوعون",
+          "offset": 177490,
+          "duration": 3180
+        },
+        {
+          "text": "فبشرهم بعذاب",
+          "offset": 181250,
+          "duration": 3640
+        },
+        {
+          "text": "أليم إلا الذين",
+          "offset": 184890,
+          "duration": 4670
+        },
+        {
+          "text": "آمنوا وعملوا الصالحات لهم أجر غير",
+          "offset": 189560,
+          "duration": 5240
+        },
+        {
+          "text": "ممنون إلا الذين آمنوا وعملوا",
+          "offset": 194800,
+          "duration": 1200
+        }
+      ]
+    },
+    "path": "ahmed/084-OzKubh8gATw.m4a",
+    "source": "https://www.youtube.com/watch?v=OzKubh8gATw",
+    "bytes": 3306212,
+    "duration": 204.382,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 204.382041,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 57,
+    "videoId": "N1BsS9uh_Fk",
+    "title": "بشراكم اليوم جنات | سورة الحديد كاملة ١٤٤٨ هـ",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Single-surah source; first/final ayahs present in captions. Fatiha retained.",
+    "path": "ahmed/057-N1BsS9uh_Fk.m4a",
+    "source": "https://www.youtube.com/watch?v=N1BsS9uh_Fk",
+    "bytes": 14924131,
+    "duration": 922.761,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 922.760998,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 87,
+    "videoId": "8lSRd7X-TEw",
+    "title": "سورة الأعلى بترتيل العراق الجميل اللامي للقارئ أحمد النفيس",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Single-surah source; first/final ayahs present in captions. Fatiha retained.",
+    "path": "ahmed/087-8lSRd7X-TEw.m4a",
+    "source": "https://www.youtube.com/watch?v=8lSRd7X-TEw",
+    "bytes": 2468413,
+    "duration": 152.578,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 152.578322,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 89,
+    "videoId": "aDi3pgnKw2I",
+    "title": "وليال عشر | سورة الفجر رمضان 1443",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Single-surah source; first/final ayahs present in captions. Fatiha retained.",
+    "path": "ahmed/089-aDi3pgnKw2I.m4a",
+    "source": "https://www.youtube.com/watch?v=aDi3pgnKw2I",
+    "bytes": 3152996,
+    "duration": 194.908,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 194.908299,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 90,
+    "videoId": "WftUr-o-mos",
+    "title": "لا أقسم بهذا البلد | من روائع التلاوات العراقية رمضان 1443",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Single-surah source; first/final ayahs present in captions. Fatiha retained.",
+    "path": "ahmed/090-WftUr-o-mos.m4a",
+    "source": "https://www.youtube.com/watch?v=WftUr-o-mos",
+    "bytes": 1750416,
+    "duration": 108.182,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 108.181769,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 92,
+    "videoId": "o8N8F7Ka8yo",
+    "title": "صلاة المغرب للشيخ أحمد النفيس -سورة الليل و الضحى",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Arabic native/generated captions plus local audio silence measurement. Not independently listened to word-by-word.",
+    "startSeconds": 0,
+    "endSeconds": 175.9,
+    "path": "ahmed/092-o8N8F7Ka8yo-0-175_9.m4a",
+    "source": "https://www.youtube.com/watch?v=o8N8F7Ka8yo",
+    "bytes": 2845869,
+    "duration": 175.914,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 175.9,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 93,
+    "videoId": "a13_ZB-3-QY",
+    "title": "سورة الضحى بترتيل الشوق | #رمضان١٤٣٩",
+    "prayerEvidence": "Native captions show Fatiha and Amin then target first/final verses.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Native captions show Fatiha and Amin then target first/final verses.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Single-surah source; first/final ayahs present in captions. Fatiha retained.",
+    "path": "ahmed/093-a13_ZB-3-QY.m4a",
+    "source": "https://www.youtube.com/watch?v=a13_ZB-3-QY",
+    "bytes": 1717344,
+    "duration": 106.115,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 106.115193,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 94,
+    "videoId": "puV5F-ZZqwc",
+    "title": "بالمقام اللامي العراقي سورتي الضحى والشرح",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Arabic native/generated captions plus local audio silence measurement. Not independently listened to word-by-word.",
+    "startSeconds": 110.35,
+    "endSeconds": 186.363356,
+    "path": "ahmed/094-puV5F-ZZqwc-110_35-186_363.m4a",
+    "source": "https://www.youtube.com/watch?v=puV5F-ZZqwc&t=110s",
+    "bytes": 1229982,
+    "duration": 76.014,
+    "sourceStartSeconds": 110.35,
+    "sourceEndSeconds": 186.363356,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 101,
+    "videoId": "QLpb19katAY",
+    "title": "ما أجمل الترتيل اللامي سورتي القارعة والتكاثر",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Arabic native/generated captions plus local audio silence measurement. Not independently listened to word-by-word.",
+    "startSeconds": 0,
+    "endSeconds": 96.23,
+    "path": "ahmed/101-QLpb19katAY-0-96_23.m4a",
+    "source": "https://www.youtube.com/watch?v=QLpb19katAY",
+    "bytes": 1557723,
+    "duration": 96.247,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 96.23,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 102,
+    "videoId": "QLpb19katAY",
+    "title": "ما أجمل الترتيل اللامي سورتي القارعة والتكاثر",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Arabic native/generated captions plus local audio silence measurement. Not independently listened to word-by-word.",
+    "startSeconds": 96.23,
+    "endSeconds": 185.272018,
+    "path": "ahmed/102-QLpb19katAY-96_23-185_272.m4a",
+    "source": "https://www.youtube.com/watch?v=QLpb19katAY&t=96s",
+    "bytes": 1440630,
+    "duration": 89.042,
+    "sourceStartSeconds": 96.23,
+    "sourceEndSeconds": 185.272018,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 109,
+    "videoId": "fWzC_Rxt2xo",
+    "title": "سورتي الأعلى والكافرون بالترتيل اللامي العراقي",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Arabic native/generated captions plus local audio silence measurement. Not independently listened to word-by-word.",
+    "startSeconds": 146.5,
+    "endSeconds": 230.040091,
+    "path": "ahmed/109-fWzC_Rxt2xo-146_5-230_04.m4a",
+    "source": "https://www.youtube.com/watch?v=fWzC_Rxt2xo&t=146s",
+    "bytes": 1351689,
+    "duration": 83.54,
+    "sourceStartSeconds": 146.5,
+    "sourceEndSeconds": 230.040091,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 112,
+    "videoId": "CQag1Yu8KsQ",
+    "title": "بالترتيل اللامي صلاة الوتر مع الدعاء رمضان 1439",
+    "prayerEvidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+    "verification": {
+      "official_channel_confirmed": true,
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Reviewed thumbnail shows Ahmed leading congregation; native/generated captions support prayer markers where available.",
+      "coverage_status": "target_first_and_final_ayah_seen_in_native_or_generated_captions",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "no_alternate_label_detected_not_independently_audio_audited"
+    },
+    "boundaryVerified": "Arabic native/generated captions plus local audio silence measurement. Not independently listened to word-by-word.",
+    "startSeconds": 238,
+    "endSeconds": 290.2,
+    "path": "ahmed/112-CQag1Yu8KsQ-238-290_2.m4a",
+    "source": "https://www.youtube.com/watch?v=CQag1Yu8KsQ&t=238s",
+    "bytes": 829382,
+    "duration": 52.203,
+    "sourceStartSeconds": 238,
+    "sourceEndSeconds": 290.2,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 82,
+    "videoId": "4XD_7ntqjT4",
+    "youtubeUrl": "https://www.youtube.com/watch?v=4XD_7ntqjT4",
+    "durationSeconds": 267,
+    "title": "صلاة المغرب للشيخ / أحمد النفيس -سورة الانفطار-",
+    "prayerEvidence": "Publisher explicitly identifies Maghrib prayer at Muneef Al-Khudairi mosque, Salam block7; thumbnail shows imam and congregation. Native Arabic transcript includes all of Surah82, split over two rakahs with Fatiha.",
+    "start": 0,
+    "end": 267,
+    "completeness": "Nativecaptions include82:1 through82:19. Fatiha0–52 and141–188 between two portions. User allowsFatiha, retainentireclip.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/4XD_7ntqjT4.json",
+    "hafsStatus": "No alternateqiraat label; nativecaptionsconsistentwithHafs target text, not specialistreadingcertification.",
+    "reciter": "ahmed",
+    "boundaryVerified": "Nativecaptions include82:1 through82:19. Fatiha0–52 and141–188 between two portions. User allowsFatiha, retainentireclip.",
+    "path": "ahmed/082-4XD_7ntqjT4.m4a",
+    "source": "https://www.youtube.com/watch?v=4XD_7ntqjT4",
+    "bytes": 4325763,
+    "duration": 267.424,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 267.424218,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 86,
+    "videoId": "_kFeQRHmAak",
+    "youtubeUrl": "https://www.youtube.com/watch?v=_kFeQRHmAak",
+    "durationSeconds": 86,
+    "title": "86 | تلاوة بديعة لسورة الطارق | أحمد النفيس 1440",
+    "prayerEvidence": "Thumbnail visibly shows Ahmed standing as imam before congregation. Native transcriptcomplete86:1–17.",
+    "start": 0,
+    "end": 86,
+    "completeness": "Firstayah0.84s; finalwordرويدا80.36s to83.36s.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/_kFeQRHmAak.json",
+    "hafsStatus": "No alternateqiraat label; no complete specialistreadingcertification.",
+    "reciter": "ahmed",
+    "boundaryVerified": "Firstayah0.84s; finalwordرويدا80.36s to83.36s.",
+    "path": "ahmed/086-_kFeQRHmAak.m4a",
+    "source": "https://www.youtube.com/watch?v=_kFeQRHmAak",
+    "bytes": 1386162,
+    "duration": 85.658,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 85.658413,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "surah": 88,
+    "videoId": "6b4wb-ugM50",
+    "youtubeUrl": "https://www.youtube.com/watch?v=6b4wb-ugM50",
+    "durationSeconds": 148,
+    "title": "88 | تلاوة عذبة أخاذة لسورة الغاشية | أحمد النفيس من تلاوات رمضان",
+    "prayerEvidence": "Thumbnail shows him leading congregation; description tags mosque @Masjidalyaqout. Native Arabic transcript complete88:1–26.",
+    "start": 0,
+    "end": 148,
+    "completeness": "Firstayah0.60s; finalwordحسابهم145.16s to148.16s.",
+    "metadataFile": "/tmp/hifdh-prayer-metadata/6b4wb-ugM50.json",
+    "hafsStatus": "No alternateqiraat label; no complete specialistreadingcertification.",
+    "reciter": "ahmed",
+    "boundaryVerified": "Firstayah0.60s; finalwordحسابهم145.16s to148.16s.",
+    "path": "ahmed/088-6b4wb-ugM50.m4a",
+    "source": "https://www.youtube.com/watch?v=6b4wb-ugM50",
+    "bytes": 2394072,
+    "duration": 147.981,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 147.980771,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 113,
+    "videoId": "Dnbf0IzN52E",
+    "title": "هل سمعتم بهذا الترتيل من قبل ؟ ترتيل الماهوري العراقي",
+    "startSeconds": 248.64,
+    "endSeconds": 272.9,
+    "prayerEvidence": "Official channel thumbnail personally inspected: Ahmad leading folded-hands salah with worshippers behind; captions contain three Fatiha/amin and takbir sequences around93/94 and112–114.",
+    "riwayahEvidence": "No alternate qiraat label. Public curated alnufaisqrn.com lists this exact video under Hafs; not independently audited phoneme-by-phoneme.",
+    "boundaryVerified": "Native Arabic captions contain full113:1–5.",
+    "boundaryMethod": "Native Arabic verse boundary plus local audio inter-verse silence -22dB/100ms:248.098844–249.190068 and272.36898–273.425896. Selected midpoint avoids cutting initialQul/finalhasad. No listening audit.",
+    "path": "ahmed/113-Dnbf0IzN52E-248_64-272_9.m4a",
+    "source": "https://www.youtube.com/watch?v=Dnbf0IzN52E&t=248s",
+    "bytes": 393248,
+    "duration": 24.264,
+    "sourceStartSeconds": 248.64,
+    "sourceEndSeconds": 272.9,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 114,
+    "videoId": "Dnbf0IzN52E",
+    "title": "هل سمعتم بهذا الترتيل من قبل ؟ ترتيل الماهوري العراقي",
+    "startSeconds": 272.9,
+    "endSeconds": 303.809887,
+    "prayerEvidence": "Same official prayer recording as113.",
+    "riwayahEvidence": "Same exact-video Hafs catalog evidence as113.",
+    "boundaryVerified": "Native Arabic captions contain full114:1–6.",
+    "boundaryMethod": "Native Arabic verse boundary plus local audio inter-verse silence272.36898–273.425896. End kept to original AAC duration303.809887 to retain finalwal-nas. No listening audit.",
+    "path": "ahmed/114-Dnbf0IzN52E-272_9-303_81.m4a",
+    "source": "https://www.youtube.com/watch?v=Dnbf0IzN52E&t=272s",
+    "bytes": 500684,
+    "duration": 30.909,
+    "sourceStartSeconds": 272.9,
+    "sourceEndSeconds": 303.809887,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 98,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 0,
+    "endSeconds": 92.28,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete8verses of surah98, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/098-pro2y6ypWmQ-0-92_28.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ",
+    "bytes": 1494221,
+    "duration": 92.299,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 92.28,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 99,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 92.28,
+    "endSeconds": 137.46,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete8verses of surah99, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/099-pro2y6ypWmQ-92_28-137_46.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=92s",
+    "bytes": 731520,
+    "duration": 45.183,
+    "sourceStartSeconds": 92.28,
+    "sourceEndSeconds": 137.46,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 100,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 137.46,
+    "endSeconds": 185.13,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete11verses of surah100, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/100-pro2y6ypWmQ-137_46-185_13.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=137s",
+    "bytes": 772099,
+    "duration": 47.672,
+    "sourceStartSeconds": 137.46,
+    "sourceEndSeconds": 185.13,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 103,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 282.82,
+    "endSeconds": 301.9,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete3verses of surah103, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/103-pro2y6ypWmQ-282_82-301_9.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=282s",
+    "bytes": 309509,
+    "duration": 19.086,
+    "sourceStartSeconds": 282.82,
+    "sourceEndSeconds": 301.9,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 104,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 301.9,
+    "endSeconds": 343.6,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete9verses of surah104, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/104-pro2y6ypWmQ-301_9-343_6.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=301s",
+    "bytes": 675523,
+    "duration": 41.709,
+    "sourceStartSeconds": 301.9,
+    "sourceEndSeconds": 343.6,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 105,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 343.6,
+    "endSeconds": 375.4,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete5verses of surah105, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/105-pro2y6ypWmQ-343_6-375_4.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=343s",
+    "bytes": 515749,
+    "duration": 31.82,
+    "sourceStartSeconds": 343.6,
+    "sourceEndSeconds": 375.4,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 106,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 375.4,
+    "endSeconds": 401.14,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete4verses of surah106, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/106-pro2y6ypWmQ-375_4-401_14.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=375s",
+    "bytes": 417464,
+    "duration": 25.748,
+    "sourceStartSeconds": 375.4,
+    "sourceEndSeconds": 401.14,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 107,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 401.14,
+    "endSeconds": 437.98,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete7verses of surah107, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/107-pro2y6ypWmQ-401_14-437_98.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=401s",
+    "bytes": 596899,
+    "duration": 36.858,
+    "sourceStartSeconds": 401.14,
+    "sourceEndSeconds": 437.98,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 108,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 437.98,
+    "endSeconds": 454.1,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete3verses of surah108, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/108-pro2y6ypWmQ-437_98-454_1.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=437s",
+    "bytes": 262161,
+    "duration": 16.132,
+    "sourceStartSeconds": 437.98,
+    "sourceEndSeconds": 454.1,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 110,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 522.17,
+    "endSeconds": 547.72,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete3verses of surah110, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/110-pro2y6ypWmQ-522_17-547_72.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=522s",
+    "bytes": 414708,
+    "duration": 25.566,
+    "sourceStartSeconds": 522.17,
+    "sourceEndSeconds": 547.72,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 111,
+    "videoId": "pro2y6ypWmQ",
+    "title": "فجريّة إبداعية تلاوة من سورة البينة إلى الناس بصوت الشيخ أحمد النفيس 15-7-1446 هـ",
+    "startSeconds": 547.72,
+    "endSeconds": 575.48,
+    "prayerEvidence": "ActualYouTube storyboardgrids0/10/14 manuallyinspected: realmosquecamerafootage showingimam inmihrab with congregationalrows prayingbehind, visible changingbodypositions acrossframes atstart,~445–490s,and~623–653s. Notstaticgenericmushafgraphic. PublisherexplicitFajrtitle15Rajab1446 (15Jan2025); nativeArabic includesFatiha/amin between108and109.",
+    "riwayahEvidence": "No alternate-qiraat label; native Arabic follows ordinaryHafs wording, including unhamzated al-bariyyah in98. Independent fullphonetic Hafs audit notperformed.",
+    "boundaryVerified": "NativeArabic captions contain the complete5verses of surah111, checked openingandclosing and internal shortverse sequence.",
+    "boundaryMethod": "NativeArabic verse transitions aligned to localAAC silence(-25/-30dB,100ms). Cuts preserve complete verse phrase and nextchapter opening. Whisperedbasmalahs arequiet andincluded wherepossible; timestamps are acousticallyrefined, nothuman-listening-audited.",
+    "path": "ahmed/111-pro2y6ypWmQ-547_72-575_48.m4a",
+    "source": "https://www.youtube.com/watch?v=pro2y6ypWmQ&t=547s",
+    "bytes": 450020,
+    "duration": 27.764,
+    "sourceStartSeconds": 547.72,
+    "sourceEndSeconds": 575.48,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 91,
+    "videoId": "bGOgXm1oCQ8",
+    "title": "91 | تلاوة بديعة لسورة الشمس 🌞 | أحمد النفيس رمضان 1442",
+    "prayerEvidence": "Actual YouTube video storyboard shows mosque/congregation and moving camera framing; file /tmp/hifdh-storyboard-bGOgXm1oCQ8.jpg.",
+    "verification": {
+      "official_channel_confirmed": false,
+      "publisher": "وائل نصيرات (fan/curator)",
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Actual YouTube video storyboard shows mosque/congregation and moving camera framing; file /tmp/hifdh-storyboard-bGOgXm1oCQ8.jpg.",
+      "coverage_status": "native_captions_contain_all15_ayahs_and_first_final_boundaries",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "No alternate label; nativecaption91:15 reads ولا يخاف عقباها consistent with Hafs. Not independent audio qiraat audit."
+    },
+    "boundaryVerified": "Full target first/final and all15ayahs in nativecaptions.",
+    "startSeconds": 0,
+    "endSeconds": 74,
+    "path": "ahmed/091-bGOgXm1oCQ8.m4a",
+    "source": "https://www.youtube.com/watch?v=bGOgXm1oCQ8",
+    "bytes": 1199905,
+    "duration": 74.141,
+    "sourceStartSeconds": 0,
+    "sourceEndSeconds": 74,
+    "encoding": "Original AAC audio (no re-encoding)"
+  },
+  {
+    "reciter": "ahmed",
+    "surah": 85,
+    "videoId": "yJR4aRo2d50",
+    "title": "أحمد النفيس | سورتي الانشقاق و البروج",
+    "prayerEvidence": "Actual YouTube video storyboard shows Ahmed leading congregation in mosque; file /tmp/hifdh-storyboard-yJR4aRo2d50-4.jpg. Generated captions show separateFatiha beforeeachsurah.",
+    "verification": {
+      "official_channel_confirmed": false,
+      "publisher": "استَقِم",
+      "prayer_status": "verified_prayer",
+      "prayer_evidence": "Actual YouTube video storyboard shows Ahmed leading congregation in mosque; file /tmp/hifdh-storyboard-yJR4aRo2d50-4.jpg. Generated captions show separateFatiha beforeeachsurah.",
+      "coverage_status": "publisher_titles_full84_and85_middle85_ayahs_confirmed_first_and_final85_words_unresolved_in_poor_ASR",
+      "coverage_inference": "Full85 inferred from publisher title, approximately142s continuous target interval, ordered85:2–21, openingandendingaudio spans. This is not independent confirmation of everyayah or first/finalwords.",
+      "known_alternate_riwayah_label": false,
+      "riwayah_status": "No alternate label detected; not independent audio qiraat audit."
+    },
+    "boundaryVerified": "Split boundary verified by localaudio silence+ASRsecondFatiha; fullsurahboundaryinferredwithlimitabove.",
+    "startSeconds": 195.2,
+    "endSeconds": 380.180317,
+    "path": "ahmed/085-yJR4aRo2d50-195_2-380_18.m4a",
+    "source": "https://www.youtube.com/watch?v=yJR4aRo2d50&t=195s",
+    "bytes": 2992787,
+    "duration": 184.98,
+    "sourceStartSeconds": 195.2,
+    "sourceEndSeconds": 380.180317,
     "encoding": "Original AAC audio (no re-encoding)"
   }
 ]
