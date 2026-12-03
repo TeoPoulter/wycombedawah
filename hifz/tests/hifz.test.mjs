@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime } from '../model.mjs';
+import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches } from '../model.mjs';
 import { createAudioStore, downloadAudio, validateAudio } from '../storage.mjs';
 
 const catalogue = JSON.parse(await readFile(new URL('../catalogue.json', import.meta.url)));
@@ -22,9 +22,9 @@ test('exactly 114 complete surah entries with two distinct Hafs sources each', (
   for (const s of catalogue.surahs) {
     assert.ok(s.arabic && s.name && s.juz.length);
     assert.deepEqual(Object.keys(s.recordings).sort(), ['ahmed', 'yasser']);
-    assert.equal(new URL(s.recordings.ahmed.url).hostname, 'cdn.mp3quran.net');
-    assert.equal(new URL(s.recordings.yasser.url).hostname, 'audio.safwatulqurra.net');
-    assert.ok(decodeURI(s.recordings.yasser.url).includes('القديم'));
+    assert.ok(['raw.githubusercontent.com','cdn.mp3quran.net'].includes(new URL(s.recordings.ahmed.url).hostname));
+    assert.ok(['raw.githubusercontent.com','audio.safwatulqurra.net'].includes(new URL(s.recordings.yasser.url).hostname));
+    if (s.recordings.yasser.kind === 'prayer') assert.ok(s.recordings.yasser.videoId);
     for (const r of Object.values(s.recordings)) { assert.ok(r.bytes > 10000); assert.equal(new URL(r.url).protocol, 'https:'); }
   }
 });
@@ -53,6 +53,12 @@ test('initial selection is valid and resume cannot seek past a recording', () =>
   assert.equal(safeResume(31, 200), 31);
   assert.equal(safeResume(-3, 200), 0);
   assert.equal(formatTime(3671), '1:01:11');
+});
+test('replacing a default cannot silently reuse the old audio; personal files remain selected', () => {
+  assert.equal(savedRecordingMatches({kind:'default',source:'https://example.org/old.mp3'}, {url:'https://example.org/prayer.m4a'}), false);
+  assert.equal(savedRecordingMatches({kind:'default',source:'https://example.org/prayer.m4a'}, {url:'https://example.org/prayer.m4a'}), true);
+  assert.equal(savedRecordingMatches({kind:'custom',name:'My recording.mp3'}, {url:'https://example.org/prayer.m4a'}), true);
+  assert.equal(savedRecordingMatches({kind:'default',source:'old'}, null), false);
 });
 test('downloads validate complete audio and report progress', async () => {
   const body = fakeAudio(); let progress;

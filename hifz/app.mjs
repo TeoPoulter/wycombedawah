@@ -1,14 +1,14 @@
-import { filterSurahs, trackKey, formatTime, formatBytes, safeResume, initialSelection } from './model.mjs';
+import { filterSurahs, trackKey, formatTime, formatBytes, safeResume, initialSelection, savedRecordingMatches } from './model.mjs';
 import { createAudioStore, downloadAudio, validateAudio } from './storage.mjs';
 
 const $ = id => document.getElementById(id);
 const audio = $('audio');
 const store = createAudioStore();
 const prefsKey = 'wmc-hifz-preferences-v1';
-const positionsKey = 'wmc-hifz-positions-v1';
+const positionsKey = 'wmc-hifz-positions-prayer-v2';
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } };
 const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Playback works without preferences. */ } };
-let catalogue, state, saved = new Map(), savedOnly = false, selectionVersion = 0;
+let catalogue, state, saved = new Map(), outdated = new Map(), savedOnly = false, selectionVersion = 0;
 let objectURL, currentRecording, job, offlineReady = false, storageAvailable = true, customBusy = false;
 let lastPositionWrite = 0;
 const positions = read(positionsKey, {});
@@ -67,30 +67,28 @@ function renderList() {
 }
 
 function updateConnection() {
-  const offline = !navigator.onLine;
-  $('connection').textContent = offline ? 'Offline' : 'Online';
-  $('connection').classList.toggle('offline', offline);
   if (state) renderSave();
 }
 
 function renderSave() {
-  const key = currentKey(), meta = saved.get(key), source = defaultRecording();
+  const key = currentKey(), meta = saved.get(key), source = defaultRecording(), previous = outdated.get(key);
   const button = $('save');
   button.classList.toggle('is-saved', !!meta);
   icon(button, meta ? 'check' : 'save');
-  button.querySelector('span').textContent = meta ? 'Saved offline' : job ? `Saving ${job.name}…` : 'Save offline';
+  button.querySelector('span').textContent = meta ? 'Saved offline' : job ? `Saving ${job.name}…` : previous ? 'Update download' : 'Save offline';
   button.disabled = !!meta || !!job || customBusy || !source || !navigator.onLine || !storageAvailable;
   $('cancel-save').hidden = !job;
   $('download-progress').hidden = !job;
   $('audio-file').disabled = !!job || customBusy || !storageAvailable;
-  $('remove').hidden = !meta;
+  $('remove').hidden = !meta && !previous;
   $('remove').disabled = !!job || customBusy;
   $('remove').textContent = meta?.kind === 'custom' ? 'Restore default recording' : 'Remove download';
   $('save-note').textContent = meta ? `Available on this device · ${formatBytes(meta.bytes)}`
     : source ? `${source.bytes ? `${formatBytes(source.bytes)} · ` : ''}Save before your journey to listen without signal.`
     : 'Add your preferred recording below.';
-  const total = [...saved.values()].reduce((sum, item) => sum + item.bytes, 0);
-  $('storage-info').textContent = saved.size ? `${saved.size} recording${saved.size === 1 ? '' : 's'} · ${formatBytes(total)}` : 'No recordings saved yet.';
+  const all = [...saved.values(), ...outdated.values()];
+  const total = all.reduce((sum, item) => sum + item.bytes, 0);
+  $('storage-info').textContent = all.length ? `${all.length} recording${all.length === 1 ? '' : 's'} · ${formatBytes(total)}${outdated.size ? ` · ${outdated.size} awaiting replacement` : ''}` : 'No recordings saved yet.';
   $('custom-name').hidden = meta?.kind !== 'custom';
   $('custom-name').textContent = meta?.kind === 'custom' ? meta.name : '';
 }
@@ -98,16 +96,13 @@ function renderSave() {
 function renderSource() {
   const meta = saved.get(currentKey()), source = defaultRecording();
   if (meta?.kind === 'custom') {
-    $('recording-label').textContent = 'Your recording · saved on this device';
     $('source-description').textContent = `${meta.name}. Your own audio file; its reciter, surah and riwayah have not been independently checked.`;
     $('source-link').hidden = true;
   } else if (source) {
-    $('recording-label').textContent = source.label;
     $('source-description').textContent = source.description;
     $('source-link').href = source.source;
     $('source-link').hidden = false;
   } else {
-    $('recording-label').textContent = 'Choose your own recording below';
     $('source-description').textContent = 'No matching recording has been added yet.';
     $('source-link').hidden = true;
   }
@@ -128,20 +123,19 @@ async function selectRecording({ scroll = false } = {}) {
   $('play').disabled = true; $('seek').disabled = true; $('seek').value = 0;
   $('elapsed').textContent = '0:00'; $('duration').textContent = '—:—';
   const s = surah(), source = defaultRecording();
-  $('surah-label').textContent = `Surah ${s.number}`;
   $('surah-arabic').textContent = s.arabic;
   $('surah-name').textContent = s.name;
   $('surah-meta').textContent = `${s.ayahs} ayahs · Juz ${s.juz.map(j => j.juz).join(', ')}`;
   document.querySelectorAll('input[name=reciter]').forEach(input => { input.checked = input.value === state.reciter; });
   renderList(); renderSource(); renderSave(); status('');
   write(prefsKey, state);
-  document.title = `${s.name} · WMC Hifz`;
+  document.title = `${s.name} · WMC Hifdh`;
   if (scroll && matchMedia('(max-width: 680px)').matches) $('player-panel').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
   let stored;
   try { stored = storageAvailable ? await store.get(currentKey()) : null; }
   catch { storageAvailable = false; notice('Saved recordings cannot be accessed in this browser. You can still stream while connected.'); }
   if (version !== selectionVersion) return;
-  if (stored) {
+  if (stored && savedRecordingMatches(stored.meta, source)) {
     objectURL = URL.createObjectURL(stored.blob);
     currentRecording = { url: objectURL, offline: true, key: currentKey() };
   } else {
@@ -156,7 +150,7 @@ async function selectRecording({ scroll = false } = {}) {
   if (!navigator.onLine && !currentRecording.offline) status('This recording is not saved on this device. Connect to the internet to listen or save it.');
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({ title: s.name, artist: catalogue.reciters[state.reciter].name,
-      album: 'WMC Hifz', artwork: [{ src: new URL('../wmc/wmc-logo.png', location.href).href, sizes: '2000x2000', type: 'image/png' }] });
+      album: 'WMC Hifdh', artwork: [{ src: new URL('../wmc/wmc-logo.png', location.href).href, sizes: '2000x2000', type: 'image/png' }] });
   }
 }
 
@@ -189,7 +183,14 @@ function savingError(error) {
   return error.message || 'The recording could not be saved.';
 }
 async function refreshSaved() {
-  saved = await store.list(); renderList(); renderSave(); renderSource();
+  const entries = await store.list();
+  saved = new Map(); outdated = new Map();
+  for (const [key, meta] of entries) {
+    const [reciter, number] = key.split('-');
+    const source = catalogue.surahs.find(s => s.number === Number(number))?.recordings[reciter];
+    (savedRecordingMatches(meta, source) ? saved : outdated).set(key, meta);
+  }
+  renderList(); renderSave(); renderSource();
 }
 async function ensureOffline() {
   if (!offlineReady && !await offlineSetup) throw new Error('Offline setup is not ready. Reconnect and reload the page, then try again.');
@@ -310,7 +311,7 @@ async function init() {
     for (let juz = 1; juz <= 30; juz++) {
       const option = document.createElement('option'); option.value = juz; option.textContent = `Juz ${juz}`; $('juz-filter').append(option);
     }
-    try { saved = await store.list(); } catch { storageAvailable = false; }
+    try { await refreshSaved(); } catch { storageAvailable = false; }
     audio.loop = true;
     await selectRecording(); updateConnection();
     const active = $('surah-list').querySelector('[aria-current=true]');

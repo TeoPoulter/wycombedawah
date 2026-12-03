@@ -15,6 +15,9 @@ export function filterSurahs(surahs, { query = '', juz = '', savedOnly = false, 
 }
 
 export function trackKey(reciter, surah) { return `${reciter}-${Number(surah)}`; }
+export function savedRecordingMatches(meta, recording) {
+  return !!meta && (meta.kind === 'custom' || (meta.kind === 'default' && !!recording?.url && meta.source === recording.url));
+}
 export function formatTime(seconds) {
   if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
   const total = Math.floor(seconds), h = Math.floor(total / 3600), m = Math.floor(total / 60) % 60, s = total % 60;

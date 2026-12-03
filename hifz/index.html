@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#0b1113">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="A personal Qur’an listening library for hifz. Choose a surah, repeat your recitation, and save recordings for offline listening.">
+  <meta name="description" content="A personal Qur’an listening library for hifdh. Choose a surah, repeat your recitation, and save recordings for offline listening.">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <title>WMC · Hifz</title>
+  <title>WMC · Hifdh</title>
   <link rel="icon" href="../wmc/wmc-logo.png">
   <link rel="apple-touch-icon" href="../wmc/wmc-logo.png">
   <link rel="manifest" href="manifest.webmanifest">
@@ -36,8 +36,7 @@
 
     <main>
       <div class="intro">
-        <div><p class="eyebrow">Qur’an · Hafs ‘an ‘Asim</p><h1>Hifz<span>.</span></h1></div>
-        <p class="intro-note">Your recitation, on repeat.</p>
+        <h1>Hifdh<span>.</span></h1>
       </div>
       <div id="app-notice" class="notice" role="status" hidden></div>
       <div class="workspace">
@@ -56,9 +55,7 @@
 
         <section class="listening" aria-label="Recitation player" id="player-panel">
           <div class="player-card">
-            <div class="player-topline"><span id="surah-label">Surah 46</span><span id="connection" class="connection">Online</span></div>
             <div class="surah-display">
-              <span class="surah-ornament" aria-hidden="true"><svg><use href="#i-book"/></svg></span>
               <h2 id="surah-arabic" lang="ar" dir="rtl">الأحقاف</h2>
               <p id="surah-name">Al-Ahqaf</p>
               <p class="surah-meta" id="surah-meta">35 ayahs · Juz 26</p>
@@ -67,7 +64,6 @@
               <label class="reciter"><input type="radio" name="reciter" value="ahmed" checked><span><b>Ahmed Al Nufais</b><span lang="ar" dir="rtl">أحمد النفيس</span></span></label>
               <label class="reciter"><input type="radio" name="reciter" value="yasser"><span><b>Yasser Al Dosari</b><span lang="ar" dir="rtl">ياسر الدوسري</span></span></label>
             </fieldset>
-            <p class="recording-label" id="recording-label">Loading recording…</p>
 
             <div class="transport">
               <input id="seek" class="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Playback position" disabled>
@@ -93,7 +89,7 @@
               <div class="source-row"><h3>Current recording</h3><p id="source-description"></p><a id="source-link" target="_blank" rel="noopener noreferrer">View source</a></div>
               <div><h3>Use your own recording</h3><p>Choose your preferred Hafs audio file for this surah and reciter. It stays on this device.</p><label class="file-button" for="audio-file">Choose audio file</label><input type="file" id="audio-file" accept="audio/*,.mp3,.m4a,.ogg,.wav,.flac,.aac,.webm" class="sr-only"><p id="custom-name" class="file-name" hidden></p></div>
               <div class="storage-row"><div><h3>Saved on this device</h3><p id="storage-info">No recordings saved yet.</p></div><button id="remove" class="text-button" hidden>Remove this recording</button></div>
-              <p class="storage-help">Downloads are stored in this browser. Keep using the same browser or Home Screen app, and don’t clear its website data. On iPhone, use Safari’s Share menu to add Hifz to your Home Screen.</p>
+              <p class="storage-help">Downloads are stored in this browser. Keep using the same browser or Home Screen app, and don’t clear its website data. On iPhone, use Safari’s Share menu to add Hifdh to your Home Screen.</p>
             </div>
           </details>
         </section>
