@@ -13,26 +13,54 @@ main{flex:1;display:grid;align-content:center;padding-block:clamp(35px,6vw,88px)
 .archive{margin-top:34px;border-top:1px solid var(--line);padding-top:16px}.archive>details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:650;list-style:none;padding:8px 0}.archive>details>summary:before{content:'▸';color:var(--mint);margin-right:2px}.archive>details[open]>summary:before{content:'▾'}.archive>details>summary span:first-child{flex:1}.archive-body{max-width:900px;padding:8px 0 0}.archive .small-actions,.wave-editor .small-actions,#phraseDetails .small-actions{gap:8px 14px;display:flex;flex-wrap:wrap;margin:10px 0}.archive #projectList{max-height:420px;overflow:auto}.project-row{display:flex;align-items:center;gap:6px 12px;border-top:1px solid var(--line);padding:11px 0;flex-wrap:wrap}.project-info{flex:1;min-width:min(180px,100%);overflow-wrap:anywhere}.project-info strong,.project-info small{display:block}.project-info small{color:var(--muted)}.review-strip{margin:14px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--mint);font-size:.91rem}.review-strip button{font-size:.83rem}.wave-editor{margin:12px 0;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--inset)}#why{color:var(--gold);margin-bottom:8px}#waveBox{height:82px;position:relative;touch-action:pan-y}#waveCanvas{display:block;width:100%;height:100%;border-radius:6px}.handle{position:absolute;top:0;bottom:0;transform:translateX(-50%);width:23px;touch-action:none;padding:0;display:grid;align-content:start;font-size:11px;font-weight:bold;color:#d3ffed;text-shadow:0 1px 3px #000}.handle:after{content:'';position:absolute;top:18px;bottom:0;left:50%;width:2px;background:var(--mint)}.handle.end{color:var(--gold);align-content:end}.handle.end:after{top:0;bottom:18px;background:var(--gold)}.wave-times{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}#filterReview[aria-pressed=true]{color:var(--gold)}.archive .small-actions button,.wave-editor .small-actions button{min-height:38px}#queueStatus:not(:empty){padding:6px 0 10px}#splitStatus{overflow-wrap:anywhere}
 
 .desk-nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.desk-handover{margin:.8rem 0}.desk-handover summary{cursor:pointer;font-weight:600}.desk-handover p{margin:.5rem 0}@media(max-width:520px){.desk-nav{gap:.4rem;font-size:.8rem}.desk-nav a:last-child{display:none}}
+
+/* Editor layout */
+body{background:var(--page)}
+main.wrap{grid-template-columns:minmax(0,1fr)}
+main:has(#result:not([hidden])){padding-block:24px 40px;align-content:start}
+.bar{height:62px}
+.intro h1{font-family:inherit;font-size:clamp(2.1rem,4.4vw,3.65rem);font-weight:590;letter-spacing:-.055em;line-height:1.05}
+.example{transform:none;box-shadow:none}
+.result-head{align-items:center;margin-bottom:16px}
+.recording-title,.workspace>*,#editor,.sheet,.tabs{min-width:0}
+.recording-title{flex:1;overflow:hidden}
+#passage{font-family:inherit;font-size:clamp(1.25rem,2.2vw,1.85rem);font-weight:590;line-height:1.2;letter-spacing:-.035em}
+.recording-title .filename{margin:4px 0 0;line-height:1.45;font-size:.82rem}
+#sourceFile{display:block;unicode-bidi:plaintext;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:start}
+.result-head .secondary{flex:none}
+.stage{background:#090d0d;padding:0;height:auto;aspect-ratio:16/9;max-height:66svh}
+.stage canvas{width:100%;height:100%;object-fit:contain;max-height:66svh}
+.stage:has(canvas[data-orientation="vertical"]){height:min(63svh,620px);aspect-ratio:auto}
+.stage:has(canvas[data-orientation="square"]){height:min(60svh,540px);aspect-ratio:auto}
+.monitor,#editor{border-radius:10px}
+.tabs{gap:0;padding:0 9px;background:var(--panel)}
+.tabs button{border-radius:0;color:var(--muted);border-bottom:2px solid transparent}
+.tabs button[aria-selected="true"]{background:transparent;box-shadow:none;border-bottom-color:var(--mint);color:var(--ink)}
+.sheet{padding:18px}.sheet>.field:first-child{margin-top:0}
+#phraseHint:empty{display:none}.foot a{color:var(--muted);text-decoration:none}.foot a:hover{text-decoration:underline}
+@media(min-width:801px){.workspace{grid-template-columns:minmax(0,1fr) clamp(310px,31%,385px);gap:20px}}
+@media(max-width:800px){.workspace{grid-template-columns:minmax(0,1fr)}.work-left{position:static}.wrap{width:calc(100% - 32px)}.stage{min-height:0}.stage:has(canvas[data-orientation="vertical"]){height:min(52svh,480px)}}
+@media(max-width:500px){.wrap{width:calc(100% - 24px)}.result-head{gap:8px}.result-head .secondary{padding-inline:10px}.sheet{padding:15px}.bar{height:54px}.brand{font-size:1.05rem}.foot{gap:12px}}
 </style></head>
 <body>
 <header><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Āyah Captions</div><div class="desk-nav"><a class="by" href="https://ayah-captions-wycombe.teopoulter.chatgpt.site/?via=editor">Publishing workspace</a> <a class="by" href="https://wycombedawah.com/">Wycombe Dawah</a></div></div></header>
 <main class="wrap">
 <section id="home" class="home">
-<div class="intro"><h1>Your recitation,<br><em>captioned.</em></h1><p>Turn your recording into a video with Arabic and English captions that follow each āyah.</p>
+<div class="intro"><h1>Caption a recitation</h1><p>Choose a recording to identify the āyāt and time the Arabic and English subtitles.</p>
 <div id="drop"><button class="primary" id="choose"><span aria-hidden="true">↑</span> Choose recordings</button><span class="muted">or drop recordings here</span></div>
 <p class="small">MP3, M4A, WAV and other supported audio or video files. Your recording stays on this device. The recogniser downloads on first use.</p></div>
 <figure class="example"><div class="sample"><span class="sample-ref">Al-Fātiḥah · 1:2</span><span class="sample-ar" lang="ar" dir="rtl" id="exampleAr"></span><span class="sample-en" id="exampleEn"></span></div><figcaption><span>Caption preview</span><span class="wave" aria-hidden="true"></span><span>16:9</span></figcaption></figure>
 </section>
 <section id="busy" class="notice" hidden><p class="filename" id="jobFile"></p><h2 id="jobTitle">Opening recording</h2><progress id="progress" max="1"></progress><p id="jobDetail" role="status"></p><button class="secondary" id="cancel">Cancel</button></section>
 <section id="result" hidden>
-<div class="result-head"><div><p class="filename" id="sourceFile"></p><h2 id="passage"></h2></div><button class="secondary" id="another">New recording</button></div>
+<div class="result-head"><div class="recording-title"><h2 id="passage"></h2><p class="filename"><bdi dir="auto" id="sourceFile"></bdi></p></div><button class="secondary" id="another">New recording</button></div>
 <div class="workspace"><div class="work-left">
 <div class="monitor"><div class="stage"><canvas id="preview" width="1280" height="720" aria-label="Caption preview"></canvas></div><div class="transport" id="player"><button class="play" id="play" aria-label="Play recording"><span aria-hidden="true" class="play-icon"></span></button><span class="time" id="elapsed">0:00</span><input id="seek" class="rail" type="range" min="0" max="1" step=".01" value="0" aria-label="Recording position"><span class="time" id="total">0:00</span></div></div>
 <p id="accessibleCaption" class="sr"></p><audio id="audio" preload="metadata" playsinline hidden></audio>
 <div class="review-strip"><span id="reviewSummary"></span><button id="reviewNext" class="secondary" hidden>Review moments</button></div><div class="export-row"><button id="export" class="primary">Download video</button><button id="subs" class="secondary">Download subtitles</button></div><details class="desk-handover"><summary>Studio handover</summary><p class="small">Send the project name and subtitle text to your publishing workspace for review. Your recording stays here. To render a checked version, import its reviewed SRT.</p><div class="export-row"><button type="button" id="toDesk" class="secondary">Send subtitles to workspace</button><button type="button" id="reviewFileButton" class="secondary">Apply reviewed SRT</button></div><input hidden id="reviewFile" type="file" accept=".srt,application/x-subrip,text/plain"></details><p class="small" id="videoStatus" role="status"></p><a id="saveAgain" hidden>Save video file</a>
 </div><fieldset id="editor"><legend class="sr">Caption editor</legend>
 <div class="tabs" role="tablist" aria-label="Editor sections"><button type="button" role="tab" id="tab-text" aria-controls="panel-text" aria-selected="true">Text</button><button type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false">Design</button><button type="button" role="tab" id="tab-backdrop" aria-controls="panel-backdrop" aria-selected="false">Backdrop</button><button type="button" role="tab" id="tab-timing" aria-controls="panel-timing" aria-selected="false">Timing</button></div>
-<div class="sheet" role="tabpanel" aria-labelledby="tab-text" id="panel-text"><h3>Caption text</h3><div class="field"><span class="label">Caption length</span><div class="segments" data-setting="captionUnit" aria-label="Caption length"></div><p class="small" id="phraseHint"></p></div><div class="field"><span class="label">Language</span><div class="segments" data-setting="language" aria-label="Caption language"></div></div>
+<div class="sheet" role="tabpanel" aria-labelledby="tab-text" id="panel-text"><div class="field"><span class="label">Caption length</span><div class="segments" data-setting="captionUnit" aria-label="Caption length"></div><p class="small" id="phraseHint"></p></div><div class="field"><span class="label">Language</span><div class="segments" data-setting="language" aria-label="Caption language"></div></div>
 <div class="field"><span class="label">Verse heading</span><div class="switchrow"><span id="label-name">Sūrah name</span><button id="showName" class="switch" role="switch" aria-labelledby="label-name"></button></div><div class="switchrow"><span id="label-number">Āyah number</span><button id="showNumber" class="switch" role="switch" aria-labelledby="label-number"></button></div></div>
 <p class="source-note" id="translationNote">English translation by M. M. Pickthall.</p></div>
 <div class="sheet" role="tabpanel" aria-labelledby="tab-design" id="panel-design" hidden><h3>Video design</h3>
@@ -55,7 +83,7 @@ main{flex:1;display:grid;align-content:center;padding-block:clamp(35px,6vw,88px)
 <section class="archive" aria-labelledby="archiveTitle"><details id="archivePanel"><summary><span id="archiveTitle">Recording projects</span><span id="projectCount" class="small"></span></summary><div class="archive-body"><p class="small">Recordings, edits and finished videos are saved in this browser. Add a folder to caption recordings in sequence.</p><div class="small-actions"><button id="addFiles" class="secondary">Add recordings</button><button id="addFolder" class="secondary">Add folder</button><button id="bulkLook" class="linkbtn">Apply saved look to all</button></div><div class="small-actions"><button id="runQueue" class="primary">Caption queued</button><button id="batchExport" class="secondary">Export reviewed videos</button><button id="filterReview" class="linkbtn" aria-pressed="false">Needs review only</button></div><p class="small" id="queueStatus" role="status"></p><div id="projectList"></div><button id="moreProjects" class="linkbtn" hidden>Show more</button></div></details></section><input id="folder" type="file" webkitdirectory multiple hidden>
 <input id="file" multiple type="file" accept="audio/*,video/*,.mp3,.wav,.m4a,.mp4,.ogg,.opus,.aac,.flac,.webm,.mov,.aiff" hidden></main>
 <div id="picker" hidden><div class="pick-card" role="dialog" aria-modal="true" aria-labelledby="pickTitle"><div class="pick-head"><h3 id="pickTitle"></h3><button class="secondary" id="closePick">Close</button></div><input id="pickSearch" type="search" aria-label="Filter choices" placeholder="Search"><div id="pickList" class="pick-list"></div></div></div>
-<footer><div class="wrap foot"><span>Āyah Captions</span><details><summary>Text &amp; recognition</summary><p>Arabic from <a href="https://github.com/quran/quran-ios">Quran for iOS</a>. English by <a href="https://tanzil.net/trans/en.pickthall">M. M. Pickthall</a>. Recognition by <a href="https://tilawa.dev/">Tilawa</a>. Dunes photo by the <a href="https://npgallery.nps.gov/AssetDetail/fc947575-155d-451f-67bd-cd7fbd10c9ce">National Park Service</a>. Dusk photo by <a href="https://commons.wikimedia.org/wiki/File:Sunset_in_Joshua_Tree_(49960659632).jpg">Alessandra Puig-Santana / NPS</a>. Captions use the Ḥafṣ reading and show the whole āyah by default. Phrase mode uses matched word timings and paired Arabic and English text.</p></details></div></footer>
+<footer><div class="wrap foot"><span>Āyah Captions</span><a href="https://ayah-captions-wycombe.teopoulter.chatgpt.site/licence#notices">Licence information</a></div></footer>
 <script id="verse-data" type="application/octet-stream">
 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
@@ -481,6 +509,7 @@ cues=rows.filter(c => QURAN[c.s-1]?.verses[c.a-1] && c.end>c.start);
 if (!cues.length) {fail('No clear passage match. Try a longer excerpt with a single reciter and little background speech.');return;}
 originalCues=cues.map(c=>({...c}));durationSeconds=duration;
 $('sourceFile').textContent=currentFile.name;
+$('sourceFile').title=currentFile.name;
 $('editStatus').textContent='';$('editor').disabled=false;
 refreshEditor();
 const format=supportedVideo();
@@ -549,9 +578,38 @@ if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream)return '';
 return ['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t))||'';
 }
 function lines(ctx,text,width){
-const out=[];let line='';
-for(const word of text.split(/\s+/)){const next=line?line+' '+word:word;if(line && ctx.measureText(next).width>width){out.push(line);line=word;}else line=next;}
-if(line)out.push(line);return out;
+const rows=[];let line='';
+for(const word of text.trim().split(/\s+/u)){
+const next=line?line+' '+word:word;
+if(line && ctx.measureText(next).width>width && !/^[\p{M}\u06d6-\u06ed]+$/u.test(word)){
+rows.push(line);line=word;
+}else line=next;
+}
+if(line)rows.push(line);
+return rows;
+}
+// Keep the same number of lines and move whole words only. This avoids a short
+// final line without breaking a joined Arabic word or detaching an āyah mark.
+function balanceLines(ctx,rows,limit){
+for(let pass=0;pass<rows.length;pass++){
+let improved=false;
+for(let i=rows.length-1;i>0;i--){
+let left=rows[i-1],right=rows[i];
+let difference=Math.abs(ctx.measureText(left).width-ctx.measureText(right).width);
+for(;;){
+const cut=left.lastIndexOf(' ');
+if(cut<1)break;
+const word=left.slice(cut+1);
+if(/^[\p{M}\u06d6-\u06ed]+$/u.test(word))break;
+const a=left.slice(0,cut), b=word+' '+right, bw=ctx.measureText(b).width;
+const next=Math.abs(ctx.measureText(a).width-bw);
+if(bw>limit||next>=difference)break;
+left=a;right=b;difference=next;improved=true;
+}
+rows[i-1]=left;rows[i]=right;
+}
+if(!improved)break;
+}
 }
 const layers=new WeakMap();
 function draw(ctx,c,config,alpha=1){
@@ -567,7 +625,7 @@ ctx.globalAlpha=alpha;ctx.drawImage(cached.layer,0,0);ctx.globalAlpha=1;
 }
 function renderText(ctx,c,config){
 const {width,height}=ctx.canvas,v=info(c),ref=heading(v,config),base=Math.min(width,height);
-const refSize=Math.max(11,Math.round(base*.031)),refH=ref?refSize*2:0;
+const refSize=Math.max(11,Math.round(base*.027)),refH=ref?refSize*2.25:0;
 const framed=config.frameStyle&&config.frameStyle!=='off';
 const metrics=framed?frameMetrics(config,width,height):null;
 const inner=framed?metrics.inset+Math.max(metrics.gap+metrics.weight,metrics.base*.024):0;
@@ -575,16 +633,21 @@ const plate=config.panelOpacity>0?base*.02:0;
 const side=Math.max(width*.055,inner+plate),vertical=Math.max(height*.045,inner+plate);
 const textWidth=width-2*side,availableHeight=height-2*vertical;
 const arVisible=config.language!=='english',enVisible=config.language!=='arabic';
+const wide=width>height;
+const arWidth=Math.min(textWidth,width*(wide?.82:.88));
+const enWidth=Math.min(textWidth,width*(wide?.76:.86));
 let layout;
-for(let size=Math.round(base*.092*Number(config.size));size>=3;size--){
-const enSize=Math.max(3,Math.round(size*(arVisible?.55:.72)));
+for(let size=Math.round(base*.082*Number(config.size));size>=3;size--){
+const enSize=Math.max(3,Math.round(size*(arVisible?.51:.76)));
 const arFont=size+'px "Geeza Pro","Traditional Arabic","Noto Naskh Arabic",serif',enFont=enSize+'px '+config.font;
-ctx.font=arFont;ctx.direction='rtl';const a=arVisible?lines(ctx,v.ar,Math.min(width*.87,textWidth)):[];
-ctx.font=enFont;ctx.direction='ltr';const e=enVisible?lines(ctx,v.en,Math.min(width*.85,textWidth)):[];
-const gap=a.length&&e.length?base*.021:0,total=refH+a.length*size*1.65+gap+e.length*enSize*1.42;
+ctx.font=arFont;ctx.direction='rtl';const a=arVisible?lines(ctx,v.ar,arWidth):[];
+ctx.font=enFont;ctx.direction='ltr';const e=enVisible?lines(ctx,v.en,enWidth):[];
+const gap=a.length&&e.length?base*.032:0,total=refH+a.length*size*1.65+gap+e.length*enSize*1.42;
 layout={a,e,size,enSize,arFont,enFont,total,gap};if(total<=Math.min(height*.89,availableHeight))break;
 }
 const {a,e,size,enSize,arFont,enFont,total,gap}=layout;
+ctx.font=arFont;ctx.direction='rtl';balanceLines(ctx,a,arWidth);
+ctx.font=enFont;ctx.direction='ltr';balanceLines(ctx,e,enWidth);
 const factor={middle:.5,top:.2,bottom:.8}[config.position];
 let y=vertical+Math.max(0,availableHeight-total)*factor;
 if(plate){
@@ -943,7 +1006,7 @@ size:[['0.8','Small'],['1','Medium'],['1.25','Large']],
 position:[['top','Upper'],['middle','Centre'],['bottom','Lower']],
 font:[['Georgia, serif','Serif'],['Arial, sans-serif','Sans serif']]
 };
-const defaults={...sceneDefaults,captionUnit:'verse',language:'both',shape:'landscape',size:'1',position:'middle',font:'Georgia, serif',arabicColour:'#ffffff',englishColour:'#e3e3df',background:'#000000',showName:true,showNumber:true,fadeIn:.25,fadeOut:.25,ratioW:16,ratioH:9};
+const defaults={...sceneDefaults,captionUnit:'verse',language:'both',shape:'landscape',size:'1',position:'middle',font:'Arial, sans-serif',arabicColour:'#ffffff',englishColour:'#e3e3df',background:'#000000',showName:true,showNumber:true,fadeIn:.25,fadeOut:.25,ratioW:16,ratioH:9};
 const colourLabels={arabicColour:'Arabic',englishColour:'English',background:'Backdrop'};
 const colourSwatches={'White':'#ffffff','Ivory':'#e3e3df','Mint':'#a5e8d0','Gold':'#e4c88a','Rose':'#e8b5bd','Slate':'#324546','Ink':'#0d1819','Black':'#000000'};
 let style={...defaults}, colourTarget='arabicColour', originalCues=[], durationSeconds=0, selected=0, selectedSurah=1, adding=false;
@@ -987,7 +1050,9 @@ invalidateDownload();syncDesign();saveChanges();refreshPhraseHint();
 cancelAnimationFrame(designFrame);designFrame=requestAnimationFrame(refreshPreview);
 }
 function refreshPreview(){
-const [w,h]=dimensions(style);if(preview.width!==w||preview.height!==h){preview.width=w;preview.height=h;}
+const [w,h]=dimensions(style);
+preview.dataset.orientation=w===h?'square':w<h?'vertical':'wide';
+if(preview.width!==w||preview.height!==h){preview.width=w;preview.height=h;}
 lastCue=undefined;paint();
 }
 function useTab(key,focus=false){
@@ -1187,7 +1252,7 @@ $('seek').addEventListener('input',stopLoop);
 function refreshPhraseHint(){
 if(!$('phraseHint')||!durationSeconds)return;
 const count=cues.filter(c=>splitCue(c,{...style,captionUnit:'phrases'}).length>1).length;
-$('phraseHint').textContent=style.captionUnit==='phrases'?count+' of '+cues.length+' captions have phrase breaks. Add paired breaks under Timing.':'Display the complete Arabic and translation for each āyah.';
+$('phraseHint').textContent=style.captionUnit==='phrases'?count+' of '+cues.length+' captions have phrase breaks. Add paired breaks under Timing.':'';
 }
 function refreshReview(){
 if(!cues.length)return;
