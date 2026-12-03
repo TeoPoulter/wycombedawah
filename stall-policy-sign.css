@@ -18,3 +18,52 @@
  .policy-body *,.title-band *{color:#161016!important}
  .policy-sign{break-inside:avoid}.policy-sign input:not([type=checkbox]){background:white!important;border-color:#555!important}
 }
+
+.policy-sign .sign-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.policy-sign .policy-action {
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  padding: .7rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: .5rem;
+  background: var(--ivory, #faf4ed);
+  color: #301724;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.policy-sign .policy-action.secondary {
+  background: transparent;
+  border-color: #d3b8cf;
+  color: var(--ivory, #faf4ed);
+}
+.policy-sign .policy-action:focus-visible {
+  outline: 3px solid #e7bbde;
+  outline-offset: 3px;
+}
+.policy-sign [hidden], .print-acknowledgement { display: none; }
+.sign-actions:has(> :only-child[hidden]), .sign-status:empty { display: none; }
+#signed-actions { margin-top: 1.5rem; }
+#signed-heading { margin: 0; }
+.share-guidance { margin-block: .5rem 1rem; }
+@media (max-width: 560px) {
+  .policy-sign .policy-action { width: 100%; }
+  .sign-fields, .policy-sign label { min-width: 0; }
+}
+@media print {
+  .policy-sign:has(#signed-actions:not([hidden])) form,
+  .share-guidance, .sign-status, .policy-sign .sign-actions { display: none !important; }
+  .print-acknowledgement { display: block; overflow-wrap: anywhere; }
+  .print-acknowledgement dt { font-weight: bold; }
+  .print-acknowledgement dd { margin: 0 0 .5rem; }
+}
