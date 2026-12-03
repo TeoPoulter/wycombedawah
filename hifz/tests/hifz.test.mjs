@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex } from '../model.mjs';
+import { filterSurahs, normalise, trackKey, safeResume, initialSelection, formatTime, savedRecordingMatches, normalisePlaylist, groupByJuz, nextQueueIndex, enabledReciters, normaliseEntry, resolveRecording, recordingOptions, recordingForJuz } from '../model.mjs';
 import { createAudioStore, downloadAudio, validateAudio } from '../storage.mjs';
 
 const catalogue = JSON.parse(await readFile(new URL('../catalogue.json', import.meta.url)));
@@ -21,9 +21,9 @@ test('114 surahs retain both reciter slots; installed defaults are sourced praye
   assert.equal(catalogue.surahs.reduce((n, s) => n + s.ayahs, 0), 6236);
   for (const s of catalogue.surahs) {
     assert.ok(s.arabic && s.name && s.juz.length);
-    assert.deepEqual(Object.keys(s.recordings).sort(), ['ahmed', 'yasser']);
+    assert.deepEqual(Object.keys(s.recordings).sort(), ['ahmed', 'husary', 'yasser', 'zubayr']);
     assert.ok(s.recordings.yasser, `Yasser missing for ${s.number}`);
-    for (const r of Object.values(s.recordings)) {
+    for (const r of [s.recordings.ahmed,s.recordings.yasser]) {
       if (r === null) continue;
       assert.equal(new URL(r.url).hostname, 'raw.githubusercontent.com');
       assert.equal(r.kind, 'prayer');
@@ -36,14 +36,14 @@ test('114 surahs retain both reciter slots; installed defaults are sourced praye
 });
 test('unavailable sources are explicit and no studio fallback remains', async () => {
   const audit = JSON.parse(await readFile(new URL('../source-audit.json', import.meta.url)));
-  const installed = catalogue.surahs.flatMap(s => Object.values(s.recordings)).filter(Boolean);
+  const installed = catalogue.surahs.flatMap(s => [s.recordings.ahmed,s.recordings.yasser]).filter(Boolean);
   assert.equal(audit.recordings.length, installed.length);
   assert.equal(installed.length + audit.unavailable.length, 228);
   for (const entry of audit.unavailable) {
     assert.equal(catalogue.surahs[entry.surah - 1].recordings[entry.reciter], null);
   }
   assert.ok(installed.length >= 225);
-  assert.doesNotMatch(JSON.stringify(catalogue), /cdn\.mp3quran|audio\.safwatulqurra/);
+  assert.doesNotMatch(JSON.stringify(installed), /cdn\.mp3quran|audio\.safwatulqurra/);
 });
 test('juz intersections cover every ayah once, including partial surahs', () => {
   for (const s of catalogue.surahs) {
@@ -157,4 +157,54 @@ test('playlist playback advances, wraps only with repeat, and handles empty or s
   assert.equal(nextQueueIndex(0, 1, true), 0);
   assert.equal(nextQueueIndex(0, 1, false), -1);
   assert.equal(nextQueueIndex(0, 0, true), -1);
+});
+
+
+test('optional reciters are supported without changing first-visit defaults', () => {
+  assert.deepEqual(enabledReciters(null,catalogue.reciters),['ahmed','yasser']);
+  assert.deepEqual(enabledReciters([],catalogue.reciters),['ahmed','yasser']);
+  assert.deepEqual(enabledReciters(['husary','invalid'],catalogue.reciters),['husary']);
+  assert.deepEqual(initialSelection({surah:36,reciter:'husary'},catalogue.surahs,['husary']),{surah:36,reciter:'husary'});
+  assert.deepEqual(normalisePlaylist([{surah:36,reciter:'husary'}],catalogue.surahs),[{surah:36,reciter:'husary'}]);
+  assert.equal(filterSurahs(catalogue.surahs,{savedOnly:true,saved:new Set(['husary-36'])})[0].number,36);
+});
+test('Husary is the complete Hafs murattal set, never a different riwayah', () => {
+  for(const s of catalogue.surahs) {
+    const r=s.recordings.husary;
+    assert.match(r.url,/mahmoud-husary\/r1\/\d{3}\.mp3$/);
+    assert.equal(r.kind,'murattal');assert.equal(r.riwayah,'Hafs an Asim');assert.ok(r.bytes>100000);
+  }
+});
+test('different excerpts keep independent playlist and offline identities', () => {
+  const fixture=[{number:36,recordings:{zubayr:[{id:'a',url:'first'},{id:'b',url:'second'}]}}];
+  assert.deepEqual(normaliseEntry({surah:36,reciter:'zubayr'},fixture),{surah:36,reciter:'zubayr',recording:'a'});
+  const entries=normalisePlaylist([{surah:36,reciter:'zubayr',recording:'a'},{surah:36,reciter:'zubayr',recording:'b'},{surah:36,reciter:'zubayr',recording:'bad'}],fixture);
+  assert.equal(entries.length,2);
+  assert.equal(resolveRecording(fixture[0],entries[1]).url,'second');
+  assert.equal(resolveRecording(fixture[0],{reciter:'zubayr',recording:'bad'}),null);
+  assert.notEqual(trackKey('zubayr',36,'a'),trackKey('zubayr',36,'b'));
+  assert.equal(recordingOptions(fixture[0],'husary').length,0);
+});
+
+
+test('juz selection excludes unrelated excerpts and chooses the widest available coverage', () => {
+  const s={ayahs:100,recordings:{zubayr:[{id:'earlier',startAyah:1,endAyah:20},{id:'partial',startAyah:60,endAyah:70},{id:'widest',startAyah:50,endAyah:100}]}};
+  assert.equal(recordingForJuz(s,'zubayr',{start_ayah:60,end_ayah:100}).id,'widest');
+  assert.equal(recordingForJuz(s,'zubayr',{start_ayah:21,end_ayah:49}),null);
+});
+
+test('Zubayr recordings have valid ranges, distinct files and traceable source intervals', async () => {
+  const audit=JSON.parse(await readFile(new URL('../zubayr-sources.json',import.meta.url)));
+  const ids=new Set(); let count=0;
+  for(const s of catalogue.surahs) for(const r of s.recordings.zubayr) {
+    count++; const key=trackKey('zubayr',s.number,r.id);
+    assert.ok(!ids.has(key));ids.add(key);
+    assert.ok(r.startAyah>=1 && r.endAyah<=s.ayahs && r.startAyah<=r.endAyah);
+    assert.ok(r.bytes>10000 && r.duration>5);
+    const source=audit.recordings.find(x=>x.id===r.id && x.surah===s.number);
+    assert.ok(source);assert.equal(source.bytes,r.bytes);
+    assert.ok(source.spans.every(([a,b])=>a>=0 && b>a));
+    assert.doesNotMatch(source.sourceLabel,/Ibn Katheer|Khalaf|Susi|Ibn Wardan|Riwayah Switch/i);
+  }
+  assert.equal(count,audit.recordings.length);
 });

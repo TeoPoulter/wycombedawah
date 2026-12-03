@@ -1,0 +1,1539 @@
+{
+  "recordings": [
+    {
+      "surah": 6,
+      "id": "f5b6392ceeef",
+      "sourceLabel": "Zubayr 7th Ramadan 1445 Surah Al An’am 36 - 73.m4a",
+      "sourceHash": "537c8eb5a573d57c5835649051599ea1500d3b016d88b62142986b1163d7eb76",
+      "spans": [
+        [
+          0,
+          925.845333
+        ]
+      ],
+      "startAyah": 36,
+      "endAyah": 73,
+      "rangeBasis": "original recording label",
+      "bytes": 7695705,
+      "duration": 925.801,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 75,
+      "id": "205ecc8afccc",
+      "sourceLabel": "Zubayr Surah Nuh - Surah Qiyamah 1 - 40.m4a",
+      "sourceHash": "2b29a946e7ea38234d527bf0f945b96936e4b14f07daa95fa52b0f6cb9107249",
+      "spans": [
+        [
+          293.3,
+          489.8
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 40,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 1638634,
+      "duration": 196.512,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 18,
+      "id": "bd0faa5919e2",
+      "sourceLabel": "Zubayr Surah Kahf 27 - 82.m4a",
+      "sourceHash": "65b0fcb8272c51031dc396ed4c0789aab1e9669758f793982f00524c88eacde7",
+      "spans": [
+        [
+          0,
+          861.333333
+        ]
+      ],
+      "startAyah": 27,
+      "endAyah": 82,
+      "rangeBasis": "original recording label",
+      "bytes": 7149676,
+      "duration": 861.289,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 52,
+      "id": "1c37994d7437",
+      "sourceLabel": "Zubayr Surah Tur 1 - 28.m4a",
+      "sourceHash": "acd3ad6f817ced5e71d7084b586215ffa5cf50b28714edc06edcf294507ece93",
+      "spans": [
+        [
+          0,
+          256.917333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 28,
+      "rangeBasis": "original recording label",
+      "bytes": 2135171,
+      "duration": 256.873,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 6,
+      "id": "a7914994ddeb",
+      "sourceLabel": "Zubayr 8th Ramadan 1445 Surah Al An’am 142 - 165.m4a",
+      "sourceHash": "22a340d9df53e4b35e57a430dac70fdcaca4e8b6e5605986a3ffc0778111b2fb",
+      "spans": [
+        [
+          0,
+          728.213333
+        ]
+      ],
+      "startAyah": 142,
+      "endAyah": 165,
+      "rangeBasis": "original recording label",
+      "bytes": 6068139,
+      "duration": 728.169,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 26,
+      "id": "a62ebd521a20",
+      "sourceLabel": "Zubayr 19th Ramadan 1445 Surah Ash-Shu’ara 105- 227.m4a",
+      "sourceHash": "b6a33ab822c5814e416c458d880371c9fbbf9c397e85295f64e89caf4b99bacb",
+      "spans": [
+        [
+          0,
+          834.223311
+        ]
+      ],
+      "startAyah": 105,
+      "endAyah": 227,
+      "rangeBasis": "original recording label",
+      "bytes": 6930936,
+      "duration": 834.175011,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 4,
+      "id": "79f99e37e5ce",
+      "sourceLabel": "Zubayr 5th Ramadan 1445 Surah An Nisa 87 - 113.m4a",
+      "sourceHash": "bdee9974ba729160fb1cde5ad4649cc1ea1cc5376a1f288d392d5bd6228fd462",
+      "spans": [
+        [
+          0,
+          913.914195
+        ]
+      ],
+      "startAyah": 87,
+      "endAyah": 113,
+      "rangeBasis": "original recording label",
+      "bytes": 7589511,
+      "duration": 913.866009,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 40,
+      "id": "f99cea6324ba",
+      "sourceLabel": "Zubayr Surah Ghafir 1 - 16.m4a",
+      "sourceHash": "de9e187d740f7ca8908178eaf1220e5089f2d3e501c5572acef8b87e5efb815d",
+      "spans": [
+        [
+          0,
+          350.613333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 16,
+      "rangeBasis": "original recording label",
+      "bytes": 2924783,
+      "duration": 350.569,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 4,
+      "id": "d0655208092a",
+      "sourceLabel": "Zubayr Surah Nisa 26 - 28 - Surah Tawbah 117 - 119.m4a",
+      "sourceHash": "daf44ae5efa9f09bfd07f0e1eb17f8820f01ac1f5ff9cf5b5ef7a0739486a195",
+      "spans": [
+        [
+          36.1,
+          84.2
+        ]
+      ],
+      "startAyah": 26,
+      "endAyah": 28,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 396082,
+      "duration": 48.101,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 9,
+      "id": "f8694af95858",
+      "sourceLabel": "Zubayr Surah Nisa 26 - 28 - Surah Tawbah 117 - 119.m4a",
+      "sourceHash": "daf44ae5efa9f09bfd07f0e1eb17f8820f01ac1f5ff9cf5b5ef7a0739486a195",
+      "spans": [
+        [
+          84.3,
+          226.1
+        ]
+      ],
+      "startAyah": 117,
+      "endAyah": 119,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 1177069,
+      "duration": 141.512,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 71,
+      "id": "3a8138c005b7",
+      "sourceLabel": "Zubayr Surah Nuh.m4a",
+      "sourceHash": "73db03cb4726db67f41e7fbf05a675b6756b39bd2ba6b773d02834972937711a",
+      "spans": [
+        [
+          0,
+          260.672
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 28,
+      "rangeBasis": "original recording label",
+      "bytes": 2168892,
+      "duration": 260.628,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 35,
+      "id": "1bead61e3b20",
+      "sourceLabel": "Zubayr Surah Fatir 19-45.m4a",
+      "sourceHash": "6ad376a673acb717d16a2653185e58e25ab7c31bd9a0bc0b83e8461f5809152d",
+      "spans": [
+        [
+          0,
+          636.760816
+        ]
+      ],
+      "startAyah": 19,
+      "endAyah": 45,
+      "rangeBasis": "original recording label",
+      "bytes": 8293981,
+      "duration": 636.712993,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 54,
+      "id": "a702babc6f0b",
+      "sourceLabel": "Zubayr 26th Ramadan 1445 Surah Al-Qamar 1-55-Surah Ar-Rahman 1-78.m4a",
+      "sourceHash": "35df87b66a975d5f77f9da714b6dd0bf0d7d134e7c2d5be20f4ff501a4d80158",
+      "spans": [
+        [
+          0,
+          458.7
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 55,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 3819468,
+      "duration": 458.709002,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 55,
+      "id": "e881bc51678d",
+      "sourceLabel": "Zubayr 26th Ramadan 1445 Surah Al-Qamar 1-55-Surah Ar-Rahman 1-78.m4a",
+      "sourceHash": "35df87b66a975d5f77f9da714b6dd0bf0d7d134e7c2d5be20f4ff501a4d80158",
+      "spans": [
+        [
+          458.7,
+          970.292245
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 78,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 4258743,
+      "duration": 511.543991,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 29,
+      "id": "b674c6e05e21",
+      "sourceLabel": "Zubayr Surah Ankabut 46 - 52 - Surah Isra 78 - 84.m4a",
+      "sourceHash": "6b7ad4975669034298131f6219a2f6f5be40e15d4b949ad4df39d125fc591e1e",
+      "spans": [
+        [
+          0,
+          209.08
+        ]
+      ],
+      "startAyah": 46,
+      "endAyah": 52,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 1740054,
+      "duration": 209.086,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 17,
+      "id": "9194842e86f2",
+      "sourceLabel": "Zubayr Surah Ankabut 46 - 52 - Surah Isra 78 - 84.m4a",
+      "sourceHash": "6b7ad4975669034298131f6219a2f6f5be40e15d4b949ad4df39d125fc591e1e",
+      "spans": [
+        [
+          209.08,
+          370.24
+        ]
+      ],
+      "startAyah": 78,
+      "endAyah": 84,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 1340557,
+      "duration": 161.116,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 28,
+      "id": "ad84dbb07072",
+      "sourceLabel": "Zubayr 20th Ramadan 1445 Surah Al-Qasas 51-Surah-Al-Ankabut 13.m4a",
+      "sourceHash": "b04f6f454b2233c3be82ef3aa42dc0726dae74417501488370a99993c6cbf8b8",
+      "spans": [
+        [
+          0,
+          687.4
+        ]
+      ],
+      "startAyah": 51,
+      "endAyah": 88,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 5717633,
+      "duration": 687.401995,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 29,
+      "id": "965ae26184e8",
+      "sourceLabel": "Zubayr 20th Ramadan 1445 Surah Al-Qasas 51-Surah-Al-Ankabut 13.m4a",
+      "sourceHash": "b04f6f454b2233c3be82ef3aa42dc0726dae74417501488370a99993c6cbf8b8",
+      "spans": [
+        [
+          687.4,
+          888.372245
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 13,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 1671091,
+      "duration": 200.923991,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 9,
+      "id": "99caa46969e6",
+      "sourceLabel": "Zubayr 10th Ramadan 1445 Surah At Tawbah 34 -  61.m4a",
+      "sourceHash": "1536b3c01bdab2a7c7bfc5947b4e1d87f899c9db6c475e16b6162872fd27d7d8",
+      "spans": [
+        [
+          0,
+          723.605333
+        ]
+      ],
+      "startAyah": 34,
+      "endAyah": 61,
+      "rangeBasis": "original recording label",
+      "bytes": 6042544,
+      "duration": 723.561,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 3,
+      "id": "c266721b17ab",
+      "sourceLabel": "Zubayr 3rd Ramadan 1445 Surah Ali ‘Imran 14 - 51.m4a",
+      "sourceHash": "586aef142b50d8aaceeffe4aa6aafdfec24a9f345ff47dc922941fe8a34231a3",
+      "spans": [
+        [
+          0,
+          1052.769524
+        ]
+      ],
+      "startAyah": 14,
+      "endAyah": 51,
+      "rangeBasis": "original recording label",
+      "bytes": 8735678,
+      "duration": 1052.721995,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 17,
+      "id": "b2b8daf93dd8",
+      "sourceLabel": "Zubayr Surah Isra 99 - 111 - Surah Kahf 1 - 27.m4a",
+      "sourceHash": "4ed838f18685309fb6bf9b3859d713cd428b59cf5c83433769ef3a4a5f78c756",
+      "spans": [
+        [
+          0,
+          201.9
+        ]
+      ],
+      "startAyah": 99,
+      "endAyah": 111,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 1673561,
+      "duration": 201.918,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 18,
+      "id": "0faa25c6dc0f",
+      "sourceLabel": "Zubayr Surah Isra 99 - 111 - Surah Kahf 1 - 27.m4a",
+      "sourceHash": "4ed838f18685309fb6bf9b3859d713cd428b59cf5c83433769ef3a4a5f78c756",
+      "spans": [
+        [
+          201.9,
+          723.776
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 27,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 4333974,
+      "duration": 521.832,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 22,
+      "id": "2553c26f035c",
+      "sourceLabel": "Zubayr 17th Ramadan 1445 Surah Al Haj 1 - 37.m4a",
+      "sourceHash": "cbda6f65dc1ba8f2e492b527ae4f98de6d038c84242728834255f717a693030d",
+      "spans": [
+        [
+          0,
+          887.104
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 37,
+      "rangeBasis": "original recording label",
+      "bytes": 7373361,
+      "duration": 887.06,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 24,
+      "id": "cebf0a3c99f2",
+      "sourceLabel": "Zubayr 18th Ramadan 1445 Surah An-Nur 19-52.m4a",
+      "sourceHash": "f5c2d55685c768fbe95946a33d72046ada1be94946a17141375ae610aaa0d6c1",
+      "spans": [
+        [
+          0,
+          1050.261769
+        ]
+      ],
+      "startAyah": 19,
+      "endAyah": 52,
+      "rangeBasis": "original recording label",
+      "bytes": 8712849,
+      "duration": 1050.213991,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 55,
+      "id": "b73bbdd367cd",
+      "sourceLabel": "Zubayr Surah Ar-Rahman 1-78.m4a",
+      "sourceHash": "98567b4c4195a13662d00d630524f9f42c836a08c92891f7d31c20fb89c4196c",
+      "spans": [
+        [
+          0,
+          511.558821
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 78,
+      "rangeBasis": "original recording label",
+      "bytes": 4258964,
+      "duration": 511.510998,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 57,
+      "id": "b63f76176dc4",
+      "sourceLabel": "Zubayr Surah Hadid 16 - 24 - Surah Hashr 1 - 10.m4a",
+      "sourceHash": "42f32a9e623d4206aaafab209c676d01a7d6d7fceddf40216fc73c31f5ada824",
+      "spans": [
+        [
+          0,
+          242.63
+        ]
+      ],
+      "startAyah": 16,
+      "endAyah": 24,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2013697,
+      "duration": 242.647007,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 59,
+      "id": "d3550dcafde3",
+      "sourceLabel": "Zubayr Surah Hadid 16 - 24 - Surah Hashr 1 - 10.m4a",
+      "sourceHash": "42f32a9e623d4206aaafab209c676d01a7d6d7fceddf40216fc73c31f5ada824",
+      "spans": [
+        [
+          242.63,
+          572.116463
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 10,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2733314,
+      "duration": 329.438005,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 2,
+      "id": "9a813e713c07",
+      "sourceLabel": "Zubayr 2nd Ramadan 1445 Surah Baqarah 231 - 252.m4a",
+      "sourceHash": "1ce64b4fbcdc816b7711e67a58e4a50dee1137b71c8ad9a9b60ef009024d6fd3",
+      "spans": [
+        [
+          0,
+          797.071383
+        ]
+      ],
+      "startAyah": 231,
+      "endAyah": 252,
+      "rangeBasis": "original recording label",
+      "bytes": 6619874,
+      "duration": 797.022993,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 10,
+      "id": "a7a6c3be3700",
+      "sourceLabel": "Zubayr 11th Ramadan 1445 Surah Yunus 26 - 70.m4a",
+      "sourceHash": "66dcc6a6fde4c89ec48f393fc640645aa47deb06e54d5202364a4ac95589c6b5",
+      "spans": [
+        [
+          0,
+          931.221333
+        ]
+      ],
+      "startAyah": 26,
+      "endAyah": 70,
+      "rangeBasis": "original recording label",
+      "bytes": 7770350,
+      "duration": 931.177,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 33,
+      "id": "4679638063d6",
+      "sourceLabel": "Zubayr Surah Ahzab 1 - 27.m4a",
+      "sourceHash": "e542b5035e6b1b2a36f61b6ccb1cb9aea20c633e8a5296f33f9ec16e3841f5dc",
+      "spans": [
+        [
+          0,
+          713.450667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 27,
+      "rangeBasis": "original recording label",
+      "bytes": 5926721,
+      "duration": 713.406,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 3,
+      "id": "92600161c920",
+      "sourceLabel": "Zubayr Surah Ali Imran 121 - 143.m4a",
+      "sourceHash": "6895abefc9f4348ed1036529ea13b58667cdf454737389cd2c2bee02e2928097",
+      "spans": [
+        [
+          0,
+          415.722667
+        ]
+      ],
+      "startAyah": 121,
+      "endAyah": 143,
+      "rangeBasis": "original recording label",
+      "bytes": 3436748,
+      "duration": 415.678,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 25,
+      "id": "1ce5870cfede",
+      "sourceLabel": "Zubayr Surah Furqan 21 - 31.m4a",
+      "sourceHash": "b1d3fe450941973b20ca2418f23ddda24492fd3eb980c1e97bfbe83a71319935",
+      "spans": [
+        [
+          0,
+          251.968
+        ]
+      ],
+      "startAyah": 21,
+      "endAyah": 31,
+      "rangeBasis": "original recording label",
+      "bytes": 2101529,
+      "duration": 251.924,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 2,
+      "id": "33d7604069c2",
+      "sourceLabel": "Zubayr 1st Ramadan 1445 Surah Baqarah 106 - 141.m4a",
+      "sourceHash": "1c16d53e7668c3379cb6491ae7ba3d6fefda725e25c6ee412f6242a64512a206",
+      "spans": [
+        [
+          0,
+          807.009524
+        ]
+      ],
+      "startAyah": 106,
+      "endAyah": 141,
+      "rangeBasis": "original recording label",
+      "bytes": 6701097,
+      "duration": 806.961995,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 51,
+      "id": "4efd2e93b642",
+      "sourceLabel": "Zubayr Surah Dhariyat 1 - 51.m4a",
+      "sourceHash": "4c85979380cf026f42f383597027b4646fda88a63ee62a16bebd0e24d3cc3cec",
+      "spans": [
+        [
+          0,
+          466.581333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 51,
+      "rangeBasis": "original recording label",
+      "bytes": 3868749,
+      "duration": 466.537,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 42,
+      "id": "2ed3b9008591",
+      "sourceLabel": "Zubayr 24th Ramadan 1445 Surah Ash-Shuraa 1-43.m4a",
+      "sourceHash": "e7d4659c9568669330084d885cef6c233a633e60ae545842e77b737ef5643bac",
+      "spans": [
+        [
+          0,
+          835.616508
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 43,
+      "rangeBasis": "original recording label",
+      "bytes": 6948191,
+      "duration": 835.569002,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 72,
+      "id": "b75a39fc4449",
+      "sourceLabel": "Zubayr Surah Jinn.m4a",
+      "sourceHash": "51cc6853e8c35917fe794d2bdb6506cc8cf681acd05e0b80199e2fb3df177d39",
+      "spans": [
+        [
+          0,
+          341.031474
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 28,
+      "rangeBasis": "original recording label",
+      "bytes": 2835744,
+      "duration": 340.983991,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 13,
+      "id": "0b0fcc1d704a",
+      "sourceLabel": "Zubayr 13th Ramadan 1445 Surah Ar Ra’d 19 - 43 - Surah Ibrahim 1 - 12.m4a",
+      "sourceHash": "9de5aad23c3d1edb1e8723a972debbfa44aa0639136296fee867e2d01bce2401",
+      "spans": [
+        [
+          0,
+          523.56
+        ]
+      ],
+      "startAyah": 19,
+      "endAyah": 43,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 4362894,
+      "duration": 523.561,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 14,
+      "id": "3cfcee3b570b",
+      "sourceLabel": "Zubayr 13th Ramadan 1445 Surah Ar Ra’d 19 - 43 - Surah Ibrahim 1 - 12.m4a",
+      "sourceHash": "9de5aad23c3d1edb1e8723a972debbfa44aa0639136296fee867e2d01bce2401",
+      "spans": [
+        [
+          523.56,
+          855.701333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 12,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2768302,
+      "duration": 332.098,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 72,
+      "id": "af18860aef83",
+      "sourceLabel": "Zubayr 28th Ramadan 1445 Surah Jinn- Surah Muzzamil-Surah Muddaththir.m4a",
+      "sourceHash": "7f31dfbdc3a0f2945c412ea3139c52ed43752090bb333321adc6bea4a27b45af",
+      "spans": [
+        [
+          0,
+          382.02
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 28,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 3176475,
+      "duration": 382.036009,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 73,
+      "id": "f669418ef3f4",
+      "sourceLabel": "Zubayr 28th Ramadan 1445 Surah Jinn- Surah Muzzamil-Surah Muddaththir.m4a",
+      "sourceHash": "7f31dfbdc3a0f2945c412ea3139c52ed43752090bb333321adc6bea4a27b45af",
+      "spans": [
+        [
+          382.02,
+          678.5
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 20,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2471732,
+      "duration": 296.489002,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 74,
+      "id": "e326fc1e67ed",
+      "sourceLabel": "Zubayr 28th Ramadan 1445 Surah Jinn- Surah Muzzamil-Surah Muddaththir.m4a",
+      "sourceHash": "7f31dfbdc3a0f2945c412ea3139c52ed43752090bb333321adc6bea4a27b45af",
+      "spans": [
+        [
+          678.5,
+          970.385125
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 56,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2422691,
+      "duration": 291.837007,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 5,
+      "id": "bf33ed98555a",
+      "sourceLabel": "Zubayr 6th Ramadan 1445 Surah Al Ma’idah 19 - 50.m4a",
+      "sourceHash": "eb258981b19d177b280eeaab1e16774a40db68e572f7d2b6840d5a4ceb95dd1a",
+      "spans": [
+        [
+          0,
+          963.790658
+        ]
+      ],
+      "startAyah": 19,
+      "endAyah": 50,
+      "rangeBasis": "original recording label",
+      "bytes": 7770843,
+      "duration": 963.742993,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 11,
+      "id": "264a1d1f8c14",
+      "sourceLabel": "Zubayr 12th Ramadan 1445 Surah Hud 84 - 123 - Surah Yusuf 1 - 6.m4a",
+      "sourceHash": "4025e595a0197d71e47ba138a0cf3a196254a161e67457d77f08d2aed159dff7",
+      "spans": [
+        [
+          0,
+          744.4
+        ]
+      ],
+      "startAyah": 84,
+      "endAyah": 123,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 6208845,
+      "duration": 744.404,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 12,
+      "id": "ec98babbb2fc",
+      "sourceLabel": "Zubayr 12th Ramadan 1445 Surah Hud 84 - 123 - Surah Yusuf 1 - 6.m4a",
+      "sourceHash": "4025e595a0197d71e47ba138a0cf3a196254a161e67457d77f08d2aed159dff7",
+      "spans": [
+        [
+          744.4,
+          844.352
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 6,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 837295,
+      "duration": 99.908,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 7,
+      "id": "7ecb27fb07fb",
+      "sourceLabel": "Zubayr 9th Ramadan 1445 Surah Al A’raf 163 - 206 - Surah Al Anfal 1 - 4.m4a",
+      "sourceHash": "141faf5a5788c7bd983587c605946dc29d893f1df5a63457b698579954ddfa12",
+      "spans": [
+        [
+          0,
+          999.88
+        ]
+      ],
+      "startAyah": 163,
+      "endAyah": 206,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 8343845,
+      "duration": 999.892,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 8,
+      "id": "a6ff2508db9a",
+      "sourceLabel": "Zubayr 9th Ramadan 1445 Surah Al A’raf 163 - 206 - Surah Al Anfal 1 - 4.m4a",
+      "sourceHash": "141faf5a5788c7bd983587c605946dc29d893f1df5a63457b698579954ddfa12",
+      "spans": [
+        [
+          999.88,
+          1061.781333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 4,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 515890,
+      "duration": 61.857,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 20,
+      "id": "d020d4d38552",
+      "sourceLabel": "Zubayr 16th Ramadan 1445 Surah Taha 1 - 76.m4a",
+      "sourceHash": "0fd26d1e3b69b3a6d57a0eb0057495e4f6245f0ecce2e719caf3a7c06260d92d",
+      "spans": [
+        [
+          0,
+          772.928
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 76,
+      "rangeBasis": "original recording label",
+      "bytes": 6435699,
+      "duration": 772.884,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 7,
+      "id": "2bfaa5679ae0",
+      "sourceLabel": "Zubayr 8th Ramadan 1445 Surah Al A’raf 1 - 51.m4a",
+      "sourceHash": "3c992bb027ff7b4830bf05824f657577090fa4af284ba88165931cfa8e17ac20",
+      "spans": [
+        [
+          0,
+          1051.114667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 51,
+      "rangeBasis": "original recording label",
+      "bytes": 8757308,
+      "duration": 1051.07,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 3,
+      "id": "48c159a30e18",
+      "sourceLabel": "Zubayr 4th Ramadan 1445 Surah Ali ‘Imran 176 - 200.m4a",
+      "sourceHash": "e6c0973e67c00b7aeecbf968da407c3f9153907294891d23299ca54aa1524e1b",
+      "spans": [
+        [
+          0,
+          765.306485
+        ]
+      ],
+      "startAyah": 176,
+      "endAyah": 200,
+      "rangeBasis": "original recording label",
+      "bytes": 6351115,
+      "duration": 765.259002,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 3,
+      "id": "98010020fff7",
+      "sourceLabel": "Zubayr Surah Ali Imran 137-200 25th Ramadan 1446.m4a",
+      "sourceHash": "dfd3c1ac58956b3797a72889ea6127456f557f7c08c5778bdf6aed756bf10e70",
+      "spans": [
+        [
+          0,
+          1373.696
+        ]
+      ],
+      "startAyah": 137,
+      "endAyah": 200,
+      "rangeBasis": "original recording label",
+      "bytes": 41789010,
+      "duration": 1373.686,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 54,
+      "id": "f9b921cd822f",
+      "sourceLabel": "Zubayr Surah Qamar 26th Ramadan 1446.m4a",
+      "sourceHash": "e664136ce1a5e1d9a52a4a8721231b3fe8ef1d634aa067289a57fe740dca3a93",
+      "spans": [
+        [
+          0,
+          410.538667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 55,
+      "rangeBasis": "original recording label",
+      "bytes": 12427678,
+      "duration": 410.487,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 53,
+      "id": "16b2cc755742",
+      "sourceLabel": "Zubayr Surah Najm 26th Ramadan 1446.m4a",
+      "sourceHash": "162ef1ec4cd8d921ca5d17e650008ae61d0ce924db355b82fcf97ba8916a287e",
+      "spans": [
+        [
+          0,
+          413.269333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 62,
+      "rangeBasis": "original recording label",
+      "bytes": 12517430,
+      "duration": 413.269,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 1,
+      "id": "8790585e963c",
+      "sourceLabel": "Zubayr Beautiful Fatiha.m4a",
+      "sourceHash": "fa466a9eecc9bce4ced9eb23158e64a11f934f6c4244c426179b0c17a72c471c",
+      "spans": [
+        [
+          0,
+          32.368617
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 7,
+      "rangeBasis": "original recording label",
+      "bytes": 918094,
+      "duration": 32.368617,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 33,
+      "id": "0f46453d7734",
+      "sourceLabel": "Zubayr Surah Ahzab 36-73 21st Ramadan 1446.m4a",
+      "sourceHash": "568e6c9a3c2eb789600c168a8c2e17ac4c2797dc68bfe6aee9ea095e46282ae7",
+      "spans": [
+        [
+          0,
+          957.696
+        ]
+      ],
+      "startAyah": 36,
+      "endAyah": 73,
+      "rangeBasis": "original recording label",
+      "bytes": 28997543,
+      "duration": 957.64,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 69,
+      "id": "c4afaa5c42fe",
+      "sourceLabel": "Zubayr Surah Haqqah 28th Ramadan 1446.m4a",
+      "sourceHash": "5f2fa2f43014927ba8448dd6711cec08ad52b29659bbf3e7f9c3237cb92a0a58",
+      "spans": [
+        [
+          0,
+          323.669333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 52,
+      "rangeBasis": "original recording label",
+      "bytes": 9836570,
+      "duration": 323.588,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 74,
+      "id": "5c2b0500fea2",
+      "sourceLabel": "Zubayr Surah Muddaththir.m4a",
+      "sourceHash": "3014677a7a0f4e19a56fdcaa036c89141689562b024a691db4fa9a7b4a1f4fb0",
+      "spans": [
+        [
+          0,
+          290.272653
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 56,
+      "rangeBasis": "original recording label",
+      "bytes": 8232667,
+      "duration": 290.272653,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 28,
+      "id": "7cd3a95dc863",
+      "sourceLabel": "Zubayr Surah Qasas 71-88 20th Ramadan 1446.m4a",
+      "sourceHash": "e0a1f23f15e92e2150def0b4d75822e9d3201d067b7cdaf09593d90d7cdb633c",
+      "spans": [
+        [
+          0,
+          393.813333
+        ]
+      ],
+      "startAyah": 71,
+      "endAyah": 88,
+      "rangeBasis": "original recording label",
+      "bytes": 11920133,
+      "duration": 393.813,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 36,
+      "id": "fe5d640988bd",
+      "sourceLabel": "Zubayr Maghrib 17.2.25.m4a",
+      "sourceHash": "6bc14445a3e101d5dd19219cb06ccdaa390fe4c689f03d2c6651e9cd79ee504c",
+      "spans": [
+        [
+          40.7,
+          138.5
+        ]
+      ],
+      "startAyah": 77,
+      "endAyah": 83,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2102236,
+      "duration": 97.8,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 75,
+      "id": "44a9e6ba30f1",
+      "sourceLabel": "Zubayr Maghrib 17.2.25.m4a",
+      "sourceHash": "6bc14445a3e101d5dd19219cb06ccdaa390fe4c689f03d2c6651e9cd79ee504c",
+      "spans": [
+        [
+          262.8,
+          362.1
+        ]
+      ],
+      "startAyah": 20,
+      "endAyah": 40,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2165516,
+      "duration": 99.3,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 7,
+      "id": "dbcf6de12a52",
+      "sourceLabel": "Zubayr 8th Ramadan 6th Rakaah .m4a",
+      "sourceHash": "9123e8dd26f9d01bad5071cd5594141de75cc176614616a80ac274f2852f7deb",
+      "spans": [
+        [
+          37.2,
+          519.6
+        ]
+      ],
+      "startAyah": 26,
+      "endAyah": 43,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 14617868,
+      "duration": 482.4,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 72,
+      "id": "186cc1cf5cd2",
+      "sourceLabel": "Zubayr Surah Jinn.m4a",
+      "sourceHash": "0003ec1ced64f0add69e9e07f331124bc9d6ddf7fe5ee4012f064db27216da1a",
+      "spans": [
+        [
+          0,
+          320.922993
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 28,
+      "rangeBasis": "original recording label",
+      "bytes": 9106028,
+      "duration": 320.922993,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 3,
+      "id": "1f5d8d8915c1",
+      "sourceLabel": "Zubayr Ali Imran 189-200 25th Ramadan 1446.m4a",
+      "sourceHash": "0567fc8387a8492fe7da3e6daa47f7ffa5c1e6ff23ea188b2ac1a6f5319f4ed5",
+      "spans": [
+        [
+          0,
+          222.122667
+        ]
+      ],
+      "startAyah": 189,
+      "endAyah": 200,
+      "rangeBasis": "original recording label",
+      "bytes": 6747502,
+      "duration": 222.039,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 78,
+      "id": "0a36f9421326",
+      "sourceLabel": "Zubayr Isha 8th Ramadan 1447.m4a",
+      "sourceHash": "f334d701139d1cd3b5350c485f16dfae59072d0a37c93ef050c05762bb6b4df6",
+      "spans": [
+        [
+          150.2,
+          293.2
+        ],
+        [
+          413.1,
+          501.5
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 40,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 7512083,
+      "duration": 231.421333,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 36,
+      "id": "ca6b5a510fce",
+      "sourceLabel": "Zubayr Surah Yasin 55-83 22nd Ramadan 1446.m4a",
+      "sourceHash": "339c03bbfe919e262014e4a9bbbfa939ceffcbeac26478e49dca026c2e04e857",
+      "spans": [
+        [
+          0,
+          275.797333
+        ]
+      ],
+      "startAyah": 55,
+      "endAyah": 83,
+      "rangeBasis": "original recording label",
+      "bytes": 8746497,
+      "duration": 275.797,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 36,
+      "id": "5de7ef318cd5",
+      "sourceLabel": "Zubayr Surah Yasin 23rd Ramadan 1446.m4a",
+      "sourceHash": "6ef80112967ff83c9ddc0ec35cd4978c3ef1390fa2b165baa91ae502eae94ee6",
+      "spans": [
+        [
+          0,
+          1068.074667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 83,
+      "rangeBasis": "original recording label",
+      "bytes": 33095569,
+      "duration": 1068.074667,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 83,
+      "id": "8f2e8f748871",
+      "sourceLabel": "Zubayr Surah Mutaffifeen-Ghashiyah 29th Ramadan 1446.m4a",
+      "sourceHash": "834b8ae38f25adf7ec66d395ceca0261522d83510a51a0098b6e25806a4cb3f7",
+      "spans": [
+        [
+          0,
+          256.8
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 36,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 8112887,
+      "duration": 256.8,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 84,
+      "id": "dd3d86d4e655",
+      "sourceLabel": "Zubayr Surah Mutaffifeen-Ghashiyah 29th Ramadan 1446.m4a",
+      "sourceHash": "834b8ae38f25adf7ec66d395ceca0261522d83510a51a0098b6e25806a4cb3f7",
+      "spans": [
+        [
+          258.5,
+          378.8
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 25,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 3858418,
+      "duration": 120.3,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 85,
+      "id": "f88dcc1e79e4",
+      "sourceLabel": "Zubayr Surah Mutaffifeen-Ghashiyah 29th Ramadan 1446.m4a",
+      "sourceHash": "834b8ae38f25adf7ec66d395ceca0261522d83510a51a0098b6e25806a4cb3f7",
+      "spans": [
+        [
+          380.9,
+          506
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 22,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 3968558,
+      "duration": 125.1,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 86,
+      "id": "ae510aad7e60",
+      "sourceLabel": "Zubayr Surah Mutaffifeen-Ghashiyah 29th Ramadan 1446.m4a",
+      "sourceHash": "834b8ae38f25adf7ec66d395ceca0261522d83510a51a0098b6e25806a4cb3f7",
+      "spans": [
+        [
+          507.5,
+          590.9
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 17,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2650903,
+      "duration": 83.4,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 87,
+      "id": "a8fcd0dda098",
+      "sourceLabel": "Zubayr Surah Mutaffifeen-Ghashiyah 29th Ramadan 1446.m4a",
+      "sourceHash": "834b8ae38f25adf7ec66d395ceca0261522d83510a51a0098b6e25806a4cb3f7",
+      "spans": [
+        [
+          592.8,
+          674.8
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 19,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2647958,
+      "duration": 82.0,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 88,
+      "id": "93da7ffb8078",
+      "sourceLabel": "Zubayr Surah Mutaffifeen-Ghashiyah 29th Ramadan 1446.m4a",
+      "sourceHash": "834b8ae38f25adf7ec66d395ceca0261522d83510a51a0098b6e25806a4cb3f7",
+      "spans": [
+        [
+          676.3,
+          788.4
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 26,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 3596607,
+      "duration": 112.1,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 37,
+      "id": "568c5341c8ef",
+      "sourceLabel": "Zubayr Surah Saffat 1-113 22nd Ramadan 1446.m4a",
+      "sourceHash": "63e658f922b42bf8e12f203221af0b580d5388a6f87d9587e8720bd2d08a9d60",
+      "spans": [
+        [
+          0,
+          733.269333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 113,
+      "rangeBasis": "original recording label",
+      "bytes": 23326987,
+      "duration": 733.269,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 3,
+      "id": "b9c488a8019d",
+      "sourceLabel": "Sheikh Zubayr Surah Ali Imran 1 - 51.m4a",
+      "sourceHash": "37d626122e6958d06be89a4cfab0af1f9bc849ebe35ce601db1744fad5114f2a",
+      "spans": [
+        [
+          0,
+          1174.813605
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 51,
+      "rangeBasis": "original recording label",
+      "bytes": 22960938,
+      "duration": 1174.813605,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 60,
+      "id": "da9efd6d2282",
+      "sourceLabel": "Zubayr Surah Mumtahanah 27th Ramadan 1446.m4a",
+      "sourceHash": "92084818a43f104ace44f2cd0b98054be5567b9faf9c18050c4b78b7e17cd29b",
+      "spans": [
+        [
+          0,
+          529.578667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 13,
+      "rangeBasis": "original recording label",
+      "bytes": 16695768,
+      "duration": 529.578,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 73,
+      "id": "bc1236483e5a",
+      "sourceLabel": "Zubayr Surah Muzzamil.m4a",
+      "sourceHash": "31a58d741cd2bb25b6b6e11394bdcf4f49df8cdb2389b39e34f0861f60c20245",
+      "spans": [
+        [
+          0,
+          262.385488
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 20,
+      "rangeBasis": "original recording label",
+      "bytes": 7454298,
+      "duration": 262.385488,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 78,
+      "id": "61a793059410",
+      "sourceLabel": "Zubayr Surah Naba.m4a",
+      "sourceHash": "03ba211ede6296e7b579971ac29960db7526171078411980d0ab66550a52f9bb",
+      "spans": [
+        [
+          0,
+          261.804989
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 40,
+      "rangeBasis": "original recording label",
+      "bytes": 2149135,
+      "duration": 261.804989,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 29,
+      "id": "1c1f03b56f99",
+      "sourceLabel": "Zubayr Surah Ankabut 20th Ramadan 1446.m4a",
+      "sourceHash": "9e23757f164e294e794a0a0f06243952cd29711acb85ba7c10d3c7a9b7a5d79f",
+      "spans": [
+        [
+          0,
+          1154.56
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 69,
+      "rangeBasis": "original recording label",
+      "bytes": 36751053,
+      "duration": 1154.53,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 76,
+      "id": "8711ff759963",
+      "sourceLabel": "Surah Insan Zubayr.m4a",
+      "sourceHash": "522d61da3b9cfff2355a368b5475955c8af22d244394e2661d02bcebc86dc235",
+      "spans": [
+        [
+          0,
+          316.458667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 31,
+      "rangeBasis": "original recording label",
+      "bytes": 9824847,
+      "duration": 316.458667,
+      "audioEncoding": "original AAC stream"
+    },
+    {
+      "surah": 87,
+      "id": "f627dcc4d450",
+      "sourceLabel": "Zubayr Full Witr 3 Raka’ah - 10 Ramadan 1447.m4a",
+      "sourceHash": "375db4aae0203bd0061e980248c61dfbcd0bbe36b74a2906b926311c88facddc",
+      "spans": [
+        [
+          51.1,
+          129.5
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 19,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 2578185,
+      "duration": 78.4,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 97,
+      "id": "16019e4cb1f9",
+      "sourceLabel": "Zubayr Full Witr 3 Raka’ah - 10 Ramadan 1447.m4a",
+      "sourceHash": "375db4aae0203bd0061e980248c61dfbcd0bbe36b74a2906b926311c88facddc",
+      "spans": [
+        [
+          170,
+          198.6
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 5,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 936771,
+      "duration": 28.6,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 112,
+      "id": "a39cc200ee5d",
+      "sourceLabel": "Zubayr Full Witr 3 Raka’ah - 10 Ramadan 1447.m4a",
+      "sourceHash": "375db4aae0203bd0061e980248c61dfbcd0bbe36b74a2906b926311c88facddc",
+      "spans": [
+        [
+          243.2,
+          256.3
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 4,
+      "rangeBasis": "transcript reviewed against Quran",
+      "bytes": 423849,
+      "duration": 13.1,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 59,
+      "id": "92411c85433e",
+      "sourceLabel": "Zubayr Surah Hashr 11-24 27th Ramadan 1446.m4a",
+      "sourceHash": "8d02977af9579a4300d235fb5ed25d7d62f1ac4a22a541030a68f22e6456eead",
+      "spans": [
+        [
+          0,
+          268.117333
+        ]
+      ],
+      "startAyah": 11,
+      "endAyah": 24,
+      "rangeBasis": "original recording label",
+      "bytes": 8507783,
+      "duration": 268.117,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 8,
+      "id": "2c0af99d94e9",
+      "sourceLabel": "Zubayr Surah Anfal 41-75 26th Ramadan 1446.m4a",
+      "sourceHash": "1800e99abe58fb7ef49b9dc26c54c9b259bb162dec5d90c48969a2a653444aa2",
+      "spans": [
+        [
+          0,
+          986.709333
+        ]
+      ],
+      "startAyah": 41,
+      "endAyah": 75,
+      "rangeBasis": "original recording label",
+      "bytes": 30900908,
+      "duration": 986.663,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 71,
+      "id": "f8ec7c6f8edd",
+      "sourceLabel": "Zubayr Surah Nuh 28th Ramadan 1446.m4a",
+      "sourceHash": "46dad09d17415e4ad85a7a2f2350cf2aba1d9b008edce3efcfc0585aa8422981",
+      "spans": [
+        [
+          0,
+          253.866667
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 28,
+      "rangeBasis": "original recording label",
+      "bytes": 8236073,
+      "duration": 253.866,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    },
+    {
+      "surah": 40,
+      "id": "63bd6b7f80a3",
+      "sourceLabel": "Zubayr Surah Ghafir 1-40 23rd Ramadan 1446.m4a",
+      "sourceHash": "56457c6178abd79e792534a92aa49384c561ceceb74b45fad6025e8d0b270893",
+      "spans": [
+        [
+          0,
+          738.901333
+        ]
+      ],
+      "startAyah": 1,
+      "endAyah": 40,
+      "rangeBasis": "original recording label",
+      "bytes": 23355242,
+      "duration": 738.816,
+      "audioEncoding": "AAC 256 kbps from lossless source"
+    }
+  ],
+  "note": "Original filenames provide verse ranges for named recordings. Ambiguous and combined recordings are included only after transcript comparison. Explicit non-Hafs labels are excluded."
+}

@@ -27,6 +27,7 @@
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
     <symbol id="i-next" viewBox="0 0 24 24"><path d="m7 5 10 7-10 7Z"/><path d="M19 5v14"/></symbol>
     <symbol id="i-previous" viewBox="0 0 24 24"><path d="m17 5-10 7 10 7Z"/><path d="M5 5v14"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9.5 3-.6 2.3-2 .9-2.1-.6-2.5 4.3 1.6 1.7v2.3l-1.6 1.7 2.5 4.3 2.2-.6 2 .9.5 2.3h5l.6-2.3 2-.9 2.1.6 2.5-4.3-1.6-1.7v-2.3l1.6-1.7-2.5-4.3-2.2.6-2-.9-.5-2.3z"/><circle cx="12" cy="12" r="3"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4h5a5 5 0 0 1 4 2 5 5 0 0 1 4-2h5v15h-5a5 5 0 0 0-4 2 5 5 0 0 0-4-2H3Zm9 2v15"/></symbol>
   </defs></svg>
   <a href="#surah-search" class="skip-link">Skip to surahs</a>
@@ -41,6 +42,7 @@
     <main>
       <div class="intro">
         <h1>Hifdh<span>.</span></h1>
+        <button id="open-settings" class="icon-button settings-button" aria-label="Settings" aria-haspopup="dialog"><svg><use href="#i-settings"/></svg></button>
       </div>
       <div id="app-notice" class="notice" role="status" hidden></div>
       <div class="workspace">
@@ -75,10 +77,9 @@
               <p id="surah-name">Al-Ahqaf</p>
               <p class="surah-meta" id="surah-meta">35 ayahs · Juz 26</p>
             </div>
-            <fieldset class="reciters"><legend class="sr-only">Choose a reciter</legend>
-              <label class="reciter"><input type="radio" name="reciter" value="ahmed" checked><span><b>Ahmed Al Nufais</b><span lang="ar" dir="rtl">أحمد النفيس</span></span></label>
-              <label class="reciter"><input type="radio" name="reciter" value="yasser"><span><b>Yasser Al Dosari</b><span lang="ar" dir="rtl">ياسر الدوسري</span></span></label>
-            </fieldset>
+            <fieldset class="reciters" id="reciter-options"><legend class="sr-only">Choose a reciter</legend></fieldset>
+            <div id="recording-choice" class="recording-choice" hidden><label for="recording-select">Recording</label><select id="recording-select" aria-label="Choose a recording"></select></div>
+            <p id="recording-range" class="recording-label" hidden></p>
 
             <div class="transport">
               <input id="seek" class="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Playback position" disabled>
@@ -88,7 +89,7 @@
                 <button class="play-button" id="play" aria-label="Play" disabled><svg><use href="#i-play"/></svg></button>
                 <button class="secondary-control" id="forward" aria-label="Forward 15 seconds"><span class="seek-symbol" aria-hidden="true">↷</span><span>15</span></button>
               </div>
-              <div class="play-options"><button id="repeat" class="repeat-button" aria-pressed="true"><svg><use href="#i-repeat"/></svg><span>Repeat on</span></button><label class="speed-label"><span class="sr-only">Playback speed</span><select id="speed" aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1" selected>1× speed</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label></div>
+              <div class="play-options"><button id="repeat" class="repeat-button" aria-pressed="true"><svg><use href="#i-repeat"/></svg><span>Repeat recording</span></button><label class="speed-label"><span class="sr-only">Playback speed</span><select id="speed" aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1" selected>1× speed</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label></div>
               <button id="add-current" class="playlist-toggle" aria-pressed="false"><svg><use href="#i-plus"/></svg><span>Add to playlist</span></button>
             </div>
             <p id="player-status" class="player-status" role="status"></p>
@@ -100,19 +101,24 @@
             </div>
           </div>
 
-          <details class="recording-details"><summary>Recording &amp; offline settings</summary>
+
+        </section>
+      </div>
+    </main>
+    <footer><span>Wycombe Muslim Collective</span><span class="footer-line"></span><span>WMC</span></footer>
+  </div>
+  <dialog id="settings-dialog" class="settings-dialog" aria-labelledby="settings-title">
+    <div class="settings-heading"><h2 id="settings-title">Settings</h2><button id="close-settings" class="icon-button" aria-label="Close settings"><svg><use href="#i-close"/></svg></button></div>
+    <fieldset class="reciter-settings"><legend>Reciters</legend><div id="enabled-reciters"></div><p id="settings-note" class="settings-note" role="status">Choose who appears in the player.</p></fieldset>
+    <details class="recording-details"><summary>Recording &amp; downloads</summary>
             <div class="details-inner">
               <div class="source-row"><h3>Current recording</h3><p id="source-description"></p><a id="source-link" target="_blank" rel="noopener noreferrer">View source</a></div>
               <div><h3>Use your own recording</h3><p>Choose your preferred Hafs audio file for this surah and reciter. It stays on this device.</p><label class="file-button" for="audio-file">Choose audio file</label><input type="file" id="audio-file" accept="audio/*,.mp3,.m4a,.ogg,.wav,.flac,.aac,.webm" class="sr-only"><p id="custom-name" class="file-name" hidden></p></div>
               <div class="storage-row"><div><h3>Saved on this device</h3><p id="storage-info">No recordings saved yet.</p></div><button id="remove" class="text-button" hidden>Remove this recording</button></div>
               <p class="storage-help">Your playlist and downloads stay in this browser. They don’t sync between devices. Keep using the same browser or Home Screen app, and don’t clear its website data. For an offline playlist, save each recording before travelling. On iPhone, use Safari’s Share menu to add Hifdh to your Home Screen.</p>
             </div>
-          </details>
-        </section>
-      </div>
-    </main>
-    <footer><span>Wycombe Muslim Collective</span><span class="footer-line"></span><span>WMC</span></footer>
-  </div>
+    </details>
+  </dialog>
   <audio id="audio" preload="none" loop playsinline></audio>
   <noscript><p class="notice">Please enable JavaScript to use the audio player and offline downloads.</p></noscript>
 </body>

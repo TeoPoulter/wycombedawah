@@ -45,3 +45,27 @@
 @media(min-width:681px){.listening{position:sticky;top:24px}}
 @media(max-width:860px){.surah-row .list-arabic{font-size:18px}.surah-row .surah-item{gap:7px;padding-inline:6px}.queue-bar{gap:4px}.player-card{padding:22px}}
 @media(max-width:680px){.library-tabs{margin-bottom:12px}.surah-list{height:280px}.surah-row .surah-item{padding:12px 8px;gap:9px}.surah-row .surah-copy b{font-size:15px}.surah-row .list-arabic{font-size:20px}.juz-group+.juz-group{margin-top:8px}.library-note{font-size:12px}.queue-bar{margin-bottom:16px}.player-card{padding:20px}}
+
+/* Quiet, device-local listening preferences. */
+.settings-button{border:1px solid var(--line);background:#d3c5a807;width:44px;height:44px}
+.settings-button svg{width:21px;height:21px}
+.settings-dialog{color:var(--ink);background:#121d1f;border:1px solid #d3c5a840;border-radius:22px;padding:24px;width:min(480px,calc(100% - 32px));max-height:calc(100dvh - 48px);overflow:auto;box-shadow:0 24px 90px #0008}
+.settings-dialog::backdrop{background:#050a0bc9;backdrop-filter:blur(4px)}
+.settings-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.settings-heading h2{font-size:22px;letter-spacing:-.03em;font-weight:550;margin:0}
+.reciter-settings{padding:0;border:0;margin:0}.reciter-settings legend{font-size:14px;color:var(--gold);margin-bottom:10px}
+.reciter-toggle{display:flex;align-items:center;gap:16px;padding:13px 0;min-height:55px;cursor:pointer}
+.reciter-toggle+.reciter-toggle{border-top:1px solid var(--line)}
+.reciter-toggle .toggle-copy{flex:1;min-width:0}.toggle-copy b{display:block;font-size:15px;font-weight:500}.toggle-copy small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.reciter-toggle input{appearance:none;-webkit-appearance:none;width:40px;height:24px;min-width:40px;border:1px solid #ffffff28;background:#ffffff0a;border-radius:20px;margin:0;position:relative;cursor:pointer;transition:background .15s}
+.reciter-toggle input:before{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;border-radius:50%;background:var(--muted);transition:transform .15s}
+.reciter-toggle input:checked{background:var(--gold);border-color:var(--gold)}.reciter-toggle input:checked:before{background:var(--bg);transform:translateX(16px)}
+.settings-note{font-size:12px;line-height:1.6;color:var(--muted);margin:10px 0 0}
+.settings-dialog .recording-details{margin-top:20px;border-top:1px solid var(--line);border-radius:0;background:none;border-left:0;border-right:0;border-bottom:0}
+.settings-dialog .recording-details summary{padding:18px 0 0}.settings-dialog .details-inner{padding:18px 0 0}
+.recording-choice{margin-top:16px;display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted)}
+.recording-choice select{min-width:0;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;color:var(--gold-pale);background:#ffffff05;font-size:13px}
+.recording-label{margin:12px 0 0;font-size:13px}.reciters:has(.reciter:only-of-type){grid-template-columns:1fr}
+@media(max-width:680px){.settings-dialog{padding:20px}.settings-heading{margin-bottom:16px}.repeat-button{font-size:13px}}
+
+.reciter>span{height:100%}
