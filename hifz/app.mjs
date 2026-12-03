@@ -75,7 +75,7 @@ function renderSave() {
   const button = $('save');
   button.classList.toggle('is-saved', !!meta);
   icon(button, meta ? 'check' : 'save');
-  button.querySelector('span').textContent = meta ? 'Saved offline' : job ? `Saving ${job.name}…` : previous ? 'Update download' : 'Save offline';
+  button.querySelector('span').textContent = meta ? 'Saved offline' : job ? `Saving ${job.name}…` : !source ? 'No recording added' : previous ? 'Update download' : 'Save offline';
   button.disabled = !!meta || !!job || customBusy || !source || !navigator.onLine || !storageAvailable;
   $('cancel-save').hidden = !job;
   $('download-progress').hidden = !job;
@@ -110,7 +110,7 @@ function renderSource() {
 
 function rememberPosition() {
   if (!state || !currentRecording || audio.readyState < 1 || !Number.isFinite(audio.currentTime)) return;
-  positions[currentRecording.key] = audio.currentTime;
+  positions[currentRecording.key] = { source: currentRecording.identity, time: audio.currentTime };
   write(positionsKey, positions);
 }
 
@@ -137,13 +137,13 @@ async function selectRecording({ scroll = false } = {}) {
   if (version !== selectionVersion) return;
   if (stored && savedRecordingMatches(stored.meta, source)) {
     objectURL = URL.createObjectURL(stored.blob);
-    currentRecording = { url: objectURL, offline: true, key: currentKey() };
+    currentRecording = { url: objectURL, offline: true, key: currentKey(), identity: stored.meta.kind === 'custom' ? `custom:${stored.meta.savedAt}` : source.url };
   } else {
     // Browser storage can be evicted. Never show a stale "Saved offline" marker.
     if (saved.delete(currentKey())) { renderList(); renderSource(); renderSave(); }
-    if (source) currentRecording = { url: source.url, offline: false, key: currentKey() };
+    if (source) currentRecording = { url: source.url, offline: false, key: currentKey(), identity: source.url };
   }
-  if (!currentRecording) { status('Add an audio file in Recording & offline settings to listen.'); return; }
+  if (!currentRecording) { status(`A prayer recording for ${catalogue.reciters[state.reciter].name} hasn’t been added for this surah. Choose the other reciter, or add your own recording below.`); return; }
   audio.preload = 'metadata';
   audio.src = currentRecording.url;
   $('play').disabled = false;
@@ -223,7 +223,8 @@ $('speed').addEventListener('change', event => { audio.playbackRate = Number(eve
 audio.addEventListener('loadedmetadata', () => {
   if (!Number.isFinite(audio.duration)) return;
   $('seek').max = audio.duration; $('seek').disabled = false; $('duration').textContent = formatTime(audio.duration);
-  audio.currentTime = safeResume(positions[currentKey()], audio.duration);
+  const position = positions[currentKey()];
+  audio.currentTime = safeResume(position?.source && position.source === currentRecording?.identity ? position.time : 0, audio.duration);
   updateMediaPosition();
 });
 audio.addEventListener('timeupdate', () => {
@@ -249,7 +250,7 @@ $('save').addEventListener('click', async () => {
   renderSave(); status('');
   try {
     await ensureOffline(); controller.signal.throwIfAborted();
-    const blob = await downloadAudio(source.url, { signal: controller.signal, onProgress(received, total) {
+    const blob = await downloadAudio(source.url, { signal: controller.signal, expectedBytes: source.bytes, onProgress(received, total) {
       if (total) progress.value = received / total * 100; else progress.removeAttribute('value');
       $('save-note').textContent = `Saving ${name} · ${formatBytes(received)}${total ? ` of ${formatBytes(total)}` : ''}`;
     } });

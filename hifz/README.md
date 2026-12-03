@@ -1,29 +1,29 @@
-# WMC Hifz
+# WMC Hifdh
 
-Static, unlisted listening tool at `/hifz/`, linked from `/wmc/`. No build step or API keys. Direct MP3 playback; never a YouTube embed.
+An unlisted, buildless listening tool at `/hifz/`, linked from `/wmc/`. The URL and persistent audio cache keep their original names so existing personal files remain accessible. The interface uses the WMC nasheeds branding.
 
-## Collections
+## Recordings
 
-- Ahmed Al Nufais: MP3Quran reciter/moshaf 259, Hafs ‘an ‘Asim, 114 surahs. `https://www.mp3quran.net/api/v3/reciters?language=ar&reciter=259` and `https://www.mp3quran.net/ar/nufais`.
-- Yasser Al Dosari: Safwatulqurra **old** mushaf, 1428–1431 AH, Hafs, 114 surahs, listed separately from Haram. `https://safwatulqurra.net/dosari/quran`; metadata `https://safwatulqurra.net/tracks/dosari.js`. Some surahs compile more than one recording. Exact mosque is not identified per file: **do not label the entire set as verified Al-Dakhil**.
-- Surah names: MP3Quran `/api/v3/suwar`; ayah counts and juz intersections reuse the site's Quran.com-derived `yasser/chapter-lengths.json` and `yasser/juz-map.json`.
+The defaults are selected prayer recordings: Ahmed Al Nufais leading salah and Yasser Al Dosari's older Al-Dakhil recitations. There are 226 installed prayer recordings:114 Yasser and112 Ahmed. Ahmed’s Al-‘Alaq(96) and Al-Qadr(97) have no qualified prayer source yet and remain explicitly unavailable; Yasser is available for both. No generic or studio audio fills these gaps. Each installed recording has an original video link and a curation record in `source-audit.json`. Source selection uses publisher descriptions, actual prayer imagery, and Arabic captions where available. Alternate-qiraat-labelled clips and guest reciters were excluded. This is source curation, not a specialist phonetic audit of every ayah.
 
-Source metadata and all 228 audio endpoints checked 3 December 2026. Endpoint checks verify delivery, MIME type and ranges; they are not a complete listening audit. Approximate total of both original collections: 3.12 GB; no bulk downloading happens automatically.
+Longer prayer videos and publisher compilations are divided into surahs with caption and local audio gap checks. Al-Fatihah is retained where it belongs to the chosen prayer recording. Original Arabic audio is selected; automatic English dubs are not used. Most files retain the original AAC stream without re-encoding; the two largest recordings use AAC encoding to fit the hosting file limit.
 
-The user specifically confirmed Al-Dakhil. A contemporary discussion of the 1428–1431 compilation (https://mazameer.com/vb/threads/144128/) identifies prayer recordings, and Yasser’s 2014 interview (https://www.aleqt.com/2014/07/09/article_865562.html) describes ten years at Al-Dakhil. This corroborates an Al-Dakhil-era inference, **not exact venue verification for all files**. The page therefore labels the set as older recitations and discloses this limit. Do not report the Dakhil-only sourcing requirement as fully verified. Replace tracks individually when exact preferred sources are supplied.
+Audio is hosted separately on this repository's `hifdh-prayer-audio` branch, with a `sources.json` manifest containing provenance, original video intervals, durations and file sizes. Main-branch Pages deployments do not include these large audio assets. The player streams direct M4A audio and never embeds a YouTube player.
+
+Surah names, ayah counts and juz intersections reuse the site's Quran.com/MP3Quran-derived reference metadata. The audio source has been replaced independently of that reference data.
 
 ## Offline and personal recordings
 
-The service worker caches only the app shell. Full audio is saved on demand in `wmc-hifz-audio-v1`, independently of app updates. Downloads must complete and pass file-signature checks before CacheStorage commits them. Playback of saved files uses a Blob URL, with native browser seeking; no cross-origin or service-worker byte-range fetch is needed offline. Re-selecting a track re-reads its cache record rather than trusting a stored badge.
+The service worker caches the app shell. Complete audio is saved on demand in `wmc-hifz-audio-v1`, independently of app updates. Downloads must finish and pass file-signature checks before CacheStorage commits them. Saved audio plays from a Blob URL, including seeking, without remote byte-range requests.
 
-Custom audio replaces just one surah/reciter combination on the current device. It is not uploaded. The source panel distinguishes user files from curated recordings. Removing a custom file restores the default URL. A service-worker shell update never deletes audio. Increment the shell cache version after changing shell files. Browser data clearance, private browsing restrictions and storage eviction can remove downloads; the app requests persistent storage after saves, but permission is browser-controlled.
+A saved default is used only when its source URL matches the current catalogue entry. Old downloads show an update action instead of silently continuing to play a superseded recording. Replacements commit only after a full successful download; a failed replacement preserves the previous file. Personal audio remains selected and is never uploaded or removed by an app update. Playback positions are tied to the recording source, so changing a recording cannot resume at an unrelated timestamp.
 
-Normal browser streaming still needs connectivity. A fully saved recording switches to its local file as soon as saving finishes, retaining position and playback. Add to Home Screen, then save inside the same app/browser instance intended for listening. No autoplay on page load; whole-surah repeat is on by default each session. Lock-screen play/pause and seek use Media Session where supported.
+Browser storage clearance, private browsing restrictions and storage eviction can remove downloads. The app requests persistent storage after saves, subject to browser permission. Save recordings before travelling, in the same browser or Home Screen app used for listening. Streaming alone still requires a connection.
 
-## Checks
+Whole-recording repeat is on by default. There is no autoplay on page load. Lock-screen controls use Media Session where supported. Actual iPhone/Safari background behaviour has not been tested on a physical device.
 
-`node --test hifz/tests/*.test.mjs`
+## Development checks
 
-Serve the repository root over localhost for development. Service workers require HTTPS or localhost. Test a saved short surah, reload offline, seek, and switch reciters; separately check the custom-file and deletion paths. Avoid clearing unrelated caches on the shared domain.
+Run `node --test hifz/tests/*.test.mjs` and `node --check hifz/app.mjs`. Serve the repository root over localhost. Increment the shell cache version whenever shell files change.
 
-Browser checks completed 3 December 2026: desktop and 390px mobile layouts; juz 26 filter and numbered search; Ahmed streaming playback; complete downloads for both reciters; reload with network disabled and seek/play from a saved Blob; repeat remained on; custom file import, playback and default restoration; both saved reciters decoded and played; no console errors during the checked flows. Nine Node tests cover catalogue integrity, verse boundaries, search, resume, download failures/cancellation, persistent custom files, failed replacements, and cache isolation. Actual iPhone/Safari background behaviour has not been tested on a device.
+Tests cover catalogue integrity, juz intersections, multilingual search, resume bounds, source-aware cached audio, incomplete downloads, cancellation, custom-file persistence and cache isolation. All 226 audio endpoints returned HTTP 200, matching file sizes and CORS headers. Browser checks include direct AAC playback, replacing a stale saved default, saving and switching immediately to a local Blob, looping with the network disabled, unavailable-source handling and the simplified layout. Earlier checks also covered mobile layout, offline reload and custom-file restoration.

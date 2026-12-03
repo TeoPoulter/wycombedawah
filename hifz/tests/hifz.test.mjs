@@ -16,17 +16,34 @@ function fakeCacheStorage() {
   }; } };
 }
 
-test('exactly 114 complete surah entries with two distinct Hafs sources each', () => {
+test('114 surahs retain both reciter slots; installed defaults are sourced prayer audio', () => {
   assert.deepEqual(catalogue.surahs.map(s => s.number), Array.from({ length: 114 }, (_, i) => i + 1));
   assert.equal(catalogue.surahs.reduce((n, s) => n + s.ayahs, 0), 6236);
   for (const s of catalogue.surahs) {
     assert.ok(s.arabic && s.name && s.juz.length);
     assert.deepEqual(Object.keys(s.recordings).sort(), ['ahmed', 'yasser']);
-    assert.ok(['raw.githubusercontent.com','cdn.mp3quran.net'].includes(new URL(s.recordings.ahmed.url).hostname));
-    assert.ok(['raw.githubusercontent.com','audio.safwatulqurra.net'].includes(new URL(s.recordings.yasser.url).hostname));
-    if (s.recordings.yasser.kind === 'prayer') assert.ok(s.recordings.yasser.videoId);
-    for (const r of Object.values(s.recordings)) { assert.ok(r.bytes > 10000); assert.equal(new URL(r.url).protocol, 'https:'); }
+    assert.ok(s.recordings.yasser, `Yasser missing for ${s.number}`);
+    for (const r of Object.values(s.recordings)) {
+      if (r === null) continue;
+      assert.equal(new URL(r.url).hostname, 'raw.githubusercontent.com');
+      assert.equal(r.kind, 'prayer');
+      assert.match(r.videoId, /^[A-Za-z0-9_-]{11}$/);
+      assert.ok(r.bytes > 10000 && r.duration > 5);
+      assert.equal(new URL(r.source).hostname, 'www.youtube.com');
+      assert.match(r.url, /hifdh-prayer-audio/);
+    }
   }
+});
+test('unavailable sources are explicit and no studio fallback remains', async () => {
+  const audit = JSON.parse(await readFile(new URL('../source-audit.json', import.meta.url)));
+  const installed = catalogue.surahs.flatMap(s => Object.values(s.recordings)).filter(Boolean);
+  assert.equal(audit.recordings.length, installed.length);
+  assert.equal(installed.length + audit.unavailable.length, 228);
+  for (const entry of audit.unavailable) {
+    assert.equal(catalogue.surahs[entry.surah - 1].recordings[entry.reciter], null);
+  }
+  assert.ok(installed.length >= 225);
+  assert.doesNotMatch(JSON.stringify(catalogue), /cdn\.mp3quran|audio\.safwatulqurra/);
 });
 test('juz intersections cover every ayah once, including partial surahs', () => {
   for (const s of catalogue.surahs) {
@@ -62,13 +79,23 @@ test('replacing a default cannot silently reuse the old audio; personal files re
 });
 test('downloads validate complete audio and report progress', async () => {
   const body = fakeAudio(); let progress;
-  const blob = await downloadAudio('https://example.org/audio', { fetcher: async () => new Response(body, { headers: { 'Content-Length': String(body.size), 'Content-Type': body.type } }),
+  const blob = await downloadAudio('https://example.org/audio', { expectedBytes: body.size, fetcher: async (_, options) => { assert.equal(options.cache, 'no-store'); return new Response(body, { headers: { 'Content-Length': String(body.size), 'Content-Type': body.type } }); },
     onProgress: (done, total) => { progress = [done, total]; } });
   assert.equal(blob.size, body.size); assert.deepEqual(progress, [body.size, body.size]);
+});
+test('a cached range response is retried as a distinct full-file request', async () => {
+  const body = fakeAudio(); const requests = [];
+  const blob = await downloadAudio('https://example.org/audio.m4a', { expectedBytes: body.size, fetcher: async url => {
+    requests.push(url);
+    return requests.length === 1 ? new Response(body, { status: 206 }) : new Response(body);
+  }});
+  assert.equal(blob.size, body.size);
+  assert.deepEqual(requests, ['https://example.org/audio.m4a', 'https://example.org/audio.m4a?wmc-full=1']);
 });
 test('incomplete, partial, HTML and aborted downloads are never accepted', async () => {
   await assert.rejects(downloadAudio('x', { fetcher: async () => new Response(fakeAudio(), { headers: { 'Content-Length': '9000' } }) }), /incomplete/);
   await assert.rejects(downloadAudio('x', { fetcher: async () => new Response(fakeAudio(), { status: 206 }) }), /complete/);
+  await assert.rejects(downloadAudio('x', { expectedBytes: 9000, fetcher: async () => new Response(fakeAudio()) }), /incomplete/);
   await assert.rejects(downloadAudio('x', { fetcher: async () => new Response('<html>error</html>', { headers: { 'Content-Type': 'text/html' } }) }), /webpage/);
   await assert.rejects(validateAudio(new Blob(['<html>', new Uint8Array(500)])), /recognised/);
   const controller = new AbortController(); controller.abort();

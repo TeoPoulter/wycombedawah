@@ -53,8 +53,15 @@ export async function validateAudio(blob) {
   return blob;
 }
 
-export async function downloadAudio(url, { signal, onProgress = () => {}, fetcher = fetch } = {}) {
-  const response = await fetcher(url, { mode: 'cors', credentials: 'omit', signal });
+export async function downloadAudio(url, { signal, onProgress = () => {}, expectedBytes = 0, fetcher = fetch } = {}) {
+  const options = { mode: 'cors', credentials: 'omit', cache: 'no-store', signal };
+  let response = await fetcher(url, options);
+  if (response.status === 206) {
+    // Keep an audio element's cached Range response out of the full-file download.
+    await response.body?.cancel().catch(() => {});
+    signal?.throwIfAborted();
+    response = await fetcher(`${url}${url.includes('?') ? '&' : '?'}wmc-full=1`, options);
+  }
   if (!response.ok || response.status === 206 || response.type === 'opaque') {
     throw new Error('The audio source did not return a complete recording. Please try again.');
   }
@@ -80,7 +87,7 @@ export async function downloadAudio(url, { signal, onProgress = () => {}, fetche
   }
   signal?.throwIfAborted();
   // A partial file must never be advertised as available offline.
-  if (total && !response.headers.get('content-encoding') && received !== total) {
+  if ((total && !response.headers.get('content-encoding') && received !== total) || (expectedBytes && received !== expectedBytes)) {
     throw new Error('The download was incomplete. Please reconnect and try again.');
   }
   onProgress(received, total || received);
