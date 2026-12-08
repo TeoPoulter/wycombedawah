@@ -71,36 +71,16 @@ const app=document.querySelector('#app');
 const esc=(s='')=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const formatTime=(v=0)=>`${Math.floor(v/60)}:${String(Math.floor(v%60)).padStart(2,'0')}`;
 let saved={};try{saved=JSON.parse(localStorage.getItem('wmc-nasheeds-v1'))||{}}catch{}
-let musicLibrary; const musicAudio=new Audio();musicAudio.preload='metadata';
+let musicLibrary;
+const musicAudio = document.querySelector('#archive-audio');
 const musicState={playlistId:saved.playlistId||'ambience',trackIndex:Number(saved.trackIndex)||0,shuffle:!!saved.shuffle,loop:!!saved.loop,volume:Number.isFinite(saved.volume)?Math.max(0,Math.min(1,saved.volume)):.68};
 musicAudio.volume=musicState.volume;musicAudio.loop=musicState.loop;
 const currentPlaylist=()=>musicLibrary.playlists.find(p=>p.id===musicState.playlistId)||musicLibrary.playlists[0];
 const currentTrack=()=>currentPlaylist().tracks[musicState.trackIndex]||currentPlaylist().tracks[0];
-let audioContext;
-let levelGainNode;
-function applyVolume(){
- const gain=currentTrack().levelGain ?? 1;
- if(levelGainNode){
-  musicAudio.volume=1;
-  levelGainNode.gain.value=musicState.volume*gain;
- }else{
-  musicAudio.volume=Math.min(1,musicState.volume*gain);
- }
-}
-function activateAudio(){
- if(!audioContext){
-  const Context=window.AudioContext || window.webkitAudioContext;
-  if(!Context)return;
-  try{
-   audioContext=new Context();
-   const gainNode=audioContext.createGain();
-   gainNode.connect(audioContext.destination);
-   audioContext.createMediaElementSource(musicAudio).connect(gainNode);
-   levelGainNode=gainNode;
-   applyVolume();
-  }catch{return}
- }
- if(audioContext.state!=='running')audioContext.resume().catch(()=>{});
+// Keep sound on the native media element so it can play while the page is in the background.
+function applyVolume() {
+  const gain = currentTrack().levelGain ?? 1;
+  musicAudio.volume = Math.min(1, musicState.volume * gain);
 }
 document.addEventListener('keydown',event=>{
  if(event.defaultPrevented||event.repeat||event.isComposing||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
@@ -173,7 +153,23 @@ return `<div class="music-scrim ${openClass}" aria-hidden="${hidden}" data-music
     </div>`;
 }
 function load(){const t=currentTrack();applyVolume();musicAudio.src=t.src;musicAudio.load();if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:t.title,artist:t.artist||'WMC Nasheed Archive',album:currentPlaylist().title,artwork:[{src:new URL(currentPlaylist().cover,location.origin).href,type:'image/webp'}]})}}
-async function play(){try{if(!musicAudio.src)load();activateAudio();await musicAudio.play();document.querySelector('#status').textContent=''}catch{document.querySelector('#status').textContent='Unable to play this track. Press play to try again.'}syncPlayback()}
+async function play() {
+  if (!musicAudio.src) load();
+  try {
+    if (navigator.audioSession && navigator.audioSession.type !== 'playback') {
+      navigator.audioSession.type = 'playback';
+    }
+  } catch { /* The browser may manage its own audio session. */ }
+  try {
+    await musicAudio.play();
+    document.querySelector('#status').textContent = '';
+  } catch (error) {
+    if (error.name !== 'AbortError') {
+      document.querySelector('#status').textContent = 'Unable to play this track. Press play to try again.';
+    }
+  }
+  syncPlayback();
+}
 function next(d=1){const n=currentPlaylist().tracks.length;musicState.trackIndex=musicState.shuffle&&n>1?(musicState.trackIndex+1+Math.floor(Math.random()*(n-1)))%n:(musicState.trackIndex+d+n)%n;load();save();render();play()}
 function progress(){const d=Number(musicAudio.duration)||currentTrack().duration,p=app.querySelector('[data-music-progress]');p.value=d?musicAudio.currentTime/d*100:0;p.style.setProperty('--music-progress',p.value+'%');app.querySelector('[data-music-elapsed]').textContent=formatTime(musicAudio.currentTime)+' / '+formatTime(d)}
 function bind(){
@@ -205,7 +201,7 @@ try{musicLibrary={"version":2,"generatedAt":"2026-08-31T13:10:29.281Z","playlist
 <meta name="application-name" content="WMC Nasheeds">
 <meta name="apple-mobile-web-app-title" content="Nasheeds">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-</head><body><main id="app" aria-label="WMC Nasheed Archive"><p>Preparing your nasheed archive…</p></main><p id="status" role="status" aria-live="polite"></p><style>
+</head><body><audio id="archive-audio" preload="metadata"></audio><main id="app" aria-label="WMC Nasheed Archive"><p>Preparing your nasheed archive…</p></main><p id="status" role="status" aria-live="polite"></p><style>
 .screen-launch{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #ffffff24;border-radius:99px;background:#ffffff09;color:#e5ece9;font:500 13px system-ui;cursor:pointer}.screen-launch svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}.screen-mode{position:fixed;inset:0;z-index:100000;background:#000;color:#fff;overflow:hidden}.screen-mode[hidden]{display:none}.screen-mode:focus{outline:none}.screen-canvas{position:absolute;inset:0;display:grid;place-items:center;background:#000}.screen-art{width:100%;height:100%;object-fit:contain}.screen-logo{width:min(55vw,700px);height:auto;max-height:65vh;object-fit:contain}.screen-toolbar{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:20px;background:#152024ed;border:1px solid #ffffff25;transition:opacity .4s;max-width:94vw;box-sizing:border-box}.screen-toolbar button{background:#ffffff0b;border:1px solid #ffffff20;border-radius:12px;padding:12px;color:#fff;cursor:pointer;font:500 14px system-ui;white-space:nowrap}.screen-toolbar button:focus-visible{outline:3px solid #d2a96e;outline-offset:3px}.screen-meta{min-width:100px;text-align:center;font:500 14px system-ui}.screen-meta small{display:block;font-size:10px;color:#a5b5b6;margin-top:5px}.screen-credit{position:absolute;left:18px;top:18px;font:11px system-ui;color:#c8d4d4;background:#0009;padding:7px;border-radius:6px}.screen-credit a{color:inherit}.screen-mode.sleep{cursor:none}.screen-mode.sleep .screen-toolbar,.screen-mode.sleep .screen-credit{opacity:0;pointer-events:none}.screen-notice{font:12px system-ui;text-align:center;color:#bdcbcb;position:absolute;top:20px;left:20px;right:20px}.screen-notice:empty{display:none}@media(max-width:600px){.screen-toolbar{gap:6px;padding:8px;bottom:15px}.screen-toolbar button{font-size:12px;padding:12px 9px}.screen-meta{min-width:65px;font-size:12px}.screen-logo{width:75vw}}@media(prefers-reduced-motion:reduce){.screen-toolbar{transition:none}}
 </style>
 <style>
