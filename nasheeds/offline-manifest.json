@@ -1,5 +1,5 @@
 {
-  "version": "da33b10662ff27da",
+  "version": "3b6e222cad535370",
   "trackCount": 55,
   "files": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "url": "/nasheeds/",
-      "bytes": 73682,
+      "bytes": 95138,
       "kind": "asset",
-      "revision": "69e5b8d56a843cb70da92e00bf4345b216e187e6"
+      "revision": "92eccc0a01eb93c6b7ebac21f650325607071707"
     },
     {
       "url": "/nasheeds/criterion-logo-dark.svg",
