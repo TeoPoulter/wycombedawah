@@ -1,5 +1,5 @@
 {
-  "version": "a4e85ccfc81fb31a",
+  "version": "da33b10662ff27da",
   "trackCount": 55,
   "files": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "url": "/nasheeds/",
-      "bytes": 73675,
+      "bytes": 73682,
       "kind": "asset",
-      "revision": "e4d4db8c12ef66ac307331311263470c9bb4e47f"
+      "revision": "69e5b8d56a843cb70da92e00bf4345b216e187e6"
     },
     {
       "url": "/nasheeds/criterion-logo-dark.svg",
@@ -64,9 +64,9 @@
     },
     {
       "url": "/nasheeds/offline-download.js",
-      "bytes": 14866,
+      "bytes": 16960,
       "kind": "asset",
-      "revision": "a72b32444a7fccb7cd759934d7aa044fe4b6ace6"
+      "revision": "4974509d2d928f545ef331dc58fbd768100022a9"
     },
     {
       "url": "/nasheeds/reflection-cover.svg",

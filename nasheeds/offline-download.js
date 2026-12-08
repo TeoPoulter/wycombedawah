@@ -5,19 +5,17 @@ const host = document.getElementById('offline-downloads');
 const icon = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
 
 host.innerHTML = `<style>
-#offline-downloads{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 16px;border:1px solid #ffffff15;border-radius:14px;background:#ffffff04;color:#edf2ef;font-family:inherit}
-#offline-downloads .offline-copy{display:grid;min-width:0;gap:4px}
-#offline-downloads strong{font:600 14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-#offline-downloads small{font:400 12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#a6b6b5;font-variant-numeric:tabular-nums}
+#offline-downloads{display:flex;align-items:center;gap:4px 12px;max-width:100%;justify-self:start;color:#9eb0af;font:400 12px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#offline-downloads[hidden],#offline-downloads [hidden]{display:none}
+#offline-downloads button{display:inline-flex;align-items:center;gap:6px;flex-shrink:0;min-height:44px;padding:0 3px;color:#c5d2cd;background:transparent;border:0;border-radius:4px;font:inherit;font-size:13px;font-weight:500;cursor:pointer}
+#offline-downloads button:hover span{text-decoration:underline;text-underline-offset:3px}
+#offline-downloads small{font:inherit;font-variant-numeric:tabular-nums}
+#offline-downloads .offline-copy{display:flex;align-items:center;flex-wrap:wrap;gap:3px 10px;min-width:0}
 #offline-downloads [data-offline-status]:empty{display:none}
-#offline-downloads button{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 14px;font:600 13px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#eaf1ed;background:#ffffff0b;border:1px solid #ffffff24;border-radius:24px;cursor:pointer}
-#offline-downloads button:disabled{cursor:default}
-#offline-downloads[data-state=ready] button{color:#c6dfcc;border-color:#94baa136}
-#offline-downloads progress{width:min(230px,100%);height:5px;border:0;border-radius:4px;overflow:hidden;accent-color:#c5d8c8}
+#offline-downloads progress{width:min(88px,24vw);height:4px;border:0;border-radius:4px;overflow:hidden;accent-color:#acc5b4}
 #offline-downloads progress::-webkit-progress-bar{background:#ffffff20}
-#offline-downloads progress::-webkit-progress-value{background:#c5d8c8}
-@media(max-width:480px){#offline-downloads{gap:9px;padding:10px 12px}#offline-downloads button{font-size:12px;padding:8px 10px}}
-</style><div class="offline-copy"><strong>Offline listening</strong><small data-offline-summary></small><progress data-offline-progress hidden aria-label="Download progress"></progress><small data-offline-status role="status"></small></div><button type="button" data-offline-action disabled>${icon}<span>Download all</span></button>`;
+#offline-downloads progress::-webkit-progress-value{background:#acc5b4}
+</style><button type="button" data-offline-action disabled>${icon}<span>Download all</span></button><div class="offline-copy"><small data-offline-summary></small><progress data-offline-progress hidden aria-label="Download progress"></progress><small data-offline-status role="status"></small></div>`;
 
 const button = host.querySelector('[data-offline-action]');
 const buttonLabel = button.querySelector('span');
@@ -42,18 +40,19 @@ let refreshGeneration = 0;
 let initialised = false;
 
 function present(state, label, message = '') {
+  host.hidden = state === 'ready' || state === 'checking';
   host.dataset.state = state;
+  button.hidden = host.hidden || state === 'saving' || state === 'waiting' || state === 'unavailable';
+  button.disabled = button.hidden;
   buttonLabel.textContent = label;
-  button.disabled = ['ready', 'checking', 'unavailable'].includes(state);
-  button.querySelector('svg').style.display = ['saving', 'ready', 'waiting'].includes(state) ? 'none' : '';
   progress.hidden = !['saving', 'partial', 'waiting'].includes(state);
-  if (totalBytes) summary.textContent = trackCount + ' tracks · ' + mb(totalBytes);
+  if (totalBytes) summary.textContent = mb(totalBytes);
   status.textContent = message;
 }
 
 function displaySaved(message = '') {
   if (saved.size === files.length && manifestSaved) {
-    present('ready', 'Available offline', 'Every track is saved on this device.');
+    present('ready', '');
   } else if (saved.size) {
     present('partial', 'Resume download', message || savedTracks + ' of ' + recordings + ' recordings saved.');
   } else {
@@ -137,19 +136,61 @@ function record(file) {
   if (file.kind === 'audio') savedTracks++;
 }
 
+const playerFiles = new Set(['/nasheeds/', '/nasheeds/offline-download.js']);
+
+function matchesSaved(response, file) {
+  return !!response && !!file && response.status === 200 &&
+    response.headers.get('X-WMC-Revision') === file.revision &&
+    Number(response.headers.get('Content-Length')) === file.bytes;
+}
+
 async function inspectSaved(cache) {
-  const valid = await Promise.all(files.map(async file => {
-    const response = await cache.match(file.url);
-    return !!response && response.status === 200 && response.headers.get('X-WMC-Revision') === file.revision &&
-      Number(response.headers.get('Content-Length')) === file.bytes;
-  }));
   const cachedManifest = await cache.match(MANIFEST);
   const stored = cachedManifest && await cachedManifest.json().catch(() => null);
-  const manifestSaved = stored?.version === manifestVersion && stored.trackCount === trackCount &&
-    Array.isArray(stored.files) && stored.files.length === files.length &&
-    files.every((file, i) => file.url === stored.files[i]?.url && file.bytes === stored.files[i].bytes &&
-      file.kind === stored.files[i].kind && file.revision === stored.files[i].revision);
-  return {valid, manifestSaved};
+  const previous = new Map((Array.isArray(stored?.files) ? stored.files : []).map(file => [file?.url, file]));
+  const cached = await Promise.all(files.map(file => cache.match(file.url)));
+  const valid = files.map((file, i) => matchesSaved(cached[i], file));
+  const sameCatalogueSize = stored?.trackCount === trackCount && previous.size === files.length;
+  const manifestSaved = sameCatalogueSize && stored.version === manifestVersion && files.every(file => {
+    const prior = previous.get(file.url);
+    return prior?.kind === file.kind && prior.bytes === file.bytes && prior.revision === file.revision;
+  });
+
+  // A cosmetic player release may transparently replace the old shell or download control.
+  // Evicted files and changed recordings still use the normal, explicit resume action.
+  const outdated = files.filter((file, i) => !valid[i]);
+  const completePriorPlayer = sameCatalogueSize && stored.version !== manifestVersion &&
+    files.every((file, i) => {
+      const prior = previous.get(file.url);
+      if (prior?.kind !== file.kind) return false;
+      if (prior.revision === file.revision && prior.bytes === file.bytes) return valid[i];
+      return playerFiles.has(file.url) && (valid[i] || matchesSaved(cached[i], prior));
+    });
+  const playerUpdate = completePriorPlayer && outdated.reduce((bytes, file) => bytes + file.bytes, 0) <= 1024 * 1024;
+  return {valid, manifestSaved, playerUpdate, outdated, storedVersion: stored?.version};
+}
+
+async function refreshPlayerFiles(cache, snapshot) {
+  const update = async () => {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    try {
+      // A tab opened before a newer deployment must never roll a device back.
+      const options = {cache: 'no-store', headers: {'X-WMC-Download': '1'}, signal: controller.signal};
+      const current = await fetch(MANIFEST, options);
+      if (!current.ok || (await current.json()).version !== manifestVersion) return;
+      const replacements = await Promise.all(snapshot.outdated.map(file =>
+        verifiedFile(file, controller.signal, false)));
+      const previous = await cache.match(MANIFEST);
+      if (!previous || (await previous.json()).version !== snapshot.storedVersion) return;
+      for (const [i, file] of snapshot.outdated.entries()) await cache.put(file.url, replacements[i]);
+      await cache.put(MANIFEST, manifestResponse.clone());
+    } finally {
+      clearTimeout(timeout);
+    }
+  };
+  if (navigator.locks) await navigator.locks.request(CACHE, update);
+  else await update();
 }
 
 function applySnapshot(snapshot) {
@@ -165,15 +206,21 @@ async function refreshSaved() {
   const generation = ++refreshGeneration;
   const cache = await caches.open(CACHE);
   if (active || generation !== refreshGeneration) return;
-  const snapshot = await inspectSaved(cache);
+  let snapshot = await inspectSaved(cache);
+  if (!active && generation === refreshGeneration && snapshot.playerUpdate) {
+    try { await refreshPlayerFiles(cache, snapshot); }
+    catch { /* The previous download remains usable if the update is interrupted. */ }
+    snapshot = await inspectSaved(await caches.open(CACHE));
+  }
   if (active || generation !== refreshGeneration) return;
   const unchanged = manifestSaved === snapshot.manifestSaved &&
     files.every((file, index) => saved.has(file.url) === snapshot.valid[index]);
   applySnapshot(snapshot);
-  if (!unchanged || host.dataset.state === 'checking') displaySaved();
+  if (snapshot.playerUpdate) present('ready', '');
+  else if (!unchanged || host.dataset.state === 'checking') displaySaved();
 }
 
-async function verifiedFile(file, signal) {
+async function verifiedFile(file, signal, reportProgress = true) {
   const url = new URL(file.url, location.href);
   url.searchParams.set('__wmc_download', file.revision);
   const response = await fetch(url, {cache:'no-store', signal, headers:{'X-WMC-Download':'1'}});
@@ -190,7 +237,7 @@ async function verifiedFile(file, signal) {
     body.set(chunk, prefix.length + length);
     length += chunk.length;
     const now = performance.now();
-    if (now - lastPaint > 200 || length === file.bytes) {
+    if (reportProgress && (now - lastPaint > 200 || length === file.bytes)) {
       progress.value = savedBytes + length;
       summary.textContent = mb(progress.value) + ' of ' + mb(totalBytes);
       lastPaint = now;
@@ -235,7 +282,7 @@ async function download(signal) {
     if (saved.has(file.url)) continue;
     const message = file.kind === 'audio' ?
       'Saving recording ' + (savedTracks + 1) + ' of ' + recordings + '…' : 'Saving the player and artwork…';
-    present('saving', 'Pause download', message + ' Keep this page open.');
+    present('saving', '', message + ' Keep this page open.');
     progress.value = savedBytes;
     const response = await verifiedFile(file, signal);
     if (signal.aborted) return;
@@ -263,7 +310,7 @@ async function startDownload() {
   ++refreshGeneration;
   active = new AbortController();
   const {signal} = active;
-  present('saving', 'Pause download', 'Preparing download…');
+  present('saving', '', 'Preparing download…');
   // Request protection against eviction where the browser offers persistent storage.
   navigator.storage?.persist?.().catch(() => {});
   try {
@@ -274,7 +321,7 @@ async function startDownload() {
         return true;
       });
       if (!acquired && !signal.aborted) {
-        present('waiting', 'Cancel wait', 'Another tab is saving the archive.');
+        present('waiting', '', 'Another tab is saving the archive.');
         await navigator.locks.request(CACHE, {signal}, () => download(signal));
       }
     } else {
