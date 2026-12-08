@@ -68,6 +68,7 @@ html,body{background:#0b1113;color:#f5f6f6;font-family:-apple-system,BlinkMacSys
 
 const icon = (name) => `<span class="icon">${icons[name] || ''}</span>`;
 const app=document.querySelector('#app');
+const offlineControls = document.getElementById('offline-downloads');
 const esc=(s='')=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const formatTime=(v=0)=>`${Math.floor(v/60)}:${String(Math.floor(v%60)).padStart(2,'0')}`;
 let saved={};try{saved=JSON.parse(localStorage.getItem('wmc-nasheeds-v1'))||{}}catch{}
@@ -103,7 +104,10 @@ function render(){
  const active=document.activeElement;const focusKey=active?.getAttributeNames?.().find(k=>k.startsWith('data-'));
  const focusValue=focusKey?active.getAttribute(focusKey):null;
  const changed=lastPlaylist!==playlist.id,trackChanged=lastTrack!==track.id;
- app.innerHTML=panel(playlist,track,duration,'open','false');bind();progress();syncPlayback();
+ app.innerHTML=panel(playlist,track,duration,'open','false');
+ offlineControls.archiveCatalogue ??= musicLibrary.playlists.map(p => ({cover:p.cover, tracks:p.tracks.map(t => t.src)}));
+ app.querySelector('.playlist-switcher').before(offlineControls);
+ bind();progress();syncPlayback();
  if(focusKey){const target=[...app.querySelectorAll(`[${focusKey}]`)].find(e=>e.getAttribute(focusKey)===focusValue);target?.focus({preventScroll:true})}
  if(!reducedMotion.matches){
   if(changed)app.querySelectorAll('.track-row').forEach((row,i)=>row.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:300,delay:Math.min(i,8)*22,fill:'backwards',easing:'cubic-bezier(.2,.8,.2,1)'}));
@@ -201,7 +205,7 @@ try{musicLibrary={"version":2,"generatedAt":"2026-08-31T13:10:29.281Z","playlist
 <meta name="application-name" content="WMC Nasheeds">
 <meta name="apple-mobile-web-app-title" content="Nasheeds">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-</head><body><audio id="archive-audio" preload="metadata"></audio><main id="app" aria-label="WMC Nasheed Archive"><p>Preparing your nasheed archive…</p></main><p id="status" role="status" aria-live="polite"></p><style>
+</head><body><audio id="archive-audio" preload="metadata"></audio><section id="offline-downloads" aria-label="Offline listening"></section><main id="app" aria-label="WMC Nasheed Archive"><p>Preparing your nasheed archive…</p></main><p id="status" role="status" aria-live="polite"></p><style>
 .screen-launch{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #ffffff24;border-radius:99px;background:#ffffff09;color:#e5ece9;font:500 13px system-ui;cursor:pointer}.screen-launch svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}.screen-mode{position:fixed;inset:0;z-index:100000;background:#000;color:#fff;overflow:hidden}.screen-mode[hidden]{display:none}.screen-mode:focus{outline:none}.screen-canvas{position:absolute;inset:0;display:grid;place-items:center;background:#000}.screen-art{width:100%;height:100%;object-fit:contain}.screen-logo{width:min(55vw,700px);height:auto;max-height:65vh;object-fit:contain}.screen-toolbar{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:20px;background:#152024ed;border:1px solid #ffffff25;transition:opacity .4s;max-width:94vw;box-sizing:border-box}.screen-toolbar button{background:#ffffff0b;border:1px solid #ffffff20;border-radius:12px;padding:12px;color:#fff;cursor:pointer;font:500 14px system-ui;white-space:nowrap}.screen-toolbar button:focus-visible{outline:3px solid #d2a96e;outline-offset:3px}.screen-meta{min-width:100px;text-align:center;font:500 14px system-ui}.screen-meta small{display:block;font-size:10px;color:#a5b5b6;margin-top:5px}.screen-credit{position:absolute;left:18px;top:18px;font:11px system-ui;color:#c8d4d4;background:#0009;padding:7px;border-radius:6px}.screen-credit a{color:inherit}.screen-mode.sleep{cursor:none}.screen-mode.sleep .screen-toolbar,.screen-mode.sleep .screen-credit{opacity:0;pointer-events:none}.screen-notice{font:12px system-ui;text-align:center;color:#bdcbcb;position:absolute;top:20px;left:20px;right:20px}.screen-notice:empty{display:none}@media(max-width:600px){.screen-toolbar{gap:6px;padding:8px;bottom:15px}.screen-toolbar button{font-size:12px;padding:12px 9px}.screen-meta{min-width:65px;font-size:12px}.screen-logo{width:75vw}}@media(prefers-reduced-motion:reduce){.screen-toolbar{transition:none}}
 </style>
 <style>
@@ -392,4 +396,4 @@ document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement=
 function install(){const head=player.querySelector('.music-panel-head');if(!head||head.querySelector('.screen-launch'))return;const button=document.createElement('button');button.type='button';button.className='screen-launch';button.title='Full screen: left/right arrows, Enter or tap to change style; up/down switches WMC and Criterion. Back/Escape exits. Your choice is remembered.';button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg> Screen';button.onclick=open;head.append(button)}
 document.addEventListener('visibilitychange',()=>screen.classList.toggle('motion-paused',document.hidden));
 new MutationObserver(install).observe(player,{childList:true,subtree:true});install();
-</script></body></html>
+</script><script type="module" src="/nasheeds/offline-download.js"></script></body></html>
