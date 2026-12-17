@@ -67,7 +67,7 @@ body{height:100vh;height:100dvh}
 <hr>
 <div class="actions"><button id="scroll-play" type="button">Start auto-scroll</button><button id="scroll-stop" type="button" disabled>Stop scroll</button></div>
 <label>Scrolling speed<select id="scroll-speed"><option value="5">Extra slow</option><option value="12" selected>Very slow</option><option value="24">Slow</option><option value="48">Medium</option><option value="90">Fast</option></select></label>
-<p>⌥⇧D controls · ⌥⇧R dictate/pause · ⌥⇧S auto-scroll/pause · Esc close controls</p>
+<p>⌥⇧D controls · ⌥⇧R dictate/pause · ⌘S auto-scroll/pause · Esc close controls</p>
 </section>
 </main>
 <script>
@@ -124,7 +124,7 @@ document.addEventListener('keydown',e=>{
   }
   if(e.altKey&&e.shiftKey&&e.code==='KeyD'){e.preventDefault();togglePanel();return}
   if(e.altKey&&e.shiftKey&&e.code==='KeyR'){e.preventDefault();toggleDictation();return}
-  if(e.altKey&&e.shiftKey&&e.code==='KeyS'){e.preventDefault();toggleScroll();return}
+  if(((e.metaKey||e.ctrlKey)&&!e.altKey&&!e.shiftKey||e.altKey&&e.shiftKey)&&e.code==='KeyS'){e.preventDefault();toggleScroll();return}
   if(e.key==='Escape'){if(!panel.hidden){togglePanel(false);e.preventDefault()}else focusEditor()}
 });
 document.addEventListener('fullscreenchange',schedule);
