@@ -9,115 +9,66 @@
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#111;color:#fff}
-body{margin:0;height:100vh;height:100dvh;overflow:hidden}
-#app{height:100%;display:flex;flex-direction:column;position:relative;background:#111;color:#fff}
-#stage{flex:1;min-height:0;min-width:0;display:flex;overflow:auto;padding:clamp(12px,2.4vw,36px);position:relative}
-#display,#measure{font-family:inherit;font-weight:700;line-height:1.04;letter-spacing:-.035em;text-align:center;white-space:pre-wrap;overflow-wrap:normal;word-break:normal;unicode-bidi:plaintext}
-#display{width:100%;margin:auto;min-width:0;cursor:text}
-#display.empty{color:#777;font-weight:600;letter-spacing:-.03em}
-#measure{position:absolute;visibility:hidden;pointer-events:none;left:0;top:0;z-index:-1}
-#panel{flex:none;padding:12px clamp(12px,2vw,24px) max(12px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;background:#1a1a1a;border-top:1px solid #333}
-#controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-#size{font-size:13px;font-variant-numeric:tabular-nums;color:#bbb;min-width:75px}
-.spacer{flex:1}
-button{border:1px solid #454545;background:#262626;color:#fff;border-radius:9px;padding:10px 14px;min-height:42px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
-button:hover{background:#393939}button:focus-visible,textarea:focus-visible{outline:2px solid #7ab3ff;outline-offset:2px}
-.primary{background:#eee;color:#111;border-color:#eee}.primary:hover{background:#fff}
-textarea{width:100%;height:72px;resize:vertical;min-height:44px;max-height:30dvh;padding:12px 14px;border:1px solid #444;border-radius:10px;background:#111;color:#fff;font:inherit;font-size:16px;line-height:1.4}
-textarea::placeholder{color:#888}
-#hint{font-size:12px;color:#aaa;margin:0}
-#return{display:none;position:absolute;right:12px;bottom:12px;z-index:5;opacity:.5}
-#return:hover,#return:focus-visible{opacity:1}
-#app.presenting #panel{display:none}#app.presenting #return{display:block}
-#app.presenting #stage{padding:clamp(8px,1.3vw,24px)}
-#app.light{background:#fff;color:#111}
-#app.light #display.empty{color:#999}
-#app.light #panel{color:#111;background:#f4f4f4;border-color:#ddd}
-#app.light button{background:#fff;color:#111;border-color:#ccc}
-#app.light .primary{background:#111;color:#fff;border-color:#111}
-#app.light #size,#app.light #hint{color:#666}
-#app.light textarea{background:#fff;color:#111;border-color:#ccc}
-@media(max-width:600px){#controls{gap:6px}button{padding:9px 10px}#hint{display:none}.spacer{display:none}textarea{height:58px}}
+html,body{height:100%;margin:0;overflow:hidden}
+body{height:100vh;height:100dvh}
+#stage{height:100%;width:100%;display:flex;overflow:auto;padding:clamp(8px,1.3vw,24px);background:#111;color:#fff;cursor:text}
+#display{flex:none;width:100%;min-width:0;margin:auto;outline:none;border:0;padding:0;font:700 48px/1.04 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.035em;text-align:center;white-space:pre-wrap;overflow-wrap:normal;word-break:normal;unicode-bidi:plaintext;caret-color:currentColor}
+#display:empty::before{content:attr(data-placeholder);color:#717171;font-weight:600;pointer-events:none}
+#stage.light{background:#fff;color:#111}
+#stage.light #display:empty::before{color:#999}
 </style>
 </head>
 <body>
-<main id="app">
-<div id="stage" aria-label="Text display"><div id="display" dir="auto" class="empty" title="Click to edit">Type or paste text</div></div>
-<div id="measure" dir="auto" aria-hidden="true"></div>
-<section id="panel" aria-label="Text controls">
-<textarea id="input" aria-label="Text to display" placeholder="Type or paste anything here…" spellcheck="false" autocomplete="off"></textarea>
-<div id="controls">
-<button id="smaller" type="button" title="Option + Shift + comma">A−</button>
-<button id="larger" type="button" title="Option + Shift + space or period">A+</button>
-<button id="fit" type="button">Auto fit</button>
-<span id="size" aria-live="polite"></span>
-<span class="spacer"></span>
-<button id="theme" type="button">Light mode</button>
-<button id="clear" type="button">Clear</button>
-<button id="present" class="primary" type="button">Full screen</button>
-</div>
-<p id="hint">⌥⇧ Space or ⌥⇧ . to enlarge · ⌥⇧ , to shrink · Esc to edit · ⌘/Ctrl + Shift + F for full screen</p>
-</section>
-<button id="return" type="button" title="Exit full screen (Esc)">Edit text</button>
+<main id="stage">
+<div id="display" contenteditable="plaintext-only" role="textbox" aria-label="Text display – type or paste directly here" aria-multiline="true" dir="auto" spellcheck="false" autocapitalize="off" autocomplete="off" data-placeholder="Type or paste text"></div>
 </main>
 <script>
 'use strict';
-const app=document.getElementById('app'),stage=document.getElementById('stage'),display=document.getElementById('display'),measure=document.getElementById('measure'),input=document.getElementById('input'),size=document.getElementById('size');
-let scale=1,base=1,frame=0,presenting=false;
+const stage=document.getElementById('stage'),display=document.getElementById('display');
+let scale=1,frame=0;
 function fit(){
-  const text=input.value, empty=!text.length;
-  display.textContent=empty?'Type or paste text':text;
-  display.classList.toggle('empty',empty);
-  measure.textContent=display.textContent;
-  measure.style.fontWeight=empty?'600':'700';
-  measure.style.letterSpacing=empty?'-.03em':'-.035em';
   const css=getComputedStyle(stage);
   const w=Math.max(1,stage.clientWidth-parseFloat(css.paddingLeft)-parseFloat(css.paddingRight));
   const h=Math.max(1,stage.clientHeight-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom));
-  measure.style.width=w+'px';
+  const empty=!display.innerText.trim();
   let lo=1,hi=Math.min(10000,Math.max(w,h)*2);
   if(empty)hi=Math.min(hi,80);
-  for(let i=0;i<24;i++){
+  for(let i=0;i<20;i++){
     const mid=(lo+hi)/2;
-    measure.style.fontSize=mid+'px';
-    if(measure.scrollWidth<=w+0.5&&measure.getBoundingClientRect().height<=h+0.5)lo=mid;else hi=mid;
+    display.style.fontSize=mid+'px';
+    if(display.scrollWidth<=display.clientWidth&&display.getBoundingClientRect().height<=h+.5)lo=mid;else hi=mid;
   }
-  base=Math.max(1,Math.floor(lo*10)/10);
-  const font=Math.max(1,Math.min(10000,base*scale));
-  display.style.fontSize=font+'px';
-  size.textContent=Math.round(font)+' px'+(scale===1?' · auto':'');
+  display.style.fontSize=Math.max(1,Math.min(10000,Math.floor(lo*10)/10*scale))+'px';
 }
 function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(fit)}
 function zoom(factor){scale=Math.max(.04,Math.min(10,scale*factor));schedule()}
-function reset(){scale=1;schedule()}
-function edit(){if(presenting)exitPresentation();input.focus()}
-async function enterPresentation(){if(presenting)return;presenting=true;app.classList.add('presenting');input.blur();schedule();try{if(!document.fullscreenElement&&app.requestFullscreen)await app.requestFullscreen()}catch{}}
-async function exitPresentation(){presenting=false;app.classList.remove('presenting');schedule();try{if(document.fullscreenElement)await document.exitFullscreen()}catch{}input.focus()}
-input.addEventListener('input',schedule);
-display.addEventListener('click',edit);
-document.getElementById('larger').addEventListener('click',()=>zoom(1.12));
-document.getElementById('smaller').addEventListener('click',()=>zoom(1/1.12));
-document.getElementById('fit').addEventListener('click',reset);
-document.getElementById('clear').addEventListener('click',()=>{input.value='';reset();input.focus()});
-document.getElementById('theme').addEventListener('click',e=>{const light=app.classList.toggle('light');e.currentTarget.textContent=light?'Dark mode':'Light mode';document.querySelector('meta[name=theme-color]').content=light?'#ffffff':'#111111'});
-document.getElementById('present').addEventListener('click',enterPresentation);
-document.getElementById('return').addEventListener('click',exitPresentation);
-document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&presenting){presenting=false;app.classList.remove('presenting');input.focus()}schedule()});
+function focusEditor(){display.focus({preventScroll:true})}
+display.addEventListener('input',schedule);
+stage.addEventListener('click',e=>{if(e.target===stage)focusEditor()});
 document.addEventListener('keydown',e=>{
   if(e.isComposing)return;
   const mod=e.altKey||e.metaKey||e.ctrlKey;
   if(mod&&e.shiftKey&&['Space','Period','Comma'].includes(e.code)){
     e.preventDefault();zoom(e.code==='Comma'?1/1.12:1.12);return
   }
-  if((e.metaKey||e.ctrlKey)&&e.shiftKey&&e.code==='KeyF'){e.preventDefault();presenting?exitPresentation():enterPresentation();return}
-  if(e.key==='Escape'&&presenting){e.preventDefault();exitPresentation();return}
+  if(e.altKey&&e.shiftKey&&e.code==='Digit0'){e.preventDefault();scale=1;schedule();return}
+  if(e.altKey&&e.shiftKey&&e.code==='KeyL'){
+    e.preventDefault();const light=stage.classList.toggle('light');
+    document.querySelector('meta[name=theme-color]').content=light?'#ffffff':'#111111';
+    return
+  }
+  if((e.metaKey||e.ctrlKey)&&e.shiftKey&&e.code==='KeyF'){
+    e.preventDefault();
+    try{if(document.fullscreenElement)document.exitFullscreen()?.catch(()=>{});else stage.requestFullscreen?.()?.catch(()=>{})}catch{}
+    return
+  }
+  if(e.key==='Escape'){focusEditor()}
 });
-document.addEventListener('paste',e=>{if(e.target===input)return;const text=e.clipboardData?.getData('text/plain');if(text==null)return;e.preventDefault();input.value=text;reset()});
+document.addEventListener('fullscreenchange',schedule);
 new ResizeObserver(schedule).observe(stage);
 window.addEventListener('resize',schedule);
 document.fonts?.ready.then(schedule);
-fit();
-input.focus();
+fit();focusEditor();
 </script>
 </body>
 </html>
