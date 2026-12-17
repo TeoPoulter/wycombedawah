@@ -11,7 +11,7 @@
 :root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#111;color:#fff}
 html,body{height:100%;margin:0;overflow:hidden}
 body{height:100vh;height:100dvh}
-#stage{height:100%;width:100%;display:flex;overflow:auto;padding:clamp(8px,1.3vw,24px);background:#111;color:#fff;cursor:text}
+#stage{height:100%;width:100%;display:flex;overflow:hidden;padding:clamp(8px,1.3vw,24px);background:#111;color:#fff;cursor:text}
 #display{flex:none;width:100%;min-width:0;margin:auto;outline:none;border:0;padding:0;font:700 48px/1.04 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.035em;text-align:center;white-space:pre-wrap;overflow-wrap:normal;word-break:normal;unicode-bidi:plaintext;caret-color:currentColor}
 #display:empty::before{content:attr(data-placeholder);color:#717171;font-weight:600;pointer-events:none}
 #stage.light{background:#fff;color:#111}
@@ -27,6 +27,7 @@ body{height:100vh;height:100dvh}
 const stage=document.getElementById('stage'),display=document.getElementById('display');
 let scale=1,frame=0;
 function fit(){
+  stage.style.overflow='hidden';
   const css=getComputedStyle(stage);
   const w=Math.max(1,stage.clientWidth-parseFloat(css.paddingLeft)-parseFloat(css.paddingRight));
   const h=Math.max(1,stage.clientHeight-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom));
@@ -36,9 +37,16 @@ function fit(){
   for(let i=0;i<20;i++){
     const mid=(lo+hi)/2;
     display.style.fontSize=mid+'px';
-    if(display.scrollWidth<=display.clientWidth&&display.getBoundingClientRect().height<=h+.5)lo=mid;else hi=mid;
+    if(display.scrollWidth<=display.clientWidth&&display.getBoundingClientRect().height<=h-1)lo=mid;else hi=mid;
   }
-  display.style.fontSize=Math.max(1,Math.min(10000,Math.floor(lo*10)/10*scale))+'px';
+  let font=Math.max(1,Math.floor(lo*10)/10);
+  display.style.fontSize=font+'px';
+  for(let i=0;i<30&&font>1&&(display.getBoundingClientRect().height>h-1||display.scrollWidth>display.clientWidth);i++){
+    font=Math.max(1,font*.975);display.style.fontSize=font+'px';
+  }
+  display.style.fontSize=Math.max(1,Math.min(10000,font*scale))+'px';
+  stage.style.overflow=scale>1?'auto':'hidden';
+  if(scale<=1){stage.scrollTop=0;stage.scrollLeft=0;}
 }
 function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(fit)}
 function zoom(factor){scale=Math.max(.04,Math.min(10,scale*factor));schedule()}
