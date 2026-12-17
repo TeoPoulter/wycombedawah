@@ -43,6 +43,11 @@ body{height:100vh;height:100dvh}
 #reader-panel hr{border:0;border-top:1px solid var(--ui-border);margin:14px 0}
 #reader-panel p{margin:8px 0 0;color:var(--ui-muted);font-size:13px;line-height:1.4}
 #reader-panel .status{color:var(--ui-text);min-height:20px}
+#reader-panel .speed-row{display:flex;align-items:center;gap:8px}
+#reader-panel .speed-row input{flex:1;min-width:40px;accent-color:#b9b9b9}
+#reader-panel .speed-row button{min-width:40px;padding:8px 10px}
+#scroll-speed-toast{position:fixed;top:max(14px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:25;pointer-events:none;background:var(--ui-bg);color:var(--ui-text);border:1px solid var(--ui-border);border-radius:100px;padding:8px 14px;font-size:13px;font-variant-numeric:tabular-nums;opacity:0;transition:opacity .15s}
+#scroll-speed-toast.show{opacity:1}
 ::highlight(dictation){background:#e5ad494a;color:inherit}
 @media (hover:none){#reading-edge{opacity:.65}}
 </style>
@@ -66,16 +71,48 @@ body{height:100vh;height:100dvh}
 </div>
 <hr>
 <div class="actions"><button id="scroll-play" type="button">Start auto-scroll</button><button id="scroll-stop" type="button" disabled>Stop scroll</button></div>
-<label>Scrolling speed<select id="scroll-speed"><option value="5">Extra slow</option><option value="12" selected>Very slow</option><option value="24">Slow</option><option value="48">Medium</option><option value="90">Fast</option></select></label>
-<p>⌥⇧D controls · ⌥⇧R dictate/pause · ⌘S auto-scroll/pause · Esc close controls</p>
+<label for="scroll-speed">Scrolling speed · <output id="scroll-speed-value">12 px/s</output></label>
+<div class="speed-row"><button type="button" id="scroll-slower" aria-label="Slower scrolling">↓</button><input id="scroll-speed" type="range" min="2" max="120" step="1" value="12" aria-label="Scrolling speed"><button type="button" id="scroll-faster" aria-label="Faster scrolling">↑</button></div>
+<p>⌥⇧D controls · ⌥⇧R dictate/pause · ⌘S auto-scroll/pause · ↑ faster · ↓ slower · Esc close controls</p>
 </section>
+<div id="scroll-speed-toast" aria-live="polite"></div>
 </main>
 <script>
 'use strict';
 const stage=document.getElementById('stage'),display=document.getElementById('display');
 let scale=1,frame=0;
 let scrollMode=false,scrollRunning=false,dictating=false,paused=false,finished=false;
+function captureScrollAnchor(){
+  const top=stage.scrollTop,max=Math.max(0,stage.scrollHeight-stage.clientHeight);
+  const anchor={top,ratio:max?top/max:0,range:null,offset:0};
+  if(top<=1||!max)return anchor;
+  const box=stage.getBoundingClientRect();
+  for(const [x,y] of [[.5,.28],[.5,.4],[.35,.28],[.65,.28]]){
+    const px=box.left+box.width*x,py=box.top+box.height*y;
+    let range=null;
+    try{
+      if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(px,py);if(p){range=document.createRange();range.setStart(p.offsetNode,p.offset);range.collapse(true)}}
+      if(!range&&document.caretRangeFromPoint)range=document.caretRangeFromPoint(px,py);
+      if(!range||!display.contains(range.startContainer))continue;
+      const rect=range.getBoundingClientRect();
+      if(rect.height>0){anchor.range=range;anchor.offset=rect.top-box.top;break}
+    }catch{}
+  }
+  return anchor;
+}
+function restoreScrollAnchor(anchor){
+  if(!anchor)return;
+  const max=Math.max(0,stage.scrollHeight-stage.clientHeight);
+  let desired=anchor.top<=1?0:anchor.ratio*max;
+  if(anchor.range){
+    const rect=anchor.range.getBoundingClientRect(),box=stage.getBoundingClientRect();
+    if(rect.height>0)desired=stage.scrollTop+rect.top-box.top-anchor.offset;
+  }
+  stage.scrollTop=Math.max(0,Math.min(max,desired));
+  scrollPosition=stage.scrollTop;lastAppliedScroll=stage.scrollTop;lastScroll=0;
+}
 function fit(){
+  const anchor=scrollMode?captureScrollAnchor():null;
   const reading=scrollMode||(dictating&&document.getElementById('follow-speech').checked);
   stage.classList.toggle('reading',reading);
   stage.style.overflow='hidden';
@@ -98,7 +135,8 @@ function fit(){
   const readingFont=Math.max(24,Math.min(46,stage.clientWidth*.055));
   display.style.fontSize=Math.max(1,Math.min(10000,(reading?Math.max(font,readingFont):font)*scale))+'px';
   stage.style.overflow=reading||scale>1?'auto':'hidden';
-  if(!reading&&scale<=1){stage.scrollTop=0;stage.scrollLeft=0;}
+  if(scrollMode)restoreScrollAnchor(anchor);
+  else if(!reading&&scale<=1){stage.scrollTop=0;stage.scrollLeft=0;}
 }
 function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(fit)}
 function zoom(factor){scale=Math.max(.04,Math.min(10,scale*factor));schedule()}
@@ -125,6 +163,9 @@ document.addEventListener('keydown',e=>{
   if(e.altKey&&e.shiftKey&&e.code==='KeyD'){e.preventDefault();togglePanel();return}
   if(e.altKey&&e.shiftKey&&e.code==='KeyR'){e.preventDefault();toggleDictation();return}
   if(((e.metaKey||e.ctrlKey)&&!e.altKey&&!e.shiftKey||e.altKey&&e.shiftKey)&&e.code==='KeyS'){e.preventDefault();toggleScroll();return}
+  if(scrollMode&&['ArrowUp','ArrowDown'].includes(e.key)&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.shiftKey&&!(panel.contains(e.target)&&['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))){
+    e.preventDefault();changeScrollSpeed(e.key==='ArrowUp'?1:-1);return
+  }
   if(e.key==='Escape'){if(!panel.hidden){togglePanel(false);e.preventDefault()}else focusEditor()}
 });
 document.addEventListener('fullscreenchange',schedule);
@@ -134,7 +175,7 @@ document.fonts?.ready.then(schedule);
 
 const $=id=>document.getElementById(id);
 const panel=$('reader-panel'),edge=$('reading-edge'),synth=window.speechSynthesis;
-let voices=[],phrases=[],phraseIndex=0,runToken=0,pauseTimer=0,utterance=null,scrollFrame=0,lastScroll=0,scrollPosition=0;
+let voices=[],phrases=[],phraseIndex=0,runToken=0,pauseTimer=0,utterance=null,scrollFrame=0,lastScroll=0,scrollPosition=0,lastAppliedScroll=0,manualScrollUntil=0,speedToastTimer=0;
 function togglePanel(show=panel.hidden){
   panel.hidden=!show;edge.classList.toggle('open',show);
   $('open-reader').setAttribute('aria-expanded',String(show));
@@ -255,27 +296,51 @@ function repeatPhrase(){if(!dictating||!phrases.length)return;finished=false;pau
 $('speech-play').addEventListener('click',toggleDictation);
 $('speech-repeat').addEventListener('click',repeatPhrase);
 $('speech-stop').addEventListener('click',stopDictation);
+function updateScrollSpeed(notify=false){
+  const value=Number($('scroll-speed').value);
+  $('scroll-speed-value').textContent=value+' px/s';
+  if(notify){const toast=$('scroll-speed-toast');toast.textContent='Scroll speed · '+value+' px/s';toast.classList.add('show');clearTimeout(speedToastTimer);speedToastTimer=setTimeout(()=>toast.classList.remove('show'),1250)}
+}
+function changeScrollSpeed(direction){
+  const speed=$('scroll-speed'),value=Number(speed.value),step=value<15?1:value<40?2:5;
+  speed.value=String(Math.max(2,Math.min(120,value+direction*step)));updateScrollSpeed(true);
+}
+$('scroll-speed').addEventListener('input',()=>updateScrollSpeed(false));
+$('scroll-slower').addEventListener('click',()=>changeScrollSpeed(-1));
+$('scroll-faster').addEventListener('click',()=>changeScrollSpeed(1));
+function manualScroll(e){
+  if(!scrollMode||panel.contains(e.target)||edge.contains(e.target))return;
+  manualScrollUntil=performance.now()+350;
+  scrollPosition=stage.scrollTop;lastAppliedScroll=stage.scrollTop;lastScroll=0;
+}
+stage.addEventListener('wheel',manualScroll,{passive:true});
+stage.addEventListener('touchmove',manualScroll,{passive:true});
 function scrollTick(now){
   if(!scrollRunning)return;
+  const actual=stage.scrollTop;
+  if(Math.abs(actual-lastAppliedScroll)>.5){scrollPosition=actual;lastAppliedScroll=actual;lastScroll=0;manualScrollUntil=Math.max(manualScrollUntil,now+180)}
+  if(now<manualScrollUntil){scrollPosition=stage.scrollTop;lastAppliedScroll=stage.scrollTop;lastScroll=0;scrollFrame=requestAnimationFrame(scrollTick);return}
   const dt=lastScroll?Math.min(.1,(now-lastScroll)/1000):0;lastScroll=now;
   const speed=Number($('scroll-speed').value);
   scrollPosition+=dt*speed;
   stage.scrollTop=scrollPosition;
+  lastAppliedScroll=stage.scrollTop;
   if(stage.scrollTop>=stage.scrollHeight-stage.clientHeight-1){scrollRunning=false;updateButtons();return}
   scrollFrame=requestAnimationFrame(scrollTick);
 }
 function stopScroll(){
-  cancelAnimationFrame(scrollFrame);scrollMode=false;scrollRunning=false;lastScroll=0;updateButtons();schedule()
+  cancelAnimationFrame(scrollFrame);scrollMode=false;scrollRunning=false;lastScroll=0;manualScrollUntil=0;updateButtons();schedule()
 }
 function toggleScroll(){
   if(scrollRunning){scrollRunning=false;cancelAnimationFrame(scrollFrame);updateButtons();return}
   if(dictating)stopDictation();
   if(!scrollMode){scrollMode=true;fit();stage.scrollTop=0}
   if(stage.scrollTop>=stage.scrollHeight-stage.clientHeight-1)stage.scrollTop=0;
-  scrollPosition=stage.scrollTop;lastScroll=0;scrollRunning=true;updateButtons();scrollFrame=requestAnimationFrame(scrollTick)
+  scrollPosition=stage.scrollTop;lastAppliedScroll=stage.scrollTop;lastScroll=0;manualScrollUntil=0;scrollRunning=true;updateButtons();scrollFrame=requestAnimationFrame(scrollTick)
 }
 $('scroll-play').addEventListener('click',toggleScroll);
 $('scroll-stop').addEventListener('click',stopScroll);
+updateScrollSpeed();
 window.addEventListener('pagehide',()=>synth?.cancel());
 refreshVoices();updateButtons();fit();focusEditor();
 </script>
