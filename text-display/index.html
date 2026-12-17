@@ -16,17 +16,68 @@ body{height:100vh;height:100dvh}
 #display:empty::before{content:attr(data-placeholder);color:#717171;font-weight:400;pointer-events:none}
 #stage.light{background:#fff;color:#111}
 #stage.light #display:empty::before{color:#999}
+
+#stage{scrollbar-width:none}#stage::-webkit-scrollbar{display:none}
+#stage.reading #display{overflow-wrap:anywhere}
+:root{--ui-bg:#202020;--ui-border:#454545;--ui-text:#fff;--ui-muted:#b8b8b8}
+:root:has(#stage.light){--ui-bg:#f5f5f5;--ui-border:#ccc;--ui-text:#111;--ui-muted:#555}
+#reading-edge{position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:10;padding:10px 24px max(12px,env(safe-area-inset-bottom));opacity:0;transition:opacity .15s;color:var(--ui-text)}
+#reading-edge:hover,#reading-edge:focus-within,#reading-edge.open{opacity:1}
+#reader-panel{position:fixed;z-index:20;bottom:max(15px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 30px);overflow:auto;border:1px solid var(--ui-border);background:var(--ui-bg);color:var(--ui-text);border-radius:16px;padding:15px;box-shadow:0 12px 45px #0005;font-size:14px;cursor:default}
+#reader-panel[hidden]{display:none}
+#reader-panel header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+#reader-panel header strong{font-size:16px;font-weight:600}
+#reader-panel button,#reading-edge button,#reader-panel select,#reader-panel input[type=number]{font:inherit;color:var(--ui-text);border:1px solid var(--ui-border);background:var(--ui-bg);border-radius:8px;min-height:40px;padding:8px 12px}
+#reader-panel button,#reading-edge button{cursor:pointer}
+#reader-panel button:hover,#reading-edge button:hover{filter:brightness(1.2)}
+#reader-panel button:focus-visible,#reader-panel select:focus-visible,#reading-edge button:focus-visible,#reader-panel input:focus-visible{outline:2px solid #70aafa;outline-offset:2px}
+#reader-panel button:disabled{opacity:.42;cursor:default}
+#reader-panel .primary{background:#eee;color:#111;border-color:#eee;font-weight:600}
+#reader-panel .actions{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}
+#reader-panel .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#reader-panel label{display:flex;flex-direction:column;gap:5px;color:var(--ui-muted);font-size:13px;min-width:0}
+#reader-panel select,#reader-panel input{width:100%;min-width:0}
+#reader-panel .wide{grid-column:1/-1}
+#reader-panel .check{display:flex;flex-direction:row;align-items:center;gap:8px}
+#reader-panel .check input{width:auto}
+#reader-panel hr{border:0;border-top:1px solid var(--ui-border);margin:14px 0}
+#reader-panel p{margin:8px 0 0;color:var(--ui-muted);font-size:13px;line-height:1.4}
+#reader-panel .status{color:var(--ui-text);min-height:20px}
+::highlight(dictation){background:#e5ad494a;color:inherit}
+@media (hover:none){#reading-edge{opacity:.65}}
 </style>
 </head>
 <body>
 <main id="stage">
 <div id="display" contenteditable="plaintext-only" role="textbox" aria-label="Text display – type or paste directly here" aria-multiline="true" dir="auto" spellcheck="false" autocapitalize="off" autocomplete="off" data-placeholder="Type or paste text"></div>
+<div id="reading-edge"><button id="open-reader" type="button" aria-expanded="false" aria-controls="reader-panel">Reading controls · ⌥⇧D</button></div>
+<section id="reader-panel" aria-label="Reading controls" hidden>
+<header><strong>Reading &amp; dictation</strong><button type="button" id="close-reader" aria-label="Close reading controls">Done</button></header>
+<div class="actions"><button type="button" class="primary" id="speech-play">Start dictation</button><button type="button" id="speech-repeat" disabled>Repeat phrase</button><button type="button" id="speech-stop" disabled>Stop</button></div>
+<p class="status" id="speech-status" role="status" aria-live="polite">Five words at a time, with an eight-second writing pause.</p>
+<div class="grid">
+<label>Language<select id="speech-language"><option value="auto">Auto-detect</option><option value="en-GB">English (UK)</option><option value="fr-FR">French</option><option value="ar-SA">Arabic</option><option value="en-US">English (US)</option><option value="es-ES">Spanish</option><option value="de-DE">German</option></select></label>
+<label>Speaking speed<select id="speech-rate"><option value=".5">Extra slow</option><option value=".65" selected>Very slow</option><option value=".8">Slow</option><option value="1">Normal</option></select></label>
+<label class="wide">Voice<select id="speech-voice"><option value="">Best available voice</option></select></label>
+<label>Words per phrase<select id="speech-words"><option value="3">3 words</option><option value="5" selected>5 words</option><option value="8">8 words</option><option value="12">12 words</option></select></label>
+<label>Writing pause<select id="speech-pause"><option value="4">4 seconds</option><option value="8" selected>8 seconds</option><option value="12">12 seconds</option><option value="16">16 seconds</option></select></label>
+<label class="wide check"><input id="online-voices" type="checkbox"> Include online voices (text may be sent to the voice provider)</label>
+<label class="wide check"><input id="follow-speech" type="checkbox" checked> Follow the spoken phrase automatically</label>
+</div>
+<hr>
+<div class="actions"><button id="scroll-play" type="button">Start auto-scroll</button><button id="scroll-stop" type="button" disabled>Stop scroll</button></div>
+<label>Scrolling speed<select id="scroll-speed"><option value="5">Extra slow</option><option value="12" selected>Very slow</option><option value="24">Slow</option><option value="48">Medium</option><option value="90">Fast</option></select></label>
+<p>⌥⇧D controls · ⌥⇧R dictate/pause · ⌥⇧S auto-scroll/pause · Esc close controls</p>
+</section>
 </main>
 <script>
 'use strict';
 const stage=document.getElementById('stage'),display=document.getElementById('display');
 let scale=1,frame=0;
+let scrollMode=false,scrollRunning=false,dictating=false,paused=false,finished=false;
 function fit(){
+  const reading=scrollMode||(dictating&&document.getElementById('follow-speech').checked);
+  stage.classList.toggle('reading',reading);
   stage.style.overflow='hidden';
   const css=getComputedStyle(stage);
   const w=Math.max(1,stage.clientWidth-parseFloat(css.paddingLeft)-parseFloat(css.paddingRight));
@@ -44,14 +95,15 @@ function fit(){
   for(let i=0;i<30&&font>1&&(display.getBoundingClientRect().height>h-1||display.scrollWidth>display.clientWidth);i++){
     font=Math.max(1,font*.975);display.style.fontSize=font+'px';
   }
-  display.style.fontSize=Math.max(1,Math.min(10000,font*scale))+'px';
-  stage.style.overflow=scale>1?'auto':'hidden';
-  if(scale<=1){stage.scrollTop=0;stage.scrollLeft=0;}
+  const readingFont=Math.max(24,Math.min(46,stage.clientWidth*.055));
+  display.style.fontSize=Math.max(1,Math.min(10000,(reading?Math.max(font,readingFont):font)*scale))+'px';
+  stage.style.overflow=reading||scale>1?'auto':'hidden';
+  if(!reading&&scale<=1){stage.scrollTop=0;stage.scrollLeft=0;}
 }
 function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(fit)}
 function zoom(factor){scale=Math.max(.04,Math.min(10,scale*factor));schedule()}
 function focusEditor(){display.focus({preventScroll:true})}
-display.addEventListener('input',schedule);
+display.addEventListener('input',()=>{if(dictating)stopDictation();if(scrollMode)stopScroll();schedule()});
 stage.addEventListener('click',e=>{if(e.target===stage)focusEditor()});
 document.addEventListener('keydown',e=>{
   if(e.isComposing)return;
@@ -70,13 +122,162 @@ document.addEventListener('keydown',e=>{
     try{if(document.fullscreenElement)document.exitFullscreen()?.catch(()=>{});else stage.requestFullscreen?.()?.catch(()=>{})}catch{}
     return
   }
-  if(e.key==='Escape'){focusEditor()}
+  if(e.altKey&&e.shiftKey&&e.code==='KeyD'){e.preventDefault();togglePanel();return}
+  if(e.altKey&&e.shiftKey&&e.code==='KeyR'){e.preventDefault();toggleDictation();return}
+  if(e.altKey&&e.shiftKey&&e.code==='KeyS'){e.preventDefault();toggleScroll();return}
+  if(e.key==='Escape'){if(!panel.hidden){togglePanel(false);e.preventDefault()}else focusEditor()}
 });
 document.addEventListener('fullscreenchange',schedule);
 new ResizeObserver(schedule).observe(stage);
 window.addEventListener('resize',schedule);
 document.fonts?.ready.then(schedule);
-fit();focusEditor();
+
+const $=id=>document.getElementById(id);
+const panel=$('reader-panel'),edge=$('reading-edge'),synth=window.speechSynthesis;
+let voices=[],phrases=[],phraseIndex=0,runToken=0,pauseTimer=0,utterance=null,scrollFrame=0,lastScroll=0,scrollPosition=0;
+function togglePanel(show=panel.hidden){
+  panel.hidden=!show;edge.classList.toggle('open',show);
+  $('open-reader').setAttribute('aria-expanded',String(show));
+  if(show){refreshVoices();updateButtons();$('speech-play').focus({preventScroll:true})}else focusEditor();
+}
+$('open-reader').addEventListener('click',()=>togglePanel(true));
+$('close-reader').addEventListener('click',()=>togglePanel(false));
+function detectLanguage(text){
+  if(/[\u0600-\u06ff]/u.test(text))return 'ar-SA';
+  if(/[àâçéèêëîïôùûüœ]/i.test(text)||((text.toLowerCase().match(/\b(?:les|des|une|dans|pour|avec|cette|sont|est|mais|que|qui|nous|vous|du|donc)\b/g)||[]).length>=2))return 'fr-FR';
+  return 'en-GB';
+}
+function lang(){return $('speech-language').value==='auto'?detectLanguage(display.innerText):$('speech-language').value}
+function voiceScore(v,l){
+  const name=v.name.toLowerCase(), locale=v.lang.toLowerCase(), target=l.toLowerCase();
+  if(locale.split('-')[0]!==target.split('-')[0])return -1000;
+  let score=locale===target?40:10;
+  if(v.localService)score+=25;
+  if(/premium|enhanced|natural|neural|siri/.test(name))score+=100;
+  if(/daniel|serena|kate|thomas|amélie|amelie|audrey|samantha|jamie|oliver|majid|maged|layla/.test(name))score+=14;
+  if(v.default)score+=3;
+  return score;
+}
+function availableVoices(){return voices.filter(v=>($('online-voices').checked||v.localService)&&voiceScore(v,lang())>-1000).sort((a,b)=>voiceScore(b,lang())-voiceScore(a,lang()))}
+function voiceKey(v){return v.voiceURI||v.name+'|'+v.lang}
+function refreshVoices(){
+  voices=synth?.getVoices()||[];
+  const select=$('speech-voice'),old=select.value,list=availableVoices();
+  select.replaceChildren(new Option(list.length?'Best available · '+list[0].name:'No matching voice available',''));
+  for(const v of list)select.add(new Option(v.name+' · '+v.lang+(v.localService?' · on-device':' · online'),voiceKey(v)));
+  if(list.some(v=>voiceKey(v)===old))select.value=old;
+}
+function chosenVoice(){const list=availableVoices();return list.find(v=>voiceKey(v)===$('speech-voice').value)||list[0]}
+synth?.addEventListener('voiceschanged',refreshVoices);
+$('speech-language').addEventListener('change',refreshVoices);
+$('online-voices').addEventListener('change',()=>{if(dictating)stopDictation();refreshVoices()});
+$('follow-speech').addEventListener('change',()=>{schedule();if(dictating&&phrases[phraseIndex])requestAnimationFrame(()=>showPhrase(phrases[phraseIndex]))});
+function updateButtons(){
+  $('speech-play').textContent=!dictating?'Start dictation':finished?'Restart dictation':paused?'Resume dictation':'Pause dictation';
+  $('speech-repeat').disabled=!dictating||!phrases.length;
+  $('speech-stop').disabled=!dictating;
+  $('scroll-play').textContent=!scrollMode?'Start auto-scroll':scrollRunning?'Pause scroll':'Resume scroll';
+  $('scroll-stop').disabled=!scrollMode;
+}
+function status(text){$('speech-status').textContent=text}
+function makePhrases(){
+  const raw=display.innerText, words=[...raw.matchAll(/\S+/gu)],max=Number($('speech-words').value),out=[];
+  for(let i=0;i<words.length;){
+    const start=words[i].index;let j=i;
+    while(j+1<words.length&&j-i+1<max&&!/[.!?;:،؟]$/u.test(words[j][0])&&!raw.slice(words[j].index+words[j][0].length,words[j+1].index).includes('\n'))j++;
+    const end=words[j].index+words[j][0].length;
+    out.push({text:raw.slice(start,end),start,end});i=j+1;
+  }
+  return out;
+}
+function rangeFor(p){
+  const raw=display.innerText,walker=document.createTreeWalker(display,NodeFilter.SHOW_TEXT);let cursor=0,start=null,end=null,node;
+  while((node=walker.nextNode())){
+    const t=node.data;if(!t)continue;
+    let at=raw.indexOf(t,cursor);if(at<0)at=cursor;
+    const to=at+t.length;
+    if(!start&&p.start<to)start={node,offset:Math.max(0,Math.min(t.length,p.start-at))};
+    if(start&&p.end<=to){end={node,offset:Math.max(0,Math.min(t.length,p.end-at))};break}
+    cursor=to;
+  }
+  if(!start||!end)return null;
+  try{const r=document.createRange();r.setStart(start.node,start.offset);r.setEnd(end.node,end.offset);return r}catch{return null}
+}
+function clearHighlight(){if(window.CSS?.highlights)CSS.highlights.delete('dictation')}
+function showPhrase(p){
+  clearHighlight();const r=rangeFor(p);
+  if(!r)return;
+  if(window.CSS?.highlights&&window.Highlight)CSS.highlights.set('dictation',new Highlight(r));
+  if($('follow-speech').checked){
+    const rect=r.getBoundingClientRect(),box=stage.getBoundingClientRect();
+    const top=stage.scrollTop+rect.top-box.top-stage.clientHeight*.38;
+    stage.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+  }
+}
+function cancelCurrent(){runToken++;clearTimeout(pauseTimer);pauseTimer=0;utterance=null;synth?.cancel()}
+function stopDictation(){
+  cancelCurrent();dictating=false;paused=false;finished=false;phrases=[];phraseIndex=0;clearHighlight();status('Dictation stopped.');updateButtons();schedule();
+}
+function speakPhrase(){
+  if(!dictating||paused||finished)return;
+  const p=phrases[phraseIndex];if(!p)return;
+  const voice=chosenVoice();
+  if(!voice){paused=true;status('No matching voice is available. Choose a language or enable online voices.');updateButtons();togglePanel(true);return}
+  cancelCurrent();const token=runToken;
+  showPhrase(p);status('Phrase '+(phraseIndex+1)+' of '+phrases.length+' · '+voice.name+' · '+p.text);
+  const u=new SpeechSynthesisUtterance(p.text);
+  utterance=u;u.voice=voice;u.lang=voice.lang||lang();u.rate=Number($('speech-rate').value);u.pitch=1;u.volume=1;
+  u.onend=()=>{
+    if(token!==runToken||!dictating||paused)return;
+    utterance=null;
+    if(phraseIndex>=phrases.length-1){finished=true;status('Finished · repeat the last phrase or restart.');updateButtons();return}
+    const seconds=Number($('speech-pause').value);
+    status('Writing pause · '+seconds+' seconds · phrase '+(phraseIndex+1)+' of '+phrases.length);
+    pauseTimer=setTimeout(()=>{if(token===runToken&&!paused){phraseIndex++;speakPhrase()}},seconds*1000);
+  };
+  u.onerror=e=>{if(token!==runToken)return;paused=true;status('Voice unavailable ('+e.error+'). Try another voice.');updateButtons();togglePanel(true)};
+  try{synth.speak(u)}catch{paused=true;status('Speech unavailable in this browser.');updateButtons();togglePanel(true)}
+}
+function startDictation(){
+  if(!synth||!window.SpeechSynthesisUtterance){status('Text-to-speech is not supported in this browser.');togglePanel(true);return}
+  phrases=makePhrases();if(!phrases.length){status('Type or paste some text first.');togglePanel(true);return}
+  refreshVoices();
+  if(!chosenVoice()){status('No matching on-device voice found. Choose another language or enable online voices.');togglePanel(true);return}
+  stopScroll();cancelCurrent();dictating=true;paused=false;finished=false;phraseIndex=0;
+  updateButtons();fit();stage.scrollTop=0;speakPhrase();
+}
+function toggleDictation(){
+  if(!dictating||finished){startDictation();return}
+  if(paused){paused=false;updateButtons();speakPhrase()}
+  else{cancelCurrent();paused=true;status('Paused · phrase '+(phraseIndex+1)+' of '+phrases.length);updateButtons()}
+}
+function repeatPhrase(){if(!dictating||!phrases.length)return;finished=false;paused=false;updateButtons();speakPhrase()}
+$('speech-play').addEventListener('click',toggleDictation);
+$('speech-repeat').addEventListener('click',repeatPhrase);
+$('speech-stop').addEventListener('click',stopDictation);
+function scrollTick(now){
+  if(!scrollRunning)return;
+  const dt=lastScroll?Math.min(.1,(now-lastScroll)/1000):0;lastScroll=now;
+  const speed=Number($('scroll-speed').value);
+  scrollPosition+=dt*speed;
+  stage.scrollTop=scrollPosition;
+  if(stage.scrollTop>=stage.scrollHeight-stage.clientHeight-1){scrollRunning=false;updateButtons();return}
+  scrollFrame=requestAnimationFrame(scrollTick);
+}
+function stopScroll(){
+  cancelAnimationFrame(scrollFrame);scrollMode=false;scrollRunning=false;lastScroll=0;updateButtons();schedule()
+}
+function toggleScroll(){
+  if(scrollRunning){scrollRunning=false;cancelAnimationFrame(scrollFrame);updateButtons();return}
+  if(dictating)stopDictation();
+  if(!scrollMode){scrollMode=true;fit();stage.scrollTop=0}
+  if(stage.scrollTop>=stage.scrollHeight-stage.clientHeight-1)stage.scrollTop=0;
+  scrollPosition=stage.scrollTop;lastScroll=0;scrollRunning=true;updateButtons();scrollFrame=requestAnimationFrame(scrollTick)
+}
+$('scroll-play').addEventListener('click',toggleScroll);
+$('scroll-stop').addEventListener('click',stopScroll);
+window.addEventListener('pagehide',()=>synth?.cancel());
+refreshVoices();updateButtons();fit();focusEditor();
 </script>
 </body>
 </html>
