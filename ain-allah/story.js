@@ -24,7 +24,7 @@ float z=star(s,22.,.93)+.6*star(s+4.3,44.,.93)+.34*star(s+9.1,80.,.9);c+=sv*z*ve
 c+=(h(gl_FragCoord.xy+fract(t))-.5)/220.;gl_FragColor=vec4(c,1.);}`;
 (function sky(){
  const cv=$('sky'),gl=cv.getContext('webgl',{antialias:false,powerPreference:'low-power'});
- const css=()=>{const k=[[28,90,159],[20,74,140],[10,42,99],[5,23,62],[2,9,29]],x=altitude*4,i=Math.min(3,x|0),m=k[i].map((v,j)=>Math.round(v+(k[i+1][j]-v)*(x-i)));cv.style.background=`rgb(${m})`};
+ const css=()=>{const k=[[28,90,159],[20,74,140],[10,42,99],[5,23,62],[2,9,29]],x=altitude*4,i=Math.min(3,x|0),m=k[i].map((v,j)=>Math.round(v+(k[i+1][j]-v)*(x-i)));cv.style.background=`linear-gradient(rgb(${m}) 35%,rgb(${m.map((v,j)=>Math.min(255,Math.round(v+(1-altitude)**3*[120,110,62][j]+10)))}))`};
  const plain=()=>{const f=()=>{measure();css()};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()};
  if(!gl)return plain();
  const sh=(type,s)=>{const o=gl.createShader(type);gl.shaderSource(o,s);gl.compileShader(o);return o};
