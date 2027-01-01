@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.dirname(fileURLToPath(import.meta.url));
-const V='20270101-3';
+const V='20270101-4';
 const records=JSON.parse(fs.readFileSync(path.join(root,'evidence.json'),'utf8'));
 const all=[...records.flatMap(r=>r.related||[]),...records];
 const get=(id,excerpt)=>{const r=all.find(x=>x.id===id&&(excerpt===undefined||x.excerpt===excerpt));if(!r)throw Error('Missing record '+id);return r};
@@ -58,9 +58,9 @@ open('fawq','He says “above”','If He isn’t above, why does He keep saying 
 
 open('istiwa','He says it seven times','He said it seven times. How many would be enough?')+`<p class="say">Seven places in the Qur’an say He rose over the Throne, with the same three Arabic words. Tap a line to read it and hear it.</p><ol class="verses">${seven.map(row).join('')}</ol>`+close,
 
-open('rise','Words go up to Him','How can your words go up to Him, if He isn’t above you?')+`${ayah(get('q-35-10'),'centre')}<p class="say">Say one of these. Then tap it.</p>
- <div class="phrases">${phrases.map(([a,e])=>`<button type="button" class="phrase-btn"><b lang="ar" dir="rtl">${a}</b><span>${e}</span></button>`).join('')}</div>
- <p class="count" id="rise-status" role="status"></p>${list(T('muslim-179a','يُرْفَعُ إِلَيْهِ','raised to Him'),T('bukhari-7430','يَصْعَدُ إِلَى اللَّهِ','ascends to Allah'),T('q-32-5','ثُمَّ يَعْرُجُ إِلَيْهِ','then it ascends to Him'))}<p class="note">The animation is only a picture of the meaning. How words rise is part of the unseen.</p>`+close,
+open('rise','Words go up to Him','How can your words go up to Him, if He isn’t above you?')+`${ayah(get('q-35-10'),'centre')}<p class="say">Say one of these now. You’ve just read where good words go.</p>
+ <div class="phrases">${phrases.map(([a,e])=>`<p class="phrase-text"><b lang="ar" dir="rtl">${a}</b><span>${e}</span></p>`).join('')}</div>
+ ${list(T('muslim-179a','يُرْفَعُ إِلَيْهِ','raised to Him'),T('bukhari-7430','يَصْعَدُ إِلَى اللَّهِ','ascends to Allah'),T('q-32-5','ثُمَّ يَعْرُجُ إِلَيْهِ','then it ascends to Him'))}`+close,
 
 open('shift','The angels go up to Him','When the angels go back to Him, which way do they go?')+`<p class="say">Two groups take turns with us. They meet at ʿAṣr and at Fajr. Drag along to follow one night.</p>
  SHIFTBOX
@@ -137,7 +137,7 @@ const html=`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1c5a9f"><meta name="robots" content="noindex,nofollow"><title>Where is Allah? | Wycombe Dawah</title><meta name="description" content="Allah is above the heavens, above His Throne. ${texts} texts from the Qur’an and Sunnah, told simply."><meta property="og:title" content="Where is Allah?"><meta property="og:description" content="${texts} texts from the Qur’an and Sunnah. One answer."><meta property="og:type" content="website"><meta property="og:url" content="https://wycombedawah.com/ain-allah/"><meta property="og:image" content="https://wycombedawah.com/ain-allah/og.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/yasser/icon-192.png"><link rel="apple-touch-icon" href="/yasser/apple-touch-icon.png"><link rel="preload" href="fonts/amiri-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="fonts.css?v=${V}"><link rel="stylesheet" href="story.css?v=${V}">
 <script>document.documentElement.classList.add('js');if(/^#(q-|muslim-|bukhari-|salaf-|ijma|scholar|quran$|sunnah$|wording$|principles$|fawq-|above-|four-|sitting|reading-guide)/.test(location.hash))location.replace('sources/'+location.hash)</script><script src="story.js?v=${V}" defer></script></head>
 <body><a class="skip" href="#one">Skip to the evidence</a>
-<canvas id="sky" aria-hidden="true"></canvas><canvas id="sparks" aria-hidden="true"></canvas>
+<canvas id="sky" aria-hidden="true"></canvas>
 <header class="top"><a class="brand" href="/"><img src="logo-small.webp" width="44" height="44" alt=""><span>Wycombe Dawah</span></a><a class="top-link" href="sources/">All sources</a></header>
 <nav class="rail" aria-label="Evidence">${names.map(([id,t])=>`<a href="#${id}"><span>${t}</span></a>`).join('')}</nav>
 <main>

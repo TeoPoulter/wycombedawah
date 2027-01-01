@@ -63,20 +63,6 @@ audio.addEventListener('ended',halt);audio.addEventListener('error',fail);
 /* ---------- One: open a verse ---------- */
 $$('.verse-line').forEach(b=>b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')==='true';$$('.verse-line').forEach(x=>x.setAttribute('aria-expanded','false'));b.setAttribute('aria-expanded',String(!open))}));
 
-/* ---------- Three: words rise ---------- */
-const sp=$('sparks'),sx=sp.getContext('2d');let bits=[],risers=[],running=false;
-function sparkLoop(ms){const d=Math.min(devicePixelRatio||1,2),W=innerWidth,H=sp.clientHeight;if(sp.width!==Math.round(W*d)||sp.height!==Math.round(H*d)){sp.width=Math.round(W*d);sp.height=Math.round(H*d)}
- sx.setTransform(d,0,0,d,0,0);sx.clearRect(0,0,W,H);
- risers=risers.filter(o=>{const k=(ms-o.t)/o.len;if(k>=1){o.el.remove();return false}const e=k*k*(1.6-.6*k),y=o.y-(o.y+160)*e,x=o.x+Math.sin(k*5)*10;o.el.style.transform=`translate(${x}px,${y}px) translate(-50%,-50%) scale(${1-.35*k})`;o.el.style.opacity=clamp(1.5-1.5*k*k);
-  for(let i=0;i<3;i++)bits.push({x:x+(Math.random()-.5)*o.w*(1-.35*k),y:y+12,vx:(Math.random()-.5)*.25,vy:.25+Math.random()*.5,l:1,r:.6+Math.random()*1.7});return true});
- sx.fillStyle='#ffe2ab';bits=bits.filter(b=>{b.x+=b.vx;b.y+=b.vy;b.l-=.014;if(b.l<=0)return false;sx.globalAlpha=b.l*.85;sx.beginPath();sx.arc(b.x,b.y,b.r*(.4+b.l*.6),0,7);sx.fill();return true});sx.globalAlpha=1;
- if(risers.length||bits.length)requestAnimationFrame(sparkLoop);else running=false}
-const said=new Set();
-$$('.phrase-btn').forEach(b=>b.addEventListener('click',()=>{const w=b.querySelector('b'),r=w.getBoundingClientRect();said.add(b);
- $('rise-status').textContent=said.size===4?'Keep them on your tongue all day.':'To Him the good word ascends.';if(still)return;
- const el=document.createElement('div');el.className='rising';el.lang='ar';el.dir='rtl';el.textContent=w.textContent;el.style.cssText='left:0;top:0;font-size:'+getComputedStyle(w).fontSize;el.setAttribute('aria-hidden','true');document.body.append(el);
- risers.push({el,x:r.left+r.width/2,y:r.top+r.height/2,w:r.width,t:performance.now(),len:3400});if(!running){running=true;requestAnimationFrame(sparkLoop)}}));
-
 /* ---------- Four: one night ---------- */
 const shift=$('shift'),shiftSay=$('shift-say');
 const moments=[[0,'ʿAṣr. Both groups are with you as you pray.'],[16,'Night. One group stays with you until morning.'],[49,'Fajr. The other group arrives. Both are with you again as you pray.'],[59,'Those who stayed the night go up. Allah asks them: “How did you leave My servants?”'],[78,'They say: “We left them praying, and we came to them while they were praying.”']];
