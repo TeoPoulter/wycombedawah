@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.dirname(fileURLToPath(import.meta.url));
-const V='20270101-1';
+const V='20270101-2';
 const records=JSON.parse(fs.readFileSync(path.join(root,'evidence.json'),'utf8'));
 const all=[...records.flatMap(r=>r.related||[]),...records];
 const get=(id,excerpt)=>{const r=all.find(x=>x.id===id&&(excerpt===undefined||x.excerpt===excerpt));if(!r)throw Error('Missing record '+id);return r};
@@ -27,7 +27,7 @@ let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const hill=(base,amp,f,ph)=>x=>base-amp*(Math.sin(x*f+ph)*.6+Math.sin(x*f*2.3+ph*1.7)*.28+Math.sin(x*f*5.1+ph)*.07);
 const layer=(fn,color,trees,size)=>{let d='M0 400';for(let x=0;x<=1600;x+=20)d+=`L${x} ${fn(x).toFixed(1)}`;d+='L1600 400Z';let t='';
  for(let i=0;i<trees;i++){const cx=rnd()*1600,n=2+Math.floor(rnd()*5);for(let k=0;k<n;k++){const x=cx+k*size*1.1+rnd()*size,r=size*(.6+rnd()*.7);t+=`M${(x-r).toFixed(1)} ${(fn(x)-r*.55).toFixed(1)}a${r.toFixed(1)} ${(r*1.05).toFixed(1)} 0 1 0 ${(2*r).toFixed(1)} 0a${r.toFixed(1)} ${(r*1.05).toFixed(1)} 0 1 0 ${(-2*r).toFixed(1)} 0`}}
- return `<path fill="${color}" d="${d}${t}"/>`};
+ return `<path fill="${color}" d="${d}"/><path fill="${color}" d="${t}"/>`};
 const hills=`<svg class="hills" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${layer(hill(150,60,.0042,1.2),'#6f9dbd',22,4)}${layer(hill(215,55,.0034,3.9),'#3f7391',20,7)}${layer(hill(290,48,.003,.4),'#1f4f66',16,12)}${layer(hill(360,30,.0026,2.3),'#0e3245',9,20)}</svg>`;
 
 const q57=records.find(r=>r.id==='q-57-4'),mal=get('salaf-malik'),barr=get('ijma-ibn-abd-al-barr');
