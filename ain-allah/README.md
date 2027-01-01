@@ -1,19 +1,22 @@
-# Ain Allah
+# Where is Allah?
 
-Static Arabic/English reference page at `/ain-allah/`, using the existing Wycombe Dawah identity.
+`/ain-allah/` is a scroll story for a general audience: the answer first, then eight pieces of evidence. `/ain-allah/sources/` keeps the full collection (45 entries plus five explanatory topics) with search, copy and print. Old links such as `/ain-allah/#muslim-537a` forward to the sources page.
 
 ## Updating
 
-Edit `evidence.json` for quotations and `wording.mjs` for the five explanatory topics, then run `node ain-allah/build.mjs` from the repository root. Commit both the data and generated HTML. Increase the CSS/JS version in `build.mjs` when changing those assets. No runtime package installation is needed.
+- `evidence.json`: every quotation, used by both pages. `wording.mjs`: the five explanatory topics.
+- `story.mjs`: story page text and markup. `story.css`, `story.js`: its look, the WebGL sky and the interactions.
+- `sources/render.mjs`, `sources/style.css`, `sources/app.js`: the sources page.
+- Run `node ain-allah/build.mjs` from the repository root and commit the generated `index.html` and `sources/index.html`. Raise the `?v=` numbers in both templates when CSS or JS changes.
 
-The collection contains 45 source entries plus five explanatory topics: 27 distinct Qur'an verse references (including related passages), 12 reports from the two Sahih collections, 3 attributed reports of agreement, 6 early scholarly entries and 6 later scholarly entries. The six final reading-principle entries are included in the Quran total.
+## Rules for the visuals
 
-Keep Arabic quotations, the exact source reference, English meanings, excerpt markers and attribution notes together. Quran text was checked against Quran.com's Uthmani API. Hadith quotations were checked against the linked Arabic text. Classical statements were checked in the linked editions; this is not a new independent grading of all transmission chains. Modern official-source quotations are deliberately short.
+- The animations show creation only. Never depict Allah, His Throne, the Prophet, any other prophet, or angels. The story says so at "The picture stops here".
+- Keep the note that the rising words are only a picture of the meaning.
+- Stay readable without JavaScript, and respect reduced motion.
 
-Important distinctions: Zaynab's words are a Companion report; Abu al-Aliyah and Mujahid's explanations are al-Bukhari's chapter-heading citations; reports of consensus are attributed claims with a scope. Al-Dhahabi qualifies al-Sijzi's wording “bi-dhatihi” as an explanatory attribution by meaning. Preserve that qualification, also included when copying the passage.
+## Rules for the text
 
-The page remains readable without JavaScript. JavaScript adds Arabic/English search, reading controls, copying, print preparation and reading position. No analytics, external form submissions or storage are introduced.
+Keep Arabic quotations, references, English meanings, excerpt markers and attribution together. Qur'an text was checked against Quran.com's Uthmani API and hadith against the linked Arabic. Zaynab's words are a Companion report. Abu al-Aliyah and Mujahid are al-Bukhari's chapter-heading citations. Consensus reports are attributed claims with a scope. Keep al-Dhahabi's qualification of al-Sijzi's "bi-dhatihi". Attribute the four istiwa glosses to Ibn al-Qayyim; do not claim unanimity for istiqrar. Say "above the Throne" for the belief and "rose over the Throne" for istiwa. In the Night Journey, Muslim 162a gives reductions of five at a time, down to five prayers counted as fifty.
 
-Before publishing, check record IDs and source links, desktop/mobile rendering, search, copy, reading controls and the production page. Update the source-check date only after actually checking the content.
-
-The wording section distinguishes the revealed word fawq from an English translation preference. Attribute the four istiwa glosses to Ibn al-Qayyim; do not claim unanimity for istiqrar or blanket weakness for all sitting reports. Sources document differences between al-Dhahabi, Ibn Uthaymin and al-Albani. Contact is not inferred or denied from an English preposition. Vocalized Qur'anic text is reused from the verified records; explanatory heading marks and short terms are separate from source quotations.
+Recitation streams from EveryAyah (Yasser al-Dosari). Fonts are self-hosted (SIL Open Font License).
