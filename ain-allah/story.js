@@ -4,7 +4,7 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 
 /* ---------- The sky: scrolling raises you through it ---------- */
 let altitude=0,drawn=0;
-function measure(){const top=$('eight').offsetTop||1;altitude=clamp(scrollY/top)}
+function measure(){const top=$('thirteen').offsetTop||1;altitude=clamp(scrollY/top)}
 const FRAG=`precision highp float;uniform vec2 r;uniform float a,t;
 float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
@@ -44,8 +44,10 @@ c+=(h(gl_FragCoord.xy+fract(t))-.5)/220.;gl_FragColor=vec4(c,1.);}`;
 /* ---------- Seeing sections ---------- */
 const once=(el,fn,o={threshold:.35})=>{if(!el)return;const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();fn()}},o);io.observe(el)};
 once(document.querySelector('.verses'),()=>document.querySelector('.verses').classList.add('seen'));
+once(document.querySelector('.rain'),()=>document.querySelector('.rain').classList.add('seen'),{threshold:.12});
+once(document.querySelector('.stars'),()=>{document.querySelector('.stars').classList.add('seen');const t=$('tally'),n=+t.textContent,t0=performance.now();if(still)return;(function go(now){const k=clamp((now-t0)/(n*55+300));t.textContent=Math.max(1,Math.round(n*k));if(k<1)requestAnimationFrame(go)})(t0)},{threshold:.15});
 const lit=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('lit')}),{rootMargin:'-32% 0px -32% 0px'});
-$$('.lines li').forEach(l=>lit.observe(l));
+$$('.lines li,.stack li').forEach(l=>lit.observe(l));
 const railLinks=$$('.rail a'),evs=$$('.ev');
 const rail=()=>{const y=innerHeight*.5,i=evs.findLastIndex?evs.findLastIndex(e=>e.getBoundingClientRect().top<y):-1;const end=evs.at(-1).getBoundingClientRect().bottom;document.querySelector('.rail').classList.toggle('show',i>=0&&end>0);railLinks.forEach((a,k)=>k===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
 addEventListener('scroll',()=>requestAnimationFrame(rail),{passive:true});rail();
@@ -109,6 +111,12 @@ $('ask').addEventListener('click',()=>{if(left>5){left-=5;prayers()}});$('ask-re
   for(let r=1;r<3;r++)el('path',{d:`M${200-w/2} ${y+r*10+2}h${w}`,stroke:'#00000018','stroke-width':1.2});g.append(s)};
  const view=()=>{const k=Math.min(1,290/(n*62));g.style.transformOrigin='200px 556px';g.style.transform=`scale(${k})`;$('tower-say').textContent=say.slice(0,n+1).filter(Boolean).pop()||'';$('build').disabled=n>=MAX;$('build-reset').hidden=n<=2};
  add();add();view();$('build').addEventListener('click',()=>{if(n<MAX){add();view()}});$('build-reset').addEventListener('click',()=>{g.replaceChildren();n=0;add();add();view();$('build').focus()})})();
+
+/* ---------- Twelve: the options ---------- */
+$$('.choices button').forEach(b=>b.addEventListener('click',()=>{$$('.choices button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));b.classList.add(b.dataset.right?'yes':'no');$('think-say').textContent=b.dataset.say}));
+
+/* ---------- The wall ---------- */
+$$('.stars button').forEach(b=>b.addEventListener('click',()=>{$$('.stars button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const d=b.dataset,p=(c,t)=>{const e=document.createElement('p');e.className=c;e.textContent=t;return e},a=p('ar '+b.className,d.ar);a.lang='ar';a.dir='rtl';const r=p('',''),l=document.createElement('a');l.className='src';l.href=d.url;l.target='_blank';l.rel='noopener';l.textContent=d.ref;r.append(l);$('picked').replaceChildren(a,p('en',d.en),r)}));
 
 /* ---------- Share ---------- */
 $('share').addEventListener('click',async()=>{const url=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:'Where is Allah?',url});else{await navigator.clipboard.writeText(url);$('share-say').textContent='Link copied.'}}catch(e){if(e.name!=='AbortError')$('share-say').textContent='Copy this link: '+url}});

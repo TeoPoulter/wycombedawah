@@ -357,99 +357,323 @@
     ]
   },
   {
-    "id": "q-42-11",
-    "category": "principles",
-    "title": "Nothing is like Him",
-    "arabic": "لَيْسَ كَمِثْلِهِۦ شَىْءٌ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
-    "translation": "Nothing is like Him, and He is the Hearing, the Seeing.",
-    "reference": "Qur’an 42:11",
-    "url": "https://quran.com/42/11",
+    "id": "q-6-61",
+    "category": "quran",
+    "title": "Above His servants, a second time",
+    "arabic": "وَهُوَ ٱلْقَاهِرُ فَوْقَ عِبَادِهِۦ",
+    "translation": "He is the Subduer above His servants.",
+    "reference": "Qur’an 6:61",
+    "url": "https://quran.com/6/61",
     "kind": "Qur’an",
-    "note": "Affirming an attribute does not justify imagining a bodily form, comparing Allah with creation, or claiming to know its modality.",
+    "note": "The same words occur earlier in the surah, at 6:18. They affirm His supremacy over His servants and are read with the more explicit texts.",
     "excerpt": true,
     "related": [],
     "verseKeys": [
-      "42:11"
+      "6:61"
     ]
   },
   {
-    "id": "q-57-4",
-    "category": "principles",
-    "title": "Above the Throne — and with you",
-    "arabic": "هُوَ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۚ يَعْلَمُ مَا يَلِجُ فِى ٱلْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعْرُجُ فِيهَا ۖ وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
-    "translation": "He is the One who created the heavens and the earth in six days, then rose over the Throne. He knows what enters the earth and what comes out of it, what descends from heaven and what ascends into it. He is with you wherever you are, and Allah sees all that you do.",
-    "reference": "Qur’an 57:4",
-    "url": "https://quran.com/57/4",
+    "id": "q-39-1",
+    "category": "quran",
+    "title": "Sent down from Allah",
+    "arabic": "تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+    "translation": "The sending down of the Book is from Allah, the Mighty, the Wise.",
+    "reference": "Qur’an 39:1",
+    "url": "https://quran.com/39/1",
     "kind": "Qur’an",
-    "note": "The same verse affirms istiwa, His complete knowledge, and His being with His servants. Athari scholars affirm all of these together: His maʿiyyah does not mean that He is mixed into His creation.",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
     "excerpt": false,
     "related": [],
     "verseKeys": [
-      "57:4"
+      "39:1"
     ]
   },
   {
-    "id": "q-58-7",
-    "category": "principles",
-    "title": "His knowledge encompasses every private conversation",
-    "arabic": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَعْلَمُ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۖ مَا يَكُونُ مِن نَّجْوَىٰ ثَلَـٰثَةٍ إِلَّا هُوَ رَابِعُهُمْ وَلَا خَمْسَةٍ إِلَّا هُوَ سَادِسُهُمْ وَلَآ أَدْنَىٰ مِن ذَٰلِكَ وَلَآ أَكْثَرَ إِلَّا هُوَ مَعَهُمْ أَيْنَ مَا كَانُوا۟ ۖ ثُمَّ يُنَبِّئُهُم بِمَا عَمِلُوا۟ يَوْمَ ٱلْقِيَـٰمَةِ ۚ إِنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌ",
-    "translation": "Do you not see that Allah knows everything in the heavens and on earth? No three people speak privately without Him being their fourth, nor five without Him being their sixth; neither fewer nor more than that without Him being with them wherever they are. Then He will tell them what they did on the Day of Resurrection. Allah knows every thing.",
-    "reference": "Qur’an 58:7",
-    "url": "https://quran.com/58/7",
+    "id": "q-40-2",
+    "category": "quran",
+    "title": "Sent down from Allah",
+    "arabic": "تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْعَلِيمِ",
+    "translation": "The sending down of the Book is from Allah, the Mighty, the All-Knowing.",
+    "reference": "Qur’an 40:2",
+    "url": "https://quran.com/40/2",
     "kind": "Qur’an",
-    "note": "The verse begins and ends with Allah’s knowledge. The reported early explanations in the consensus section understand this general maʿiyyah in light of His all-encompassing knowledge.",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
     "excerpt": false,
     "related": [],
     "verseKeys": [
-      "58:7"
+      "40:2"
     ]
   },
   {
-    "id": "q-20-110",
-    "category": "principles",
-    "title": "They cannot encompass Him in knowledge",
-    "arabic": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِهِۦ عِلْمًا",
-    "translation": "He knows what is before them and what is behind them, while they do not encompass Him in knowledge.",
-    "reference": "Qur’an 20:110",
-    "url": "https://quran.com/20/110",
+    "id": "q-45-2",
+    "category": "quran",
+    "title": "Sent down from Allah",
+    "arabic": "تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+    "translation": "The sending down of the Book is from Allah, the Mighty, the Wise.",
+    "reference": "Qur’an 45:2",
+    "url": "https://quran.com/45/2",
     "kind": "Qur’an",
-    "note": "Knowledge of the revealed words is not a claim to know the unseen “how” of Allah’s attributes.",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
     "excerpt": false,
     "related": [],
     "verseKeys": [
-      "20:110"
+      "45:2"
     ]
   },
   {
-    "id": "q-2-186",
-    "category": "principles",
-    "title": "He is near and answers the caller",
-    "arabic": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
-    "translation": "When My servants ask you about Me, I am near. I answer the call of the one who calls upon Me. So let them respond to Me and believe in Me, so that they may be rightly guided.",
-    "reference": "Qur’an 2:186",
-    "url": "https://quran.com/2/186",
+    "id": "q-46-2",
+    "category": "quran",
+    "title": "Sent down from Allah",
+    "arabic": "تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+    "translation": "The sending down of the Book is from Allah, the Mighty, the Wise.",
+    "reference": "Qur’an 46:2",
+    "url": "https://quran.com/46/2",
     "kind": "Qur’an",
-    "note": "His highness does not mean absence, ignorance of His servants, or inability to hear them. His nearness and response are also affirmed as He has revealed.",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
     "excerpt": false,
     "related": [],
     "verseKeys": [
-      "2:186"
+      "46:2"
     ]
   },
   {
-    "id": "q-112-4",
-    "category": "principles",
-    "title": "None is comparable to Him",
-    "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
-    "translation": "And no one is comparable to Him.",
-    "reference": "Qur’an 112:4",
-    "url": "https://quran.com/112/4",
+    "id": "q-41-2",
+    "category": "quran",
+    "title": "Sent down from the Most Merciful",
+    "arabic": "تَنزِيلٌ مِّنَ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+    "translation": "A revelation sent down from the Most Merciful, the Giver of mercy.",
+    "reference": "Qur’an 41:2",
+    "url": "https://quran.com/41/2",
     "kind": "Qur’an",
-    "note": "The Creator is not measured by the properties of His creation.",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
     "excerpt": false,
     "related": [],
     "verseKeys": [
-      "112:4"
+      "41:2"
+    ]
+  },
+  {
+    "id": "q-41-42",
+    "category": "quran",
+    "title": "Sent down from One All-Wise",
+    "arabic": "تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ",
+    "translation": "Sent down from One who is All-Wise, Praiseworthy.",
+    "reference": "Qur’an 41:42",
+    "url": "https://quran.com/41/42",
+    "kind": "Qur’an",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "41:42"
+    ]
+  },
+  {
+    "id": "q-32-2",
+    "category": "quran",
+    "title": "Sent down from the Lord of all worlds",
+    "arabic": "تَنزِيلُ ٱلْكِتَـٰبِ لَا رَيْبَ فِيهِ مِن رَّبِّ ٱلْعَـٰلَمِينَ",
+    "translation": "The sending down of the Book, without doubt, is from the Lord of all worlds.",
+    "reference": "Qur’an 32:2",
+    "url": "https://quran.com/32/2",
+    "kind": "Qur’an",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "32:2"
+    ]
+  },
+  {
+    "id": "q-56-80",
+    "category": "quran",
+    "title": "Sent down from the Lord of all worlds",
+    "arabic": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَـٰلَمِينَ",
+    "translation": "Sent down from the Lord of all worlds.",
+    "reference": "Qur’an 56:80",
+    "url": "https://quran.com/56/80",
+    "kind": "Qur’an",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "56:80"
+    ]
+  },
+  {
+    "id": "q-69-43",
+    "category": "quran",
+    "title": "Sent down from the Lord of all worlds",
+    "arabic": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَـٰلَمِينَ",
+    "translation": "Sent down from the Lord of all worlds.",
+    "reference": "Qur’an 69:43",
+    "url": "https://quran.com/69/43",
+    "kind": "Qur’an",
+    "note": "One of the verses saying that revelation is sent down (tanzīl) from Allah. Scholars list this among the types of evidence for His highness.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "69:43"
+    ]
+  },
+  {
+    "id": "q-20-4",
+    "category": "quran",
+    "title": "Sent down from the Creator of the high heavens",
+    "arabic": "تَنزِيلًا مِّمَّنْ خَلَقَ ٱلْأَرْضَ وَٱلسَّمَـٰوَٰتِ ٱلْعُلَى",
+    "translation": "Sent down from the One who created the earth and the high heavens.",
+    "reference": "Qur’an 20:4",
+    "url": "https://quran.com/20/4",
+    "kind": "Qur’an",
+    "note": "The next verse is “The Most Merciful rose over the Throne” (20:5).",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "20:4"
+    ]
+  },
+  {
+    "id": "q-16-102",
+    "category": "quran",
+    "title": "Jibrīl brought it down from your Lord",
+    "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ",
+    "translation": "Say: The Holy Spirit brought it down from your Lord in truth.",
+    "reference": "Qur’an 16:102",
+    "url": "https://quran.com/16/102",
+    "kind": "Qur’an",
+    "note": "The Holy Spirit is Jibrīl.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "16:102"
+    ]
+  },
+  {
+    "id": "q-2-144",
+    "category": "quran",
+    "title": "The Prophet turned his face towards heaven",
+    "arabic": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ",
+    "translation": "We have seen you turning your face towards heaven.",
+    "reference": "Qur’an 2:144",
+    "url": "https://quran.com/2/144",
+    "kind": "Qur’an",
+    "note": "The Prophet hoped for the change of qiblah, and looked towards heaven awaiting revelation. This is supporting evidence alongside the explicit texts.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "2:144"
+    ]
+  },
+  {
+    "id": "q-7-206",
+    "category": "quran",
+    "title": "Those who are with your Lord",
+    "arabic": "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ",
+    "translation": "Those who are with your Lord are not too proud to worship Him.",
+    "reference": "Qur’an 7:206",
+    "url": "https://quran.com/7/206",
+    "kind": "Qur’an",
+    "note": "Concerning the angels. Ibn Taymiyyah notes that if “with Him” meant only “under His power”, it would apply to all creation alike.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "7:206"
+    ]
+  },
+  {
+    "id": "q-21-19",
+    "category": "quran",
+    "title": "Everyone is His; some are with Him",
+    "arabic": "وَلَهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَمَنْ عِندَهُۥ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ",
+    "translation": "To Him belongs whoever is in the heavens and the earth. And those who are with Him are not too proud to worship Him.",
+    "reference": "Qur’an 21:19",
+    "url": "https://quran.com/21/19",
+    "kind": "Qur’an",
+    "note": "The verse separates everyone who belongs to Him from those who are with Him.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "21:19"
+    ]
+  },
+  {
+    "id": "q-41-38",
+    "category": "quran",
+    "title": "Those who are with your Lord glorify Him",
+    "arabic": "فَٱلَّذِينَ عِندَ رَبِّكَ يُسَبِّحُونَ لَهُۥ بِٱلَّيْلِ وَٱلنَّهَارِ وَهُمْ لَا يَسْـَٔمُونَ",
+    "translation": "Those who are with your Lord glorify Him night and day, and never grow tired.",
+    "reference": "Qur’an 41:38",
+    "url": "https://quran.com/41/38",
+    "kind": "Qur’an",
+    "note": "Concerning the angels.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "41:38"
+    ]
+  },
+  {
+    "id": "q-13-9",
+    "category": "quran",
+    "title": "The Great, the Most Exalted",
+    "arabic": "عَـٰلِمُ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ ٱلْكَبِيرُ ٱلْمُتَعَالِ",
+    "translation": "Knower of the unseen and the seen, the Great, the Most Exalted.",
+    "reference": "Qur’an 13:9",
+    "url": "https://quran.com/13/9",
+    "kind": "Qur’an",
+    "note": "His name al-Mutaʿālī.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "13:9"
+    ]
+  },
+  {
+    "id": "q-92-20",
+    "category": "quran",
+    "title": "His Lord, the Most High",
+    "arabic": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ",
+    "translation": "Only seeking the Face of his Lord, the Most High.",
+    "reference": "Qur’an 92:20",
+    "url": "https://quran.com/92/20",
+    "kind": "Qur’an",
+    "note": "Part of the description of the one who gives his wealth to purify himself.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "92:20"
+    ]
+  },
+  {
+    "id": "q-22-62",
+    "category": "quran",
+    "title": "The Most High, the Great",
+    "arabic": "وَأَنَّ ٱللَّهَ هُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
+    "translation": "Allah is the Most High, the Great.",
+    "reference": "Qur’an 22:62",
+    "url": "https://quran.com/22/62",
+    "kind": "Qur’an",
+    "note": "The closing words of the verse. The same words close 31:30.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "22:62"
+    ]
+  },
+  {
+    "id": "q-34-23",
+    "category": "quran",
+    "title": "He is the Most High, the Great",
+    "arabic": "وَهُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
+    "translation": "And He is the Most High, the Great.",
+    "reference": "Qur’an 34:23",
+    "url": "https://quran.com/34/23",
+    "kind": "Qur’an",
+    "note": "The closing words of the verse.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "34:23"
     ]
   },
   {
@@ -609,6 +833,122 @@
     "excerpt": true
   },
   {
+    "arabic": "وَلاَ يَصْعَدُ إِلَى اللَّهِ إِلاَّ الطَّيِّبُ",
+    "category": "sunnah",
+    "excerpt": true,
+    "id": "bukhari-7430",
+    "title": "Only what is good ascends to Allah",
+    "translation": "Nothing ascends to Allah except what is good.",
+    "narrator": "Abū Hurayrah",
+    "reference": "Ṣaḥīḥ al-Bukhārī 7430",
+    "url": "https://sunnah.com/bukhari:7430",
+    "kind": "Prophetic speech",
+    "note": "From the report about charity given from honest earnings, even the worth of a date."
+  },
+  {
+    "arabic": "ارْحَمُوا مَنْ فِي الأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ",
+    "category": "sunnah",
+    "excerpt": true,
+    "id": "tirmidhi-1924",
+    "title": "The One in heaven will have mercy on you",
+    "translation": "Have mercy on those on earth, and the One in heaven will have mercy on you.",
+    "narrator": "ʿAbd Allāh ibn ʿAmr",
+    "reference": "Jāmiʿ al-Tirmidhī 1924",
+    "url": "https://sunnah.com/tirmidhi:1924",
+    "kind": "Prophetic speech",
+    "grade": "Ḥasan ṣaḥīḥ (al-Tirmidhī)",
+    "note": "Al-Tirmidhī said: “This is a ḥasan ṣaḥīḥ hadith.”"
+  },
+  {
+    "arabic": "إِنَّ رَبَّكُمْ تَبَارَكَ وَتَعَالَى حَيِيٌّ كَرِيمٌ يَسْتَحْيِي مِنْ عَبْدِهِ إِذَا رَفَعَ يَدَيْهِ إِلَيْهِ أَنْ يَرُدَّهُمَا صِفْرًا",
+    "category": "sunnah",
+    "excerpt": true,
+    "id": "abudawud-1488",
+    "title": "When he raises his hands to Him",
+    "translation": "Your Lord, blessed and exalted, is modest and generous. When His servant raises his hands to Him, He is too modest to return them empty.",
+    "narrator": "Salmān al-Fārisī",
+    "reference": "Sunan Abī Dāwūd 1488",
+    "url": "https://sunnah.com/abudawud:1488",
+    "kind": "Prophetic speech",
+    "grade": "Ṣaḥīḥ (al-Albānī)",
+    "note": "Graded ṣaḥīḥ by al-Albānī. His modesty is affirmed as befits Him, unlike that of creation."
+  },
+  {
+    "arabic": "سُبْحَانَ رَبِّيَ الأَعْلَى",
+    "category": "sunnah",
+    "excerpt": true,
+    "id": "muslim-772",
+    "title": "The words of prostration",
+    "translation": "Glory be to my Lord, the Most High.",
+    "narrator": "Ḥudhayfah ibn al-Yamān",
+    "reference": "Ṣaḥīḥ Muslim 772",
+    "url": "https://sunnah.com/muslim:772",
+    "kind": "Words of the Prophet in prostration",
+    "note": "From Ḥudhayfah’s description of the Prophet’s night prayer."
+  },
+  {
+    "arabic": "كَانَ الَّذِي فِي السَّمَاءِ سَاخِطًا عَلَيْهَا",
+    "category": "sunnah",
+    "excerpt": true,
+    "id": "muslim-1436c",
+    "title": "The One who is in heaven",
+    "translation": "… the One who is in heaven is displeased with her …",
+    "narrator": "Abū Hurayrah",
+    "reference": "Ṣaḥīḥ Muslim 1436c",
+    "url": "https://sunnah.com/muslim:1436c",
+    "kind": "Prophetic speech",
+    "note": "A short excerpt from a report about the rights of spouses, cited here only for the phrase “the One who is in heaven”. Read the full report and its explanation at the source."
+  },
+  {
+    "arabic": "كَانَ اللَّهُ وَلَمْ يَكُنْ شَىْءٌ غَيْرُهُ",
+    "category": "sunnah",
+    "excerpt": true,
+    "id": "bukhari-3191",
+    "title": "Allah was, and there was nothing else",
+    "translation": "Allah was, and there was nothing other than Him.",
+    "narrator": "ʿImrān ibn Ḥuṣayn",
+    "reference": "Ṣaḥīḥ al-Bukhārī 3191",
+    "url": "https://sunnah.com/bukhari:3191",
+    "kind": "Prophetic speech",
+    "note": "Cited here to show that Allah does not need a place or any created thing. The report continues with the Throne, the written decree and the creation of the heavens and the earth."
+  },
+  {
+    "id": "ijma-ibn-abd-al-barr",
+    "category": "ijma",
+    "title": "Agreement reported by Ibn ʿAbd al-Barr — ابن عبد البر",
+    "arabic": "لأن علماء الصحابة والتابعين الذين حملت عنهم التآويل في القرآن قالوا في تأويل هذه الآية: هو على العرش وعلمه في كل مكان، وما خالفهم في ذلك أحد يحتج بقوله.",
+    "translation": "The scholars among the Companions and Successors from whom explanations of the Qurʾān were transmitted said in explaining this verse: He is over the Throne, and His knowledge is in every place. No one whose statement is counted as authoritative disagreed with them in this.",
+    "reference": "Ibn ʿAbd al-Barr, al-Tamhīd, 7:138–139, discussion of the ḥadīth of descent and Qurʾān 58:7.",
+    "url": "https://ar.wikisource.org/wiki/التمهيد_لما_في_الموطأ_من_المعاني_والأسانيد/المجلد_السابع/صفحة_واحدة",
+    "note": "Ibn ʿAbd al-Barr reports agreement among the early authorities in Qur’anic explanation whose statements he regards as authoritative. The verse under discussion is 58:7. His original wording is preserved; this is an attributed report about those early scholars.",
+    "kind": "reported-consensus",
+    "excerpt": true
+  },
+  {
+    "id": "ijma-sijzi",
+    "category": "ijma",
+    "title": "Agreement reported by al-Sijzī — أبو نصر السجزي",
+    "arabic": "أئمتنا كسفيان الثوري، ومالك، وحماد بن سلمة، وحماد بن زيد، وسفيان بن عيينة، والفضيل، وابن المبارك، وأحمد، وإسحاق متفقون على أن الله سبحانه بذاته فوق العرش، وعلمه بكل مكان.",
+    "translation": "Our imams, such as Sufyān al-Thawrī, Mālik, Ḥammād ibn Salamah, Ḥammād ibn Zayd, Sufyān ibn ʿUyaynah, al-Fuḍayl, Ibn al-Mubārak, Aḥmad and Isḥāq, agree that Allah, exalted is He, is Himself above the Throne, and His knowledge is in every place.",
+    "reference": "Al-Sijzī, al-Ibānah, as quoted by al-Dhahabī in al-ʿUluw li-l-ʿAliyy al-Ghaffār, entry 569, 'Abū Naṣr al-Sijzī'.",
+    "url": "https://islamweb.net/ar/library/content/1046/542/أبو-نصر-السجزي",
+    "note": "Al-Sijzī reports agreement among the named imams. Al-Dhahabī immediately clarifies that “bi-dhātihi” (“Himself”) is al-Sijzī’s explanatory wording, attributed to those imams by meaning. It is not presented as the independently verified exact phrase of every named imam.",
+    "kind": "reported-consensus-with-textual-qualification",
+    "excerpt": true
+  },
+  {
+    "id": "ijma-ibn-taymiyyah",
+    "category": "ijma",
+    "title": "Consensus reported by Ibn Taymiyyah — ابن تيمية",
+    "arabic": "وأجمع عليه سلف الأمة: من أنه سبحانه فوق سمواته على عرشه علي على خلقه، وهو سبحانه معهم أينما كانوا يعلم ما هم عاملون.",
+    "translation": "The early generations of the community agreed that He, exalted is He, is above His heavens, over His Throne, high above His creation; and He is with them wherever they are, knowing what they do.",
+    "reference": "Ibn Taymiyyah, al-ʿAqīdah al-Wāsiṭiyyah, in Majmūʿ al-fatāwā, 3:142.",
+    "url": "https://www.islamweb.net/amp/ar/library/content/22/258/فصل-في-الإيمان-بكل-ما-أخبر-به-النبي-مما-يكون-بعد-الموت",
+    "note": "Ibn Taymiyyah explicitly attributes this consensus to the Salaf. The same sentence joins Allah’s highness with His knowledge of His creation. This entry records his historical claim within al-ʿAqīdah al-Wāsiṭiyyah.",
+    "kind": "reported-consensus",
+    "excerpt": true
+  },
+  {
     "id": "salaf-awzai",
     "category": "salaf",
     "title": "Al-Awzaʿī — الأوزاعي",
@@ -681,39 +1021,15 @@
     "excerpt": true
   },
   {
-    "id": "ijma-ibn-abd-al-barr",
-    "category": "ijma",
-    "title": "Agreement reported by Ibn ʿAbd al-Barr — ابن عبد البر",
-    "arabic": "لأن علماء الصحابة والتابعين الذين حملت عنهم التآويل في القرآن قالوا في تأويل هذه الآية: هو على العرش وعلمه في كل مكان، وما خالفهم في ذلك أحد يحتج بقوله.",
-    "translation": "The scholars among the Companions and Successors from whom explanations of the Qurʾān were transmitted said in explaining this verse: He is over the Throne, and His knowledge is in every place. No one whose statement is counted as authoritative disagreed with them in this.",
-    "reference": "Ibn ʿAbd al-Barr, al-Tamhīd, 7:138–139, discussion of the ḥadīth of descent and Qurʾān 58:7.",
-    "url": "https://ar.wikisource.org/wiki/التمهيد_لما_في_الموطأ_من_المعاني_والأسانيد/المجلد_السابع/صفحة_واحدة",
-    "note": "Ibn ʿAbd al-Barr reports agreement among the early authorities in Qur’anic explanation whose statements he regards as authoritative. The verse under discussion is 58:7. His original wording is preserved; this is an attributed report about those early scholars.",
-    "kind": "reported-consensus",
-    "excerpt": true
-  },
-  {
-    "id": "ijma-sijzi",
-    "category": "ijma",
-    "title": "Agreement reported by al-Sijzī — أبو نصر السجزي",
-    "arabic": "أئمتنا كسفيان الثوري، ومالك، وحماد بن سلمة، وحماد بن زيد، وسفيان بن عيينة، والفضيل، وابن المبارك، وأحمد، وإسحاق متفقون على أن الله سبحانه بذاته فوق العرش، وعلمه بكل مكان.",
-    "translation": "Our imams, such as Sufyān al-Thawrī, Mālik, Ḥammād ibn Salamah, Ḥammād ibn Zayd, Sufyān ibn ʿUyaynah, al-Fuḍayl, Ibn al-Mubārak, Aḥmad and Isḥāq, agree that Allah, exalted is He, is Himself above the Throne, and His knowledge is in every place.",
-    "reference": "Al-Sijzī, al-Ibānah, as quoted by al-Dhahabī in al-ʿUluw li-l-ʿAliyy al-Ghaffār, entry 569, 'Abū Naṣr al-Sijzī'.",
-    "url": "https://islamweb.net/ar/library/content/1046/542/أبو-نصر-السجزي",
-    "note": "Al-Sijzī reports agreement among the named imams. Al-Dhahabī immediately clarifies that “bi-dhātihi” (“Himself”) is al-Sijzī’s explanatory wording, attributed to those imams by meaning. It is not presented as the independently verified exact phrase of every named imam.",
-    "kind": "reported-consensus-with-textual-qualification",
-    "excerpt": true
-  },
-  {
-    "id": "ijma-ibn-taymiyyah",
-    "category": "ijma",
-    "title": "Consensus reported by Ibn Taymiyyah — ابن تيمية",
-    "arabic": "وأجمع عليه سلف الأمة: من أنه سبحانه فوق سمواته على عرشه علي على خلقه، وهو سبحانه معهم أينما كانوا يعلم ما هم عاملون.",
-    "translation": "The early generations of the community agreed that He, exalted is He, is above His heavens, over His Throne, high above His creation; and He is with them wherever they are, knowing what they do.",
-    "reference": "Ibn Taymiyyah, al-ʿAqīdah al-Wāsiṭiyyah, in Majmūʿ al-fatāwā, 3:142.",
-    "url": "https://www.islamweb.net/amp/ar/library/content/22/258/فصل-في-الإيمان-بكل-ما-أخبر-به-النبي-مما-يكون-بعد-الموت",
-    "note": "Ibn Taymiyyah explicitly attributes this consensus to the Salaf. The same sentence joins Allah’s highness with His knowledge of His creation. This entry records his historical claim within al-ʿAqīdah al-Wāsiṭiyyah.",
-    "kind": "reported-consensus",
+    "id": "salaf-ibn-arabi",
+    "category": "salaf",
+    "title": "Ibn al-Aʿrābī — ابن الأعرابي",
+    "arabic": "هو على عرشه كما أخبر ... لا يقال استولى على الشيء حتى يكون له مضاد، فإذا غلب أحدهما قيل: استولى.",
+    "translation": "He is over His Throne, as He has told us … It is not said that someone “took control” (istawlā) of a thing until he has a rival for it. When one of them wins, then it is said: he took control.",
+    "reference": "Al-Dhahabī, Kitāb al-ʿArsh, report of Dāwūd ibn ʿAlī",
+    "url": "https://ar.wikisource.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B9%D8%B1%D8%B4_%D9%84%D9%84%D8%B0%D9%87%D8%A8%D9%8A",
+    "kind": "early-report",
+    "note": "The linguist Ibn al-Aʿrābī answering a man who said that istawā means istawlā, “took control”. The ellipsis marks the man’s remark and the words “Be quiet”.",
     "excerpt": true
   },
   {
@@ -787,5 +1103,113 @@
     "note": "A brief excerpt from the official transcript. The fuller answer distinguishes this particular istiwa over the Throne and explicitly denies that Allah needs the Throne.",
     "kind": "official-scholar-excerpt",
     "excerpt": true
+  },
+  {
+    "id": "scholar-thousand",
+    "category": "scholars",
+    "title": "A thousand proofs, reported by Ibn Taymiyyah — ابن تيمية",
+    "arabic": "حتى قال بعض كبار أصحاب الشافعي: في القرآن ألف دليل أو أزيد، تدل على أن الله عالٍ على الخلق، وأنه فوق عباده.",
+    "translation": "… so much so that one of the leading companions of al-Shāfiʿī’s school said: In the Qur’an there are a thousand proofs or more showing that Allah is high above creation and above His servants.",
+    "reference": "Ibn Taymiyyah, Majmūʿ al-fatāwā, vol. 5, section on combining His highness and nearness",
+    "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%A7%D9%84%D8%AC%D9%85%D8%B9_%D8%A8%D9%8A%D9%86_%D8%B9%D9%84%D9%88_%D8%A7%D9%84%D8%B1%D8%A8_%D8%B9%D8%B2_%D9%88%D8%AC%D9%84_%D9%88%D8%A8%D9%8A%D9%86_%D9%82%D8%B1%D8%A8%D9%87_%D9%85%D9%86_%D8%AF%D8%A7%D8%B9%D9%8A%D9%87_%D9%88%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%87",
+    "kind": "classical-author-excerpt",
+    "note": "Ibn Taymiyyah relays this from an unnamed Shāfiʿī scholar, then mentions another who counted three hundred. It is a scholar’s estimate, not a numbered list.",
+    "excerpt": true
+  },
+  {
+    "id": "q-42-11",
+    "category": "principles",
+    "title": "Nothing is like Him",
+    "arabic": "لَيْسَ كَمِثْلِهِۦ شَىْءٌ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+    "translation": "Nothing is like Him, and He is the Hearing, the Seeing.",
+    "reference": "Qur’an 42:11",
+    "url": "https://quran.com/42/11",
+    "kind": "Qur’an",
+    "note": "Affirming an attribute does not justify imagining a bodily form, comparing Allah with creation, or claiming to know its modality.",
+    "excerpt": true,
+    "related": [],
+    "verseKeys": [
+      "42:11"
+    ]
+  },
+  {
+    "id": "q-57-4",
+    "category": "principles",
+    "title": "Above the Throne — and with you",
+    "arabic": "هُوَ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۚ يَعْلَمُ مَا يَلِجُ فِى ٱلْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعْرُجُ فِيهَا ۖ وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+    "translation": "He is the One who created the heavens and the earth in six days, then rose over the Throne. He knows what enters the earth and what comes out of it, what descends from heaven and what ascends into it. He is with you wherever you are, and Allah sees all that you do.",
+    "reference": "Qur’an 57:4",
+    "url": "https://quran.com/57/4",
+    "kind": "Qur’an",
+    "note": "The same verse affirms istiwa, His complete knowledge, and His being with His servants. Athari scholars affirm all of these together: His maʿiyyah does not mean that He is mixed into His creation.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "57:4"
+    ]
+  },
+  {
+    "id": "q-58-7",
+    "category": "principles",
+    "title": "His knowledge encompasses every private conversation",
+    "arabic": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَعْلَمُ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۖ مَا يَكُونُ مِن نَّجْوَىٰ ثَلَـٰثَةٍ إِلَّا هُوَ رَابِعُهُمْ وَلَا خَمْسَةٍ إِلَّا هُوَ سَادِسُهُمْ وَلَآ أَدْنَىٰ مِن ذَٰلِكَ وَلَآ أَكْثَرَ إِلَّا هُوَ مَعَهُمْ أَيْنَ مَا كَانُوا۟ ۖ ثُمَّ يُنَبِّئُهُم بِمَا عَمِلُوا۟ يَوْمَ ٱلْقِيَـٰمَةِ ۚ إِنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+    "translation": "Do you not see that Allah knows everything in the heavens and on earth? No three people speak privately without Him being their fourth, nor five without Him being their sixth; neither fewer nor more than that without Him being with them wherever they are. Then He will tell them what they did on the Day of Resurrection. Allah knows every thing.",
+    "reference": "Qur’an 58:7",
+    "url": "https://quran.com/58/7",
+    "kind": "Qur’an",
+    "note": "The verse begins and ends with Allah’s knowledge. The reported early explanations in the consensus section understand this general maʿiyyah in light of His all-encompassing knowledge.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "58:7"
+    ]
+  },
+  {
+    "id": "q-20-110",
+    "category": "principles",
+    "title": "They cannot encompass Him in knowledge",
+    "arabic": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِهِۦ عِلْمًا",
+    "translation": "He knows what is before them and what is behind them, while they do not encompass Him in knowledge.",
+    "reference": "Qur’an 20:110",
+    "url": "https://quran.com/20/110",
+    "kind": "Qur’an",
+    "note": "Knowledge of the revealed words is not a claim to know the unseen “how” of Allah’s attributes.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "20:110"
+    ]
+  },
+  {
+    "id": "q-2-186",
+    "category": "principles",
+    "title": "He is near and answers the caller",
+    "arabic": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+    "translation": "When My servants ask you about Me, I am near. I answer the call of the one who calls upon Me. So let them respond to Me and believe in Me, so that they may be rightly guided.",
+    "reference": "Qur’an 2:186",
+    "url": "https://quran.com/2/186",
+    "kind": "Qur’an",
+    "note": "His highness does not mean absence, ignorance of His servants, or inability to hear them. His nearness and response are also affirmed as He has revealed.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "2:186"
+    ]
+  },
+  {
+    "id": "q-112-4",
+    "category": "principles",
+    "title": "None is comparable to Him",
+    "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+    "translation": "And no one is comparable to Him.",
+    "reference": "Qur’an 112:4",
+    "url": "https://quran.com/112/4",
+    "kind": "Qur’an",
+    "note": "The Creator is not measured by the properties of His creation.",
+    "excerpt": false,
+    "related": [],
+    "verseKeys": [
+      "112:4"
+    ]
   }
 ]
