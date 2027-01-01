@@ -13,7 +13,7 @@
 ## Rules for the visuals
 
 - The animations show creation only. Never depict Allah, His Throne, the Prophet, any other prophet, or angels. The story says so at "The picture stops here".
-- Keep the note that the rising words are only a picture of the meaning.
+- Do not animate words or deeds rising. Teo removed that effect on 1 January 2027 because it came too close to imitating the unseen.
 - Stay readable without JavaScript, and respect reduced motion.
 
 ## Rules for the text
